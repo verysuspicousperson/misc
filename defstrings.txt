@@ -1,0 +1,2887 @@
+140000000	MZ	"MZ"	char[2]
+140000118	PE	"PE"	char[4]
+140000220	.text	".text"	char[8]
+140000248	.rdata	".rdata"	char[8]
+140000270	.data	".data"	char[8]
+140000298	.pdata	".pdata"	char[8]
+1400002c0	.rsrc	".rsrc"	char[8]
+1400002e8	.reloc	".reloc"	char[8]
+1400a12d0	GTA5_Enhanced.exe	"GTA5_Enhanced.exe"	ds
+1400a12e8	Launcher.exe	"Launcher.exe"	ds
+1400a12f8	steam.exe	"steam.exe"	ds
+1400a1308	EpicGamesLauncher.exe	"EpicGamesLauncher.exe"	ds
+1400a1320	steam://run/3240220	"steam://run/3240220"	ds
+1400a1340	com.epicgames.launcher://apps/Hexagon?action=launch&silent=true	"com.epicgames.launcher://apps/Hexagon?action=launch&silent=true"	ds
+1400a1380	rockstar://launch/gta5	"rockstar://launch/gta5"	ds
+1400a1398	https://danzamenu.com/danzamenu/danzamenuusers.json	"https://danzamenu.com/danzamenu/danzamenuusers.json"	ds
+1400a13d0	https://danzamenu.com/danzamenu/online_users.json	"https://danzamenu.com/danzamenu/online_users.json"	ds
+1400a1408	https://danzamenu.com/danzamenu/online2.php	"https://danzamenu.com/danzamenu/online2.php"	ds
+1400a1438	https://thedanza.online	"https://thedanza.online"	ds
+1400a1450	https://kingdanza.dev/DanzaMenu	"https://kingdanza.dev/DanzaMenu"	ds
+1400a1470	https://danzabot.com/DanzaMenu	"https://danzabot.com/DanzaMenu"	ds
+1400a15cc	2.0.0	"2.0.0"	ds
+1400a15d8	https://danzamenu.com/a8f3k29x7v1m4q2z/q7m2xv9k1c4r8n5b.txt	"https://danzamenu.com/a8f3k29x7v1m4q2z/q7m2xv9k1c4r8n5b.txt"	ds
+1400a1618	https://danzamenu.com/a8f3k29x7v1m4q2z/DanzaLoader.exe	"https://danzamenu.com/a8f3k29x7v1m4q2z/DanzaLoader.exe"	ds
+1400a1650	Checking for updates...	"Checking for updates..."	ds
+1400a1890	Unknown exception	"Unknown exception"	ds
+1400a18d8	bad array new length	"bad array new length"	ds
+1400a18f0	string too long	"string too long"	ds
+1400a1918	bad cast	"bad cast"	ds
+1400a19b0	generic	"generic"	ds
+1400a19f0	system	"system"	ds
+1400a19f8	unknown error	"unknown error"	ds
+1400a1a08	false	"false"	ds
+1400a1ac0	directory_iterator::directory_iterator	"directory_iterator::directory_iterator"	ds
+1400a1ae8	directory_iterator::operator++	"directory_iterator::operator++"	ds
+1400a1b08	exists	"exists"	ds
+1400a1b10	status	"status"	ds
+1400a1b18	create_directories	"create_directories"	ds
+1400a1b30	current_path()	"current_path()"	ds
+1400a1b40	map/set too long	"map/set too long"	ds
+1400a1b78	[json.exception.	"[json.exception."	ds
+1400a1ba8	, column 	", column "	ds
+1400a1bb8	 at line 	" at line "	ds
+1400a1c30	attempting to parse an empty input; check that your input string or stream contains the expected JSON	"attempting to parse an empty input; check that your input string or stream contains the expected JSON"	ds
+1400a2190	APPDATA	"APPDATA"	ds
+1400a2198	config.json	"config.json"	ds
+1400a21a8	GTALauncherHelper	"GTALauncherHelper"	ds
+1400a2278	launcher_path	"launcher_path"	ds
+1400a2288	gtav_path	"gtav_path"	ds
+1400a2298	username	"username"	ds
+1400a22c0	Locate Rockstar Games Launcher.exe	u"Locate Rockstar Games Launcher.exe"	unicode
+1400a2308	Launcher.exe	u"Launcher.exe"	unicode
+1400a2328	Executable Files	u"Executable Files"	unicode
+1400a2350	*.exe	u"*.exe"	unicode
+1400a2360	All Files	u"All Files"	unicode
+1400a2380	steamapps	"steamapps"	ds
+1400a238c	common	"common"	ds
+1400a2394	steam	"steam"	ds
+1400a23a0	C:\ProgramData\Epic\EpicGamesLauncher\Data\Manifests	"C:\\ProgramData\\Epic\\EpicGamesLauncher\\Data\\Manifests"	ds
+1400a23d8	.item	".item"	ds
+1400a23e0	InstallLocation	"InstallLocation"	ds
+1400a23f8	rockstar	"rockstar"	ds
+1400a2408	PlayGTAV.exe	"PlayGTAV.exe"	ds
+1400a2418	GTA5.exe	"GTA5.exe"	ds
+1400a2428	GTAVLauncher.exe	"GTAVLauncher.exe"	ds
+1400a2440	Locate your GTA V install folder	u"Locate your GTA V install folder"	unicode
+1400a2488	loader_config.json	"loader_config.json"	ds
+1400a24a0	auto_inject_on_open	"auto_inject_on_open"	ds
+1400a24b8	load_animation	"load_animation"	ds
+1400a24c8	DanzaLoader/1.0	"DanzaLoader/1.0"	ds
+1400a24d8	https://danzamenu.com	"https://danzamenu.com"	ds
+1400a24f8	Content-Type: application/json
+	"Content-Type: application/json\r\n"	ds
+1400a2528	%d:%02d:%02d %s	"%d:%02d:%02d %s"	ds
+1400a2538	https://api.ipify.org	"https://api.ipify.org"	ds
+1400a2550	Unknown	"Unknown"	ds
+1400a2558	unknown-session	"unknown-session"	ds
+1400a2570	action	"action"	ds
+1400a2578	session_id	"session_id"	ds
+1400a2588	last_seen	"last_seen"	ds
+1400a2598	online	"online"	ds
+1400a25a0	kingdanza.	"kingdanza."	ds
+1400a25ac	xceveq	"xceveq"	ds
+1400a25b8	princedanza	"princedanza"	ds
+1400a25d8	login_time	"login_time"	ds
+1400a25e8	heartbeat	"heartbeat"	ds
+1400a25f8	https://kingdanza.dev/DanzaMenu/danzamenu/danzamenuusers.json	"https://kingdanza.dev/DanzaMenu/danzamenu/danzamenuusers.json"	ds
+1400a2638	https://danzabot.com/DanzaMenu/danzamenu/danzamenuusers.json	"https://danzabot.com/DanzaMenu/danzamenu/danzamenuusers.json"	ds
+1400a2678	/a8f3k29x7v1m4q2z/q7m2xv9k1c4r8n5b.txt	"/a8f3k29x7v1m4q2z/q7m2xv9k1c4r8n5b.txt"	ds
+1400a26a0	DanzaLoader_update.exe	"DanzaLoader_update.exe"	ds
+1400a26c0	DanzaUpdate.bat	"DanzaUpdate.bat"	ds
+1400a26d0	@echo off
+	"@echo off\r\n"	ds
+1400a26e0	timeout /t 2 /nobreak >nul
+	"timeout /t 2 /nobreak >nul\r\n"	ds
+1400a2700	:waitloop
+	":waitloop\r\n"	ds
+1400a2710	" >nul 2>&1
+	"\" >nul 2>&1\r\n"	ds
+1400a2720	del /f /q "	"del /f /q \""	ds
+1400a272c	" (
+	"\" (\r\n"	ds
+1400a2738	if exist "	"if exist \""	ds
+1400a2748	    timeout /t 1 /nobreak >nul
+	"    timeout /t 1 /nobreak >nul\r\n"	ds
+1400a2770	    goto waitloop
+	"    goto waitloop\r\n"	ds
+1400a2790	move /y "	"move /y \""	ds
+1400a27a0	start "" "	"start \"\" \""	ds
+1400a27b0	del /f /q "%~f0"
+	"del /f /q \"%~f0\"\r\n"	ds
+1400a27d0	cmd.exe	"cmd.exe"	ds
+1400a27e0	offline	"offline"	ds
+1400a27e8	NEW VERSION RELEASED: v	"NEW VERSION RELEASED: v"	ds
+1400a2800	Local: v	"Local: v"	ds
+1400a2810	Forced update incoming - you have 20 minutes to finish your session	"Forced update incoming - you have 20 minutes to finish your session"	ds
+1400a2860	
+
+You have 20 minutes to finish any active sell missions.
+The loader will automatically update when the timer expires.	"\n\nYou have 20 minutes to finish any active sell missions.\nThe loader will automatically update when the timer expires."	ds
+1400a28d8	
+New:     v	"\nNew:     v"	ds
+1400a28e8	A new version of Danza	Menu is available!
+
+Current: v	"A new version of Danza\tMenu is available!\n\nCurrent: v"	ds
+1400a2920	Update Available	"Update Available"	ds
+1400a2938	User acknowledged update notification	"User acknowledged update notification"	ds
+1400a2960	Forced update - closing in %dm %02ds	"Forced update - closing in %dm %02ds"	ds
+1400a2988	Updating...	"Updating..."	ds
+1400a2998	Closing for update now...	"Closing for update now..."	ds
+1400a29d8	\\.\PhysicalDrive0	"\\\\.\\PhysicalDrive0"	ds
+1400a29f8	Default String	"Default String"	ds
+1400a2a08	To Be Filled By O.E.M.	"To Be Filled By O.E.M."	ds
+1400a2a28	\DanzaMenu\uid.dat	"\\DanzaMenu\\uid.dat"	ds
+1400a2a40	role_id	"role_id"	ds
+1400a2a48	Tahoma	u"Tahoma"	unicode
+1400a2a58	Impact	u"Impact"	unicode
+1400a2a68	Arial Black	u"Arial Black"	unicode
+1400a2a80	Segoe UI	u"Segoe UI"	unicode
+1400a2a98	\\.\pipe\DanzaMenuLog	"\\\\.\\pipe\\DanzaMenuLog"	ds
+1400a2ab0	runas	"runas"	ds
+1400a2ab8	Launcher path is empty.	"Launcher path is empty."	ds
+1400a2ad0	open	u"open"	unicode
+1400a2ae0	ShellExecuteW failed to start Launcher.exe (code 	"ShellExecuteW failed to start Launcher.exe (code "	ds
+1400a2b18	ShellExecuteW started Launcher.exe successfully.	"ShellExecuteW started Launcher.exe successfully."	ds
+1400a2b50	' (code 	"' (code "	ds
+1400a2b60	ShellExecuteW failed for URI '	"ShellExecuteW failed for URI '"	ds
+1400a2b88	ShellExecuteW accepted URI '	"ShellExecuteW accepted URI '"	ds
+1400a2ba8	Launcher.exe not detected. Resolving launcher path...	"Launcher.exe not detected. Resolving launcher path..."	ds
+1400a2be0	Rockstar Games Launcher path not found. Please pick Launcher.exe.	"Rockstar Games Launcher path not found. Please pick Launcher.exe."	ds
+1400a2c28	No Launcher.exe selected.	"No Launcher.exe selected."	ds
+1400a2c48	Saved launcher path for future runs.	"Saved launcher path for future runs."	ds
+1400a2c70	Using saved launcher path: 	"Using saved launcher path: "	ds
+1400a2c90	Starting Rockstar Games Launcher...	"Starting Rockstar Games Launcher..."	ds
+1400a2cb8	Failed to start Launcher.exe	"Failed to start Launcher.exe"	ds
+1400a2cd8	Waiting for Rockstar Games Launcher to initialize...	"Waiting for Rockstar Games Launcher to initialize..."	ds
+1400a2d10	Timed out waiting for Launcher.exe to start.	"Timed out waiting for Launcher.exe to start."	ds
+1400a2d40	Launcher.exe already running.	"Launcher.exe already running."	ds
+1400a2d60	GTA V install folder not found. Opening folder picker...	"GTA V install folder not found. Opening folder picker..."	ds
+1400a2da0	No GTA V folder selected.	"No GTA V folder selected."	ds
+1400a2dc0	Saved GTA V path for future runs.	"Saved GTA V path for future runs."	ds
+1400a2de8	Using saved GTA V path: 	"Using saved GTA V path: "	ds
+1400a2e08	Detected storefront: 	"Detected storefront: "	ds
+1400a2e20	Rockstar Games Launcher detected! Preparing to launch GTA V...	"Rockstar Games Launcher detected! Preparing to launch GTA V..."	ds
+1400a2e60	Launching via Steam Protocol...	"Launching via Steam Protocol..."	ds
+1400a2e80	FAILED to launch '	"FAILED to launch '"	ds
+1400a2e98	Launch command sent: 	"Launch command sent: "	ds
+1400a2eb0	Launching via Epic Games Protocol...	"Launching via Epic Games Protocol..."	ds
+1400a2ed8	Launching standalone Rockstar copy directly...	"Launching standalone Rockstar copy directly..."	ds
+1400a2f08	Could not find a known GTA V executable in: 	"Could not find a known GTA V executable in: "	ds
+1400a2f38	Expected one of: PlayGTAV.exe, GTA5.exe, GTAVLauncher.exe	"Expected one of: PlayGTAV.exe, GTA5.exe, GTAVLauncher.exe"	ds
+1400a2f78	Launched: 	"Launched: "	ds
+1400a2f88	Launch failed	"Launch failed"	ds
+1400a2f98	DANZA_PAYLOAD	"DANZA_PAYLOAD"	ds
+1400a2fa8	\GTALauncherHelper\bass.dll	"\\GTALauncherHelper\\bass.dll"	ds
+1400a2fc8	https://danzamenu.com/bass.dll	"https://danzamenu.com/bass.dll"	ds
+1400a2ff8	Could not read hardware identifier	"Could not read hardware identifier"	ds
+1400a301c	Failed	"Failed"	ds
+1400a3028	ERROR: HWID could not be read	"ERROR: HWID could not be read"	ds
+1400a3048	Cryptography error	"Cryptography error"	ds
+1400a3060	ERROR: Could not generate key	"ERROR: Could not generate key"	ds
+1400a3080	HWID hashed successfully	"HWID hashed successfully"	ds
+1400a30a0	Verifying session...	"Verifying session..."	ds
+1400a30b8	Verifying saved session...	"Verifying saved session..."	ds
+1400a30d8	Verified	"Verified"	ds
+1400a30e8	Session verified	"Session verified"	ds
+1400a3100	Update Log:	"Update Log:"	ds
+1400a3110	- Version 1.8.8	"- Version 1.8.8"	ds
+1400a3120	- Made Watermarks Smaller	"- Made Watermarks Smaller"	ds
+1400a3140	- Added Online Count	"- Added Online Count"	ds
+1400a3158	- Rotating Banner Watermark	"- Rotating Banner Watermark"	ds
+1400a3178	- Version 1.8.9	"- Version 1.8.9"	ds
+1400a3188	- Add Fast Run + Reload (Boosters)	"- Add Fast Run + Reload (Boosters)"	ds
+1400a31b0	- Added Complete Agency Contracts	"- Added Complete Agency Contracts"	ds
+1400a31d8	- Added Complete Car Meet Challenge	"- Added Complete Car Meet Challenge"	ds
+1400a3200	- Added Collect All Snowmen	"- Added Collect All Snowmen"	ds
+1400a3220	- Version 1.9.0	"- Version 1.9.0"	ds
+1400a3230	- Added Skip Intro Cutscenes (Boosters)	"- Added Skip Intro Cutscenes (Boosters)"	ds
+1400a3258	- Added Unlock Mansion Trophies (Boosters)	"- Added Unlock Mansion Trophies (Boosters)"	ds
+1400a3288	- Added Reset Mansion Boost (Boosters)	"- Added Reset Mansion Boost (Boosters)"	ds
+1400a32b0	- Added Hotkeys Overlay	"- Added Hotkeys Overlay"	ds
+1400a32c8	- Added Collect All Action Figures	"- Added Collect All Action Figures"	ds
+1400a32f0	- Fixed Speed on Collecting LD Organics	"- Fixed Speed on Collecting LD Organics"	ds
+1400a3318	- Fixed Collect Snowmen Function	"- Fixed Collect Snowmen Function"	ds
+1400a3340	- Added Collection Speed Toggle	"- Added Collection Speed Toggle"	ds
+1400a3360	- Added Cluckin' Bell Safe Crack	"- Added Cluckin' Bell Safe Crack"	ds
+1400a3388	- Added New Tabs in Locations	"- Added New Tabs in Locations"	ds
+1400a33a8	- Added Bunker Teleports	"- Added Bunker Teleports"	ds
+1400a33c8	- Added Drug Business Teleports	"- Added Drug Business Teleports"	ds
+1400a33e8	- Added Landmark Teleports	"- Added Landmark Teleports"	ds
+1400a3408	- Added Copy Coords to Clipboard	"- Added Copy Coords to Clipboard"	ds
+1400a3430	- Added Business Location Auto-Loops	"- Added Business Location Auto-Loops"	ds
+1400a3458	- Added Timers Tab	"- Added Timers Tab"	ds
+1400a3470	- Added Timers Overlay	"- Added Timers Overlay"	ds
+1400a3488	- Added Timer Popup Notification	"- Added Timer Popup Notification"	ds
+1400a34b0	- Added Timer Sound Notification	"- Added Timer Sound Notification"	ds
+1400a34d8	- Added Default Hotkey 'T' For Timers	"- Added Default Hotkey 'T' For Timers"	ds
+1400a3500	- Added [!] On Risky Items	"- Added [!] On Risky Items"	ds
+1400a3520	- Version 1.9.1	"- Version 1.9.1"	ds
+1400a3530	- Added Resupply Drugs (Boosters)	"- Added Resupply Drugs (Boosters)"	ds
+1400a3558	- Added Resupply Warehouses (Boosters)	"- Added Resupply Warehouses (Boosters)"	ds
+1400a3580	- Added Restock Nightclub (Boosters)	"- Added Restock Nightclub (Boosters)"	ds
+1400a35a8	- Added Resupply Hangar (Boosters)	"- Added Resupply Hangar (Boosters)"	ds
+1400a35d0	- Added Teleport Into PV (Boosters)	"- Added Teleport Into PV (Boosters)"	ds
+1400a35f8	- Added Give BST (Boosters)	"- Added Give BST (Boosters)"	ds
+1400a3618	- Added Cleanup World (Boosters)	"- Added Cleanup World (Boosters)"	ds
+1400a3640	- Added Unlock Kortz Heist Clothing (Boosters)	"- Added Unlock Kortz Heist Clothing (Boosters)"	ds
+1400a3670	- Added Kortz Heist Carreer Unlocks (Boosters)	"- Added Kortz Heist Carreer Unlocks (Boosters)"	ds
+1400a36a0	- Added Vehicle Warehouse Boosts (Boosters)	"- Added Vehicle Warehouse Boosts (Boosters)"	ds
+1400a36d0	- Added Career Unlocks (Boosters)	"- Added Career Unlocks (Boosters)"	ds
+1400a36f8	- Added Fill Warehouses (Boosters)	"- Added Fill Warehouses (Boosters)"	ds
+1400a3720	- Added Fill Hangar (Boosters)	"- Added Fill Hangar (Boosters)"	ds
+1400a3740	- Added Fill All Businesses (Boosters)	"- Added Fill All Businesses (Boosters)"	ds
+1400a3768	- Added Restock Drugs (Boosters)	"- Added Restock Drugs (Boosters)"	ds
+1400a3790	- Added Safe Loop For Nightclub (Boosters)	"- Added Safe Loop For Nightclub (Boosters)"	ds
+1400a37c0	- Added Safe Loop For Salvage Yard (Boosters)	"- Added Safe Loop For Salvage Yard (Boosters)"	ds
+1400a37f0	- Added Safe Loop For Car Wash (Boosters)	"- Added Safe Loop For Car Wash (Boosters)"	ds
+1400a3820	- Added Safe Loop For Arcade (Boosters)	"- Added Safe Loop For Arcade (Boosters)"	ds
+1400a3848	- Added Auto Deliver Bunker (Boosters)	"- Added Auto Deliver Bunker (Boosters)"	ds
+1400a3870	- Added Auto Deliver Crates (Boosters)	"- Added Auto Deliver Crates (Boosters)"	ds
+1400a3898	- Added Safe Loop For Garment Factory (Boosters)	"- Added Safe Loop For Garment Factory (Boosters)"	ds
+1400a38d0	- Added Danz-Teroids (Recovery/Business Tab)	"- Added Danz-Teroids (Recovery/Business Tab)"	ds
+1400a3900	- Added Good Behavior Bonus (Recovery/Business Tab)	"- Added Good Behavior Bonus (Recovery/Business Tab)"	ds
+1400a3938	- Hard Mode First/Last Dose (Recovery/Business Tab)	"- Hard Mode First/Last Dose (Recovery/Business Tab)"	ds
+1400a3970	- Added Random Taxi (Vehicles Tab)	"- Added Random Taxi (Vehicles Tab)"	ds
+1400a3998	- Updated Globals And Locals	"- Updated Globals And Locals"	ds
+1400a39b8	- Fixed Drug Dealer Menu Not Opening	"- Fixed Drug Dealer Menu Not Opening"	ds
+1400a39e0	- Fixed Most Broken Options	"- Fixed Most Broken Options"	ds
+1400a3a00	- Fixed Bug With Timers	"- Fixed Bug With Timers"	ds
+1400a3a18	- Version 1.9.2	"- Version 1.9.2"	ds
+1400a3a28	- Added Skip Kortz Heist Setup 	"- Added Skip Kortz Heist Setup "	ds
+1400a3a48	(Boosters)	"(Boosters)"	ds
+1400a3a58	- Added Auto-Enter PC Code 	"- Added Auto-Enter PC Code "	ds
+1400a3a78	- Added Disable Kortz Lasers 	"- Added Disable Kortz Lasers "	ds
+1400a3a98	- Added Skip Fingerprint Hack (iffy) 	"- Added Skip Fingerprint Hack (iffy) "	ds
+1400a3ac0	- Added Cut Display Glass 	"- Added Cut Display Glass "	ds
+1400a3ae0	- Added Skip Vault Keycard 	"- Added Skip Vault Keycard "	ds
+1400a3b00	(Recovery/Business Tab)	"(Recovery/Business Tab)"	ds
+1400a3b18	- Fixed Solo Mantrap Bypass 	"- Fixed Solo Mantrap Bypass "	ds
+1400a3b38	- Version 1.9.3	"- Version 1.9.3"	ds
+1400a3b48	- Added AI Taxi Stops 	"- Added AI Taxi Stops "	ds
+1400a3b60	- Added Auto Deliver Hangar 	"- Added Auto Deliver Hangar "	ds
+1400a3b80	- Added Auto Inject Option 	"- Added Auto Inject Option "	ds
+1400a3ba0	- Added Biz-Teroids 	"- Added Biz-Teroids "	ds
+1400a3bb8	(Recovery/Business)	"(Recovery/Business)"	ds
+1400a3bd0	- Added Checkbox To View Only Set Hotkeys 	"- Added Checkbox To View Only Set Hotkeys "	ds
+1400a3c00	- Added Halloween UI Theme 	"- Added Halloween UI Theme "	ds
+1400a3c20	(Locked)	"(Locked)"	ds
+1400a3c30	- Added Insta Danza's Ride 	"- Added Insta Danza's Ride "	ds
+1400a3c50	- Added Insta Hotkey Settings (F10) 	"- Added Insta Hotkey Settings (F10) "	ds
+1400a3c78	- Added Insta Spawn LSCM Prize Vehicle 	"- Added Insta Spawn LSCM Prize Vehicle "	ds
+1400a3ca0	- Added Insta Spawn Podium Vehicle 	"- Added Insta Spawn Podium Vehicle "	ds
+1400a3cc8	- Added Insta Spawn Weekly Vehicle 	"- Added Insta Spawn Weekly Vehicle "	ds
+1400a3cf0	- Added Kortz Skip For Everyone 	"- Added Kortz Skip For Everyone "	ds
+1400a3d18	(Boosters Tab)	"(Boosters Tab)"	ds
+1400a3d28	- Added Lucky Wheel Picker 	"- Added Lucky Wheel Picker "	ds
+1400a3d48	- Added More Kortz Heist Options 	"- Added More Kortz Heist Options "	ds
+1400a3d70	- Added Search Feature 	"- Added Search Feature "	ds
+1400a3d88	(I Tried)	"(I Tried)"	ds
+1400a3d98	- Added UFO Event Tab 	"- Added UFO Event Tab "	ds
+1400a3db0	- Fixed Delete PV 	"- Fixed Delete PV "	ds
+1400a3dc8	- Fixed Error Is Diamond Heist Tab 	"- Fixed Error Is Diamond Heist Tab "	ds
+1400a3df0	- Fixed Online Count 	"- Fixed Online Count "	ds
+1400a3e08	- Fixed Promo Text 	"- Fixed Promo Text "	ds
+1400a3e20	- Fixed Text Alignment In Loader 	"- Fixed Text Alignment In Loader "	ds
+1400a3e48	- Injecting Now Opens GTA V 	"- Injecting Now Opens GTA V "	ds
+1400a3e68	- Version 1.9.4	"- Version 1.9.4"	ds
+1400a3e78	- Remove Promo Watermark 	"- Remove Promo Watermark "	ds
+1400a3e98	- Added Teleport Hotkeys 	"- Added Teleport Hotkeys "	ds
+1400a3eb8	- Added Show Price Of Current Car 	"- Added Show Price Of Current Car "	ds
+1400a3ee0	- Updates To Verification System 	"- Updates To Verification System "	ds
+1400a3f08	- Fixed Not Being Able To Play With Other Users 	"- Fixed Not Being Able To Play With Other Users "	ds
+1400a3f40	- Fixed Issues With Steam Looking For Legacy 	"- Fixed Issues With Steam Looking For Legacy "	ds
+1400a3f70	- Version 1.9.5	"- Version 1.9.5"	ds
+1400a3f80	- Fixed Search Bar Issue 	"- Fixed Search Bar Issue "	ds
+1400a3fa0	- Fixed Acid Boost Not Always Working 	"- Fixed Acid Boost Not Always Working "	ds
+1400a3fc8	- Fixed Role Issues For Some Users 	"- Fixed Role Issues For Some Users "	ds
+1400a3ff0	- Fixed Kortz Heist Glass Cutting Issue 	"- Fixed Kortz Heist Glass Cutting Issue "	ds
+1400a4020	- Fixed Safe Cracker In Cluckin Bell 	"- Fixed Safe Cracker In Cluckin Bell "	ds
+1400a4048	- Added A Janky Ass Instant Finish For Kortz Heist 	"- Added A Janky Ass Instant Finish For Kortz Heist "	ds
+1400a4080	- Version 1.9.6	"- Version 1.9.6"	ds
+1400a4090	- Added A Fallback Server 	"- Added A Fallback Server "	ds
+1400a40b0	- Themed The Loader 	"- Themed The Loader "	ds
+1400a40c8	- Added Better Drug Controls 	"- Added Better Drug Controls "	ds
+1400a40e8	- Fixed Danz-Teroids 	"- Fixed Danz-Teroids "	ds
+1400a4100	- Added A Community Wardrobe 	"- Added A Community Wardrobe "	ds
+1400a4120	- Added Way To Upload Your Outfits 	"- Added Way To Upload Your Outfits "	ds
+1400a4148	- Gave Timers Its Own Tab 	"- Gave Timers Its Own Tab "	ds
+1400a4168	- Moved Rig Casino Option To Main 	"- Moved Rig Casino Option To Main "	ds
+1400a4190	- Removed UFO Event 	"- Removed UFO Event "	ds
+1400a41a8	- Removed Buggy Search Bar 	"- Removed Buggy Search Bar "	ds
+1400a41c8	- Fixed Random Shit 	"- Fixed Random Shit "	ds
+1400a41e0	- Version 1.9.7	"- Version 1.9.7"	ds
+1400a41f0	- Added Community Garage 	"- Added Community Garage "	ds
+1400a4210	- Added Gender Checkboxes For Outfits 	"- Added Gender Checkboxes For Outfits "	ds
+1400a4238	- Added Search Options For Outfits 	"- Added Search Options For Outfits "	ds
+1400a4260	- Added Halloween Theme (Seasonal) 	"- Added Halloween Theme (Seasonal) "	ds
+1400a4288	- Toggle Halloween Theme Floaters 	"- Toggle Halloween Theme Floaters "	ds
+1400a42b0	- Fixed Anticheat Bypass (Thanks To Mr-X-GTA) 	"- Fixed Anticheat Bypass (Thanks To Mr-X-GTA) "	ds
+1400a42e0	- Version 1.9.8	"- Version 1.9.8"	ds
+1400a42f0	- Added FREE Shopping (Thanks To ShinyWasabi) 	"- Added FREE Shopping (Thanks To ShinyWasabi) "	ds
+1400a4320	- (boosters get first access) 	"- (boosters get first access) "	ds
+1400a4340	- Version 1.9.9	"- Version 1.9.9"	ds
+1400a4350	- Fixed Forced Update Triggering When Server Is Down	"- Fixed Forced Update Triggering When Server Is Down"	ds
+1400a4388	- Added 3 More Backup Servers	"- Added 3 More Backup Servers"	ds
+1400a43a8	- Hopefully Fixed The Backup Server Issues	"- Hopefully Fixed The Backup Server Issues"	ds
+1400a43d8	- Fixed Nightclub Popularity Issues	"- Fixed Nightclub Popularity Issues"	ds
+1400a4400	- Fixed Salvage Yard Reputation Issues	"- Fixed Salvage Yard Reputation Issues"	ds
+1400a4428	- Fixed Choppy Movement Of Loader	"- Fixed Choppy Movement Of Loader"	ds
+1400a4450	- Changed Loader Font To Something Nicer	"- Changed Loader Font To Something Nicer"	ds
+1400a4480	- Added Dumb Ass Open Animations (Toggle)	"- Added Dumb Ass Open Animations (Toggle)"	ds
+1400a44b0	- Version 2.0.0	"- Version 2.0.0"	ds
+1400a44c0	- Fixed Lag Caused By Loading Community Garage	"- Fixed Lag Caused By Loading Community Garage"	ds
+1400a44f0	- Added New Online Users View Watermark	"- Added New Online Users View Watermark"	ds
+1400a4518	- Added Kill All Enemies Loop	"- Added Kill All Enemies Loop"	ds
+1400a4538	- Added Mobile Radio Danza (2 Stations)	"- Added Mobile Radio Danza (2 Stations)"	ds
+1400a4560	- Added Christmas Theme	"- Added Christmas Theme"	ds
+1400a4578	- Fixed Social Club Patterns	"- Fixed Social Club Patterns"	ds
+1400a4598	- Updated Entire Lua System	"- Updated Entire Lua System"	ds
+1400a45b8	- Updated Loader To Christmas Theme	"- Updated Loader To Christmas Theme"	ds
+1400a45e0	- Added Local Radio Station (You Own Music)	"- Added Local Radio Station (You Own Music)"	ds
+1400a4610	- Fixed Free Shopping To Need No Starting Money	"- Fixed Free Shopping To Need No Starting Money"	ds
+1400a4640	Verification server offline - cannot verify session	"Verification server offline - cannot verify session"	ds
+1400a4678	Access denied: Server error	"Access denied: Server error"	ds
+1400a4698	Session expired, re-verification required	"Session expired, re-verification required"	ds
+1400a46c8	/verifymenu 	"/verifymenu "	ds
+1400a46d8	Run /verifymenu in Discord	"Run /verifymenu in Discord"	ds
+1400a46f8	Verification key copied to clipboard	"Verification key copied to clipboard"	ds
+1400a4720	Run the command in the Discord server	"Run the command in the Discord server"	ds
+1400a4748	Verification complete!	"Verification complete!"	ds
+1400a4760	Access denied: Key not found	"Access denied: Key not found"	ds
+1400a4780	ERROR: Key not found in database	"ERROR: Key not found in database"	ds
+1400a47a8	You do not have the required role	"You do not have the required role"	ds
+1400a47d0	Access denied	"Access denied"	ds
+1400a47e0	ERROR: Required Discord role missing	"ERROR: Required Discord role missing"	ds
+1400a4808	Connection error: Could not reach server	"Connection error: Could not reach server"	ds
+1400a4838	ERROR: Cannot reach verification server	"ERROR: Cannot reach verification server"	ds
+1400a4860	Waiting for GTA V Enhanced...	"Waiting for GTA V Enhanced..."	ds
+1400a4880	Waiting for game process...	"Waiting for game process..."	ds
+1400a48a0	GTA V detected (PID 	"GTA V detected (PID "	ds
+1400a48c0	Injecting in 	"Injecting in "	ds
+1400a48d0	Injecting payload...	"Injecting payload..."	ds
+1400a48e8	Loading encrypted payload...	"Loading encrypted payload..."	ds
+1400a4908	Payload missing or corrupt.	"Payload missing or corrupt."	ds
+1400a4928	ERROR: Payload not found!	"ERROR: Payload not found!"	ds
+1400a4948	! Enjoy the menu!	"! Enjoy the menu!"	ds
+1400a4960	Welcome 	"Welcome "	ds
+1400a4970	Module loaded into GTA V	"Module loaded into GTA V"	ds
+1400a4990	LoadLibrary returned NULL	"LoadLibrary returned NULL"	ds
+1400a49b0	Injection failed	"Injection failed"	ds
+1400a49c8	ERROR: Injection failed	"ERROR: Injection failed"	ds
+1400a4a88	DANZA	u"DANZA"	unicode
+1400a4a98	MENU	u"MENU"	unicode
+1400a4ab0	 D I S C O R D . G G / D A N Z A	u" D I S C O R D . G G / D A N Z A"	unicode
+1400a4af8	 online	u" online"	unicode
+1400a4b10	STATUS	u"STATUS"	unicode
+1400a4b20	READY	u"READY"	unicode
+1400a4b30	UPDATE	u"UPDATE"	unicode
+1400a4b40	VERIFYING	u"VERIFYING"	unicode
+1400a4b58	VERIFY	u"VERIFY"	unicode
+1400a4b68	WAITING	u"WAITING"	unicode
+1400a4b78	COUNTDOWN	u"COUNTDOWN"	unicode
+1400a4b90	INJECTING	u"INJECTING"	unicode
+1400a4ba8	ACTIVE	u"ACTIVE"	unicode
+1400a4bb8	ERROR	u"ERROR"	unicode
+1400a4bc8	BLOCKED	u"BLOCKED"	unicode
+1400a4bd8	SIGNED IN AS	u"SIGNED IN AS"	unicode
+1400a4bf8	RUN IN DISCORD	u"RUN IN DISCORD"	unicode
+1400a4c20	Key copied to clipboard automatically.	u"Key copied to clipboard automatically."	unicode
+1400a4c70	COPY KEY AGAIN	u"COPY KEY AGAIN"	unicode
+1400a4c90	DanzaMenu	u"DanzaMenu"	unicode
+1400a4ca8	TheDanza	u"TheDanza"	unicode
+1400a4cc0	KingDanza	u"KingDanza"	unicode
+1400a4cd8	DanzaBot	u"DanzaBot"	unicode
+1400a4cf0	Verified	u"Verified"	unicode
+1400a4d08	Booster	u"Booster"	unicode
+1400a4d18	GTA V running	u"GTA V running"	unicode
+1400a4d38	Menu injected	u"Menu injected"	unicode
+1400a4d58	Load animation	u"Load animation"	unicode
+1400a4d78	Auto inject on open	u"Auto inject on open"	unicode
+1400a4da0	INJECTED	u"INJECTED"	unicode
+1400a4db8	RETRY	u"RETRY"	unicode
+1400a4dc8	INJECT	u"INJECT"	unicode
+1400a4dd8	WORKING...	u"WORKING..."	unicode
+1400a4df0	PATHS	u"PATHS"	unicode
+1400a4e00	ACTIVITY LOG	u"ACTIVITY LOG"	unicode
+1400a4e20	Maker Note	u"Maker Note"	unicode
+1400a4e40	Just because some things are locked behind the Boosters tab doesn't mean they will remain there. They get added there first.	u"Just because some things are locked behind the Boosters tab doesn't mean they will remain there. They get added there first."	unicode
+1400a4f40	PRIVATE BUILD  -  v	u"PRIVATE BUILD  -  v"	unicode
+1400a4f68	Verification key re-copied to clipboard	"Verification key re-copied to clipboard"	ds
+1400a4f90	DanzaLoader	"DanzaLoader"	ds
+1400a4fa0	Danza Menu Loader	"Danza Menu Loader"	ds
+1400a4fb8	Danza Menu initialized	"Danza Menu initialized"	ds
+1400a4fd0	Welcome back, boss.	"Welcome back, boss."	ds
+1400a4fe8	Initializing...	"Initializing..."	ds
+1400a4ff8	https://danzamenu.com/danzamenu/command.txt	"https://danzamenu.com/danzamenu/command.txt"	ds
+1400a5028	parse error	"parse error"	ds
+1400a5038	parse_error	"parse_error"	ds
+1400a5048	cannot use value() with 	"cannot use value() with "	ds
+1400a5068	vector too long	"vector too long"	ds
+1400a5078	cannot use operator[] with a string argument with 	"cannot use operator[] with a string argument with "	ds
+1400a50d8	type_error	"type_error"	ds
+1400a50e4	value	"value"	ds
+1400a50f0	cannot get value	"cannot get value"	ds
+1400a5120	"bytes": [	"\"bytes\": ["	ds
+1400a5138	"subtype": 	"\"subtype\": "	ds
+1400a5150	{"bytes":[	"{\"bytes\":["	ds
+1400a5160	],"subtype":	"],\"subtype\":"	ds
+1400a5170	null}	"null}"	ds
+1400a5178	<discarded>	"<discarded>"	ds
+1400a51a8	object	"object"	ds
+1400a51b0	array	"array"	ds
+1400a51b8	string	"string"	ds
+1400a51c0	boolean	"boolean"	ds
+1400a51c8	binary	"binary"	ds
+1400a51d0	discarded	"discarded"	ds
+1400a51dc	number	"number"	ds
+1400a51e8	cannot compare iterators of different containers	"cannot compare iterators of different containers"	ds
+1400a5220	object separator	"object separator"	ds
+1400a5238	number overflow parsing '	"number overflow parsing '"	ds
+1400a5258	invalid_iterator	"invalid_iterator"	ds
+1400a5271	0010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899	"0010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899"	ds
+1400a5341	0010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899	"0010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899"	ds
+1400a5500	<U+%.4X>	"<U+%.4X>"	ds
+1400a5510	syntax error 	"syntax error "	ds
+1400a5520	while parsing 	"while parsing "	ds
+1400a5538	; last read: '	"; last read: '"	ds
+1400a5548	unexpected 	"unexpected "	ds
+1400a5558	; expected 	"; expected "	ds
+1400a5568	cannot use key() for non-object iterators	"cannot use key() for non-object iterators"	ds
+1400a5594	\u%04x	"\\u%04x"	ds
+1400a55a0	\u%04x\u%04x	"\\u%04x\\u%04x"	ds
+1400a55b8	invalid UTF-8 byte at index 	"invalid UTF-8 byte at index "	ds
+1400a55d8	incomplete UTF-8 string; last byte: 0x	"incomplete UTF-8 string; last byte: 0x"	ds
+1400a5600	\ufffd	"\\ufffd"	ds
+1400a5610	invalid string position	"invalid string position"	ds
+1400a5628	out_of_range	"out_of_range"	ds
+1400a5638	excessive array size: 	"excessive array size: "	ds
+1400a5650	excessive object size: 	"excessive object size: "	ds
+1400a5668	invalid BOM; must be 0xEF 0xBB 0xBF if given	"invalid BOM; must be 0xEF 0xBB 0xBF if given"	ds
+1400a5698	invalid literal	"invalid literal"	ds
+1400a56a8	961c151d2e87f2686a955a9be24d316f1362bf21 3.12.0	"961c151d2e87f2686a955a9be24d316f1362bf21 3.12.0"	ds
+1400a56d8	<uninitialized>	"<uninitialized>"	ds
+1400a56e8	true literal	"true literal"	ds
+1400a56f8	false literal	"false literal"	ds
+1400a5708	null literal	"null literal"	ds
+1400a5718	string literal	"string literal"	ds
+1400a5728	number literal	"number literal"	ds
+1400a5750	<parse error>	"<parse error>"	ds
+1400a5760	end of input	"end of input"	ds
+1400a5770	'[', '{', or a literal	"'[', '{', or a literal"	ds
+1400a5788	unknown token	"unknown token"	ds
+1400a5938	0123456789ABCDEF	"0123456789ABCDEF"	ds
+1400a5950	type must be string, but is 	"type must be string, but is "	ds
+1400a5970	iterator does not fit current value	"iterator does not fit current value"	ds
+1400a5998	iterator out of range	"iterator out of range"	ds
+1400a59b0	cannot use erase() with 	"cannot use erase() with "	ds
+1400a59d0	other_error	"other_error"	ds
+1400a59e0	invalid number; expected digit after '-'	"invalid number; expected digit after '-'"	ds
+1400a5a10	invalid number; expected digit after '.'	"invalid number; expected digit after '.'"	ds
+1400a5a40	invalid number; expected '+', '-', or digit after exponent	"invalid number; expected '+', '-', or digit after exponent"	ds
+1400a5a80	invalid number; expected digit after exponent sign	"invalid number; expected digit after exponent sign"	ds
+1400a5ab8	invalid comment; missing closing '*/'	"invalid comment; missing closing '*/'"	ds
+1400a5ae0	invalid comment; expecting '/' or '*' after '/'	"invalid comment; expecting '/' or '*' after '/'"	ds
+1400a5b10	invalid string: missing closing quote	"invalid string: missing closing quote"	ds
+1400a5b38	invalid string: '\u' must be followed by 4 hex digits	"invalid string: '\\u' must be followed by 4 hex digits"	ds
+1400a5b70	invalid string: surrogate U+D800..U+DBFF must be followed by U+DC00..U+DFFF	"invalid string: surrogate U+D800..U+DBFF must be followed by U+DC00..U+DFFF"	ds
+1400a5bc0	invalid string: surrogate U+DC00..U+DFFF must follow U+D800..U+DBFF	"invalid string: surrogate U+DC00..U+DFFF must follow U+D800..U+DBFF"	ds
+1400a5c08	invalid string: forbidden character after backslash	"invalid string: forbidden character after backslash"	ds
+1400a5c40	invalid string: control character U+0000 (NUL) must be escaped to \u0000	"invalid string: control character U+0000 (NUL) must be escaped to \\u0000"	ds
+1400a5c90	invalid string: control character U+0001 (SOH) must be escaped to \u0001	"invalid string: control character U+0001 (SOH) must be escaped to \\u0001"	ds
+1400a5ce0	invalid string: control character U+0002 (STX) must be escaped to \u0002	"invalid string: control character U+0002 (STX) must be escaped to \\u0002"	ds
+1400a5d30	invalid string: control character U+0003 (ETX) must be escaped to \u0003	"invalid string: control character U+0003 (ETX) must be escaped to \\u0003"	ds
+1400a5d80	invalid string: control character U+0004 (EOT) must be escaped to \u0004	"invalid string: control character U+0004 (EOT) must be escaped to \\u0004"	ds
+1400a5dd0	invalid string: control character U+0005 (ENQ) must be escaped to \u0005	"invalid string: control character U+0005 (ENQ) must be escaped to \\u0005"	ds
+1400a5e20	invalid string: control character U+0006 (ACK) must be escaped to \u0006	"invalid string: control character U+0006 (ACK) must be escaped to \\u0006"	ds
+1400a5e70	invalid string: control character U+0007 (BEL) must be escaped to \u0007	"invalid string: control character U+0007 (BEL) must be escaped to \\u0007"	ds
+1400a5ec0	invalid string: control character U+0008 (BS) must be escaped to \u0008 or \b	"invalid string: control character U+0008 (BS) must be escaped to \\u0008 or \\b"	ds
+1400a5f10	invalid string: control character U+0009 (HT) must be escaped to \u0009 or \t	"invalid string: control character U+0009 (HT) must be escaped to \\u0009 or \\t"	ds
+1400a5f60	invalid string: control character U+000A (LF) must be escaped to \u000A or \n	"invalid string: control character U+000A (LF) must be escaped to \\u000A or \\n"	ds
+1400a5fb0	invalid string: control character U+000B (VT) must be escaped to \u000B	"invalid string: control character U+000B (VT) must be escaped to \\u000B"	ds
+1400a6000	invalid string: control character U+000C (FF) must be escaped to \u000C or \f	"invalid string: control character U+000C (FF) must be escaped to \\u000C or \\f"	ds
+1400a6050	invalid string: control character U+000D (CR) must be escaped to \u000D or \r	"invalid string: control character U+000D (CR) must be escaped to \\u000D or \\r"	ds
+1400a60a0	invalid string: control character U+000E (SO) must be escaped to \u000E	"invalid string: control character U+000E (SO) must be escaped to \\u000E"	ds
+1400a60f0	invalid string: control character U+000F (SI) must be escaped to \u000F	"invalid string: control character U+000F (SI) must be escaped to \\u000F"	ds
+1400a6140	invalid string: control character U+0010 (DLE) must be escaped to \u0010	"invalid string: control character U+0010 (DLE) must be escaped to \\u0010"	ds
+1400a6190	invalid string: control character U+0011 (DC1) must be escaped to \u0011	"invalid string: control character U+0011 (DC1) must be escaped to \\u0011"	ds
+1400a61e0	invalid string: control character U+0012 (DC2) must be escaped to \u0012	"invalid string: control character U+0012 (DC2) must be escaped to \\u0012"	ds
+1400a6230	invalid string: control character U+0013 (DC3) must be escaped to \u0013	"invalid string: control character U+0013 (DC3) must be escaped to \\u0013"	ds
+1400a6280	invalid string: control character U+0014 (DC4) must be escaped to \u0014	"invalid string: control character U+0014 (DC4) must be escaped to \\u0014"	ds
+1400a62d0	invalid string: control character U+0015 (NAK) must be escaped to \u0015	"invalid string: control character U+0015 (NAK) must be escaped to \\u0015"	ds
+1400a6320	invalid string: control character U+0016 (SYN) must be escaped to \u0016	"invalid string: control character U+0016 (SYN) must be escaped to \\u0016"	ds
+1400a6370	invalid string: control character U+0017 (ETB) must be escaped to \u0017	"invalid string: control character U+0017 (ETB) must be escaped to \\u0017"	ds
+1400a63c0	invalid string: control character U+0018 (CAN) must be escaped to \u0018	"invalid string: control character U+0018 (CAN) must be escaped to \\u0018"	ds
+1400a6410	invalid string: control character U+0019 (EM) must be escaped to \u0019	"invalid string: control character U+0019 (EM) must be escaped to \\u0019"	ds
+1400a6460	invalid string: control character U+001A (SUB) must be escaped to \u001A	"invalid string: control character U+001A (SUB) must be escaped to \\u001A"	ds
+1400a64b0	invalid string: control character U+001B (ESC) must be escaped to \u001B	"invalid string: control character U+001B (ESC) must be escaped to \\u001B"	ds
+1400a6500	invalid string: control character U+001C (FS) must be escaped to \u001C	"invalid string: control character U+001C (FS) must be escaped to \\u001C"	ds
+1400a6550	invalid string: control character U+001D (GS) must be escaped to \u001D	"invalid string: control character U+001D (GS) must be escaped to \\u001D"	ds
+1400a65a0	invalid string: control character U+001E (RS) must be escaped to \u001E	"invalid string: control character U+001E (RS) must be escaped to \\u001E"	ds
+1400a65f0	invalid string: control character U+001F (US) must be escaped to \u001F	"invalid string: control character U+001F (US) must be escaped to \\u001F"	ds
+1400a6638	invalid string: ill-formed UTF-8 byte	"invalid string: ill-formed UTF-8 byte"	ds
+1400a6660	type must be boolean, but is 	"type must be boolean, but is "	ds
+1400a6680	type must be number, but is 	"type must be number, but is "	ds
+1400a66a0	vector<bool> too long	"vector<bool> too long"	ds
+1400a68b0	easy handle already used in multi handle	"easy handle already used in multi handle"	ds
+1400a68ec	FLUSH	"FLUSH"	ds
+1400a68f4	RELOAD	"RELOAD"	ds
+1400a6900	Set-Cookie:	"Set-Cookie:"	ds
+1400a69b8	Connection #%lld to host %s left intact	"Connection #%lld to host %s left intact"	ds
+1400a69e8	multi_getsock: unexpected multi state %d	"multi_getsock: unexpected multi state %d"	ds
+1400a6a18	Resolving timed out after %lld milliseconds	"Resolving timed out after %lld milliseconds"	ds
+1400a6a48	Connection timed out after %lld milliseconds	"Connection timed out after %lld milliseconds"	ds
+1400a6a80	Operation timed out after %lld milliseconds with %lld out of %lld bytes received	"Operation timed out after %lld milliseconds with %lld out of %lld bytes received"	ds
+1400a6ae0	Operation timed out after %lld milliseconds with %lld bytes received	"Operation timed out after %lld milliseconds with %lld bytes received"	ds
+1400a6b28	Cannot rewind mime/post data	"Cannot rewind mime/post data"	ds
+1400a6b48	seek callback returned error %d	"seek callback returned error %d"	ds
+1400a6b68	the ioctl callback returned %d	"the ioctl callback returned %d"	ds
+1400a6b88	ioctl callback returned error %d	"ioctl callback returned error %d"	ds
+1400a6bb0	necessary data rewind wasn't possible	"necessary data rewind wasn't possible"	ds
+1400a6bd8	Transfer was pending, now try another	"Transfer was pending, now try another"	ds
+1400a6c00	Hostname '%s' was found in DNS cache	"Hostname '%s' was found in DNS cache"	ds
+1400a6c28	operation aborted by pre-request callback	"operation aborted by pre-request callback"	ds
+1400a6c58	Internal error removing splay node = %d	"Internal error removing splay node = %d"	ds
+1400a6c80	Internal error clearing splay node = %d	"Internal error clearing splay node = %d"	ds
+1400a6ce8	ignoring failed cookie_init for %s	"ignoring failed cookie_init for %s"	ds
+1400a6d10	localhost	"localhost"	ds
+1400a6d1c	;	
+=	";\t\r\n="	ds
+1400a6d28	cookie contains TAB, dropping	"cookie contains TAB, dropping"	ds
+1400a6d48	oversized cookie dropped, name/val %zu + %zu bytes	"oversized cookie dropped, name/val %zu + %zu bytes"	ds
+1400a6d80	__Secure-	"__Secure-"	ds
+1400a6d90	__Host-	"__Host-"	ds
+1400a6d98	invalid octets in name/value, cookie dropped	"invalid octets in name/value, cookie dropped"	ds
+1400a6dc8	secure	"secure"	ds
+1400a6dd0	httponly	"httponly"	ds
+1400a6de4	domain	"domain"	ds
+1400a6df0	skipped cookie with bad tailmatch domain: %s	"skipped cookie with bad tailmatch domain: %s"	ds
+1400a6e20	version	"version"	ds
+1400a6e28	max-age	"max-age"	ds
+1400a6e30	expires	"expires"	ds
+1400a6e38	#HttpOnly_	"#HttpOnly_"	ds
+1400a6e50	FALSE	"FALSE"	ds
+1400a6e60	cookie '%s' for domain '%s' dropped, would overlay an existing cookie	"cookie '%s' for domain '%s' dropped, would overlay an existing cookie"	ds
+1400a6ea8	Replaced	"Replaced"	ds
+1400a6eb4	Added	"Added"	ds
+1400a6ec0	%s cookie %s="%s" for domain %s, path %s, expire %lld	"%s cookie %s=\"%s\" for domain %s, path %s, expire %lld"	ds
+1400a6f00	WARNING: failed to open cookie file "%s"	"WARNING: failed to open cookie file \"%s\""	ds
+1400a6f30	Included max number of cookies (%zu) in request!	"Included max number of cookies (%zu) in request!"	ds
+1400a6f68	unknown	"unknown"	ds
+1400a6f78	%s%s%s	%s	%s	%s	%lld	%s	%s	"%s%s%s\t%s\t%s\t%s\t%lld\t%s\t%s"	ds
+1400a6fa0	# Netscape HTTP Cookie File
+# https://curl.se/docs/http-cookies.html
+# This file was generated by libcurl! Edit at your own risk.
+
+	"# Netscape HTTP Cookie File\n# https://curl.se/docs/http-cookies.html\n# This file was generated by libcurl! Edit at your own risk.\n\n"	ds
+1400a7028	WARNING: failed to save cookies in %s: %s	"WARNING: failed to save cookies in %s: %s"	ds
+1400a7060	getaddrinfo() thread failed to start	"getaddrinfo() thread failed to start"	ds
+1400a7130	ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/	"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"	ds
+1400a7280	0123456789ABCDEF	"0123456789ABCDEF"	ds
+1400a7380	base64	"base64"	ds
+1400a7388	quoted-printable	"quoted-printable"	ds
+1400a73c8	image/gif	"image/gif"	ds
+1400a73e0	image/jpeg	"image/jpeg"	ds
+1400a73ec	.jpeg	".jpeg"	ds
+1400a7400	image/png	"image/png"	ds
+1400a7418	image/svg+xml	"image/svg+xml"	ds
+1400a7430	text/plain	"text/plain"	ds
+1400a7448	text/html	"text/html"	ds
+1400a7454	.html	".html"	ds
+1400a7468	application/pdf	"application/pdf"	ds
+1400a7480	application/xml	"application/xml"	ds
+1400a7490	Content-Type	"Content-Type"	ds
+1400a74b8	; boundary=	"; boundary="	ds
+1400a74c8	Content-Type: %s%s%s	"Content-Type: %s%s%s"	ds
+1400a74e0	multipart/mixed	"multipart/mixed"	ds
+1400a74f0	application/octet-stream	"application/octet-stream"	ds
+1400a7510	Content-Disposition	"Content-Disposition"	ds
+1400a7528	multipart/	"multipart/"	ds
+1400a7538	attachment	"attachment"	ds
+1400a7548	; filename="	"; filename=\""	ds
+1400a7558	; name="	"; name=\""	ds
+1400a7568	Content-Disposition: %s%s%s%s%s%s%s	"Content-Disposition: %s%s%s%s%s%s%s"	ds
+1400a7590	Content-Transfer-Encoding	"Content-Transfer-Encoding"	ds
+1400a75b0	Content-Transfer-Encoding: %s	"Content-Transfer-Encoding: %s"	ds
+1400a75d0	multipart/form-data	"multipart/form-data"	ds
+1400a75e8	form-data	"form-data"	ds
+1400a7600	----------------%u/%ld/%s	"----------------%u/%ld/%s"	ds
+1400a7620	Connection cache is full, closing the oldest one	"Connection cache is full, closing the oldest one"	ds
+1400a7660	http/1.1	"http/1.1"	ds
+1400a7778	multi	"multi"	ds
+1400a7788	SSL-PROXY	"SSL-PROXY"	ds
+1400a7798	Unrecognized parameter value passed via CURLOPT_SSLVERSION	"Unrecognized parameter value passed via CURLOPT_SSLVERSION"	ds
+1400a77d8	CURL_SSLVERSION_MAX incompatible with CURL_SSLVERSION	"CURL_SSLVERSION_MAX incompatible with CURL_SSLVERSION"	ds
+1400a7810	-----BEGIN PUBLIC KEY-----	"-----BEGIN PUBLIC KEY-----"	ds
+1400a7830	
+-----END PUBLIC KEY-----	"\n-----END PUBLIC KEY-----"	ds
+1400a7850	sha256//	"sha256//"	ds
+1400a7860	 public key hash: sha256//%s	" public key hash: sha256//%s"	ds
+1400a7880	;sha256//	";sha256//"	ds
+1400a7898	%s%s%s%s	"%s%s%s%s"	ds
+1400a78a8	CURL_SSL_BACKEND	"CURL_SSL_BACKEND"	ds
+1400a78c0	cf_connect()	"cf_connect()"	ds
+1400a78d0	cf_connect() -> %d, done=%d	"cf_connect() -> %d, done=%d"	ds
+1400a78f0	cf_recv(len=%zu) -> %zd, %d	"cf_recv(len=%zu) -> %zd, %d"	ds
+1400a7910	unsupported ALPN protocol: '%.*s'	"unsupported ALPN protocol: '%.*s'"	ds
+1400a7938	ALPN: server accepted %.*s	"ALPN: server accepted %.*s"	ds
+1400a7958	ALPN: server did not agree on a protocol. Uses default.	"ALPN: server did not agree on a protocol. Uses default."	ds
+1400a7ba8	Closing connection	"Closing connection"	ds
+1400a7bc0	Too old connection (%lld seconds idle), disconnect it	"Too old connection (%lld seconds idle), disconnect it"	ds
+1400a7c00	Too old connection (%lld seconds since creation), disconnect it	"Too old connection (%lld seconds since creation), disconnect it"	ds
+1400a7c40	Connection %lld seems to be dead	"Connection %lld seems to be dead"	ds
+1400a7c68	can multiplex	"can multiplex"	ds
+1400a7c78	serially	"serially"	ds
+1400a7c88	Found bundle for host: %p [%s]	"Found bundle for host: %p [%s]"	ds
+1400a7ca8	Server doesn't support multiplex yet, wait	"Server doesn't support multiplex yet, wait"	ds
+1400a7cd8	Server doesn't support multiplex (yet)	"Server doesn't support multiplex (yet)"	ds
+1400a7d00	Could multiplex, but not asked to	"Could multiplex, but not asked to"	ds
+1400a7d28	Can not multiplex, even if we wanted to	"Can not multiplex, even if we wanted to"	ds
+1400a7d50	Connection #%lld isn't open enough, can't reuse	"Connection #%lld isn't open enough, can't reuse"	ds
+1400a7d80	Server upgrade doesn't support multiplex yet, wait	"Server upgrade doesn't support multiplex yet, wait"	ds
+1400a7db8	Server upgrade cannot be used	"Server upgrade cannot be used"	ds
+1400a7dd8	client side MAX_CONCURRENT_STREAMS reached, skip (%zu)	"client side MAX_CONCURRENT_STREAMS reached, skip (%zu)"	ds
+1400a7e10	MAX_CONCURRENT_STREAMS reached, skip (%zu)	"MAX_CONCURRENT_STREAMS reached, skip (%zu)"	ds
+1400a7e40	Multiplexed connection found	"Multiplexed connection found"	ds
+1400a7e60	Found pending candidate for reuse and CURLOPT_PIPEWAIT is set	"Found pending candidate for reuse and CURLOPT_PIPEWAIT is set"	ds
+1400a7ea0	Connected to %s (%s) port %u	"Connected to %s (%s) port %u"	ds
+1400a7ec0	 (in redirect)	" (in redirect)"	ds
+1400a7ed0	disabled	"disabled"	ds
+1400a7ee0	not supported	"not supported"	ds
+1400a7ef0	Protocol "%s" %s%s	"Protocol \"%s\" %s%s"	ds
+1400a7f08	Invalid zoneid: %s; %s	"Invalid zoneid: %s; %s"	ds
+1400a7f20	%s://%s	"%s://%s"	ds
+1400a7f28	URL rejected: %s	"URL rejected: %s"	ds
+1400a7f48	Too long host name (maximum is %d)	"Too long host name (maximum is %d)"	ds
+1400a7f74	https	"https"	ds
+1400a7f80	Switched from HTTP to HTTPS due to HSTS => %s	"Switched from HTTP to HTTPS due to HSTS => %s"	ds
+1400a7fb0	%lld-	"%lld-"	ds
+1400a7fc0	http_proxy	"http_proxy"	ds
+1400a7fd0	all_proxy	"all_proxy"	ds
+1400a7fe0	ALL_PROXY	"ALL_PROXY"	ds
+1400a7ff0	Uses proxy env variable %s == '%s'	"Uses proxy env variable %s == '%s'"	ds
+1400a8018	socks5h	"socks5h"	ds
+1400a8020	socks5	"socks5"	ds
+1400a8028	socks4a	"socks4a"	ds
+1400a8030	socks4	"socks4"	ds
+1400a8038	socks	"socks"	ds
+1400a8040	Unsupported proxy scheme for '%s'	"Unsupported proxy scheme for '%s'"	ds
+1400a8068	Unsupported proxy syntax in '%s': %s	"Unsupported proxy syntax in '%s': %s"	ds
+1400a8090	Unsupported proxy '%s', libcurl is built without the HTTPS-proxy support.	"Unsupported proxy '%s', libcurl is built without the HTTPS-proxy support."	ds
+1400a80e0	localhost%s	"localhost%s"	ds
+1400a80f0	memory shortage	"memory shortage"	ds
+1400a8100	no_proxy	"no_proxy"	ds
+1400a8110	NO_PROXY	"NO_PROXY"	ds
+1400a8120	space-separated NOPROXY patterns are deprecated	"space-separated NOPROXY patterns are deprecated"	ds
+1400a8150	.netrc	".netrc"	ds
+1400a8158	Couldn't find host %s in the %s file; using defaults	"Couldn't find host %s in the %s file; using defaults"	ds
+1400a8190	.netrc parser error	".netrc parser error"	ds
+1400a81a8	anonymous	"anonymous"	ds
+1400a81b8	ftp@example.com	"ftp@example.com"	ds
+1400a81d0	Please URL encode %% as %%25, see RFC 6874.	"Please URL encode %% as %%25, see RFC 6874."	ds
+1400a8200	Invalid IPv6 address format	"Invalid IPv6 address format"	ds
+1400a8220	No valid port number in connect to host string (%s)	"No valid port number in connect to host string (%s)"	ds
+1400a825c	%s%s%s	"%s%s%s"	ds
+1400a8268	Connecting to hostname: %s	"Connecting to hostname: %s"	ds
+1400a8288	Connecting to port: %d	"Connecting to port: %d"	ds
+1400a82a0	Alt-svc connecting from [%s]%s:%d to [%s]%s:%d	"Alt-svc connecting from [%s]%s:%d to [%s]%s:%d"	ds
+1400a82d0	Unix socket path too long: '%s'	"Unix socket path too long: '%s'"	ds
+1400a82f0	Couldn't resolve proxy '%s'	"Couldn't resolve proxy '%s'"	ds
+1400a8310	Failed to resolve host '%s' with timeout after %lld ms	"Failed to resolve host '%s' with timeout after %lld ms"	ds
+1400a8348	Could not resolve host: %s	"Could not resolve host: %s"	ds
+1400a8368	localhost/	"localhost/"	ds
+1400a8374	proxy	"proxy"	ds
+1400a8388	Re-using existing connection with %s %s	"Re-using existing connection with %s %s"	ds
+1400a83b0	No more connections allowed to host: %zu	"No more connections allowed to host: %zu"	ds
+1400a83e0	No connections available in cache	"No connections available in cache"	ds
+1400a8408	No connections available.	"No connections available."	ds
+1400a8428	NTLM picked AND auth done set, clear picked	"NTLM picked AND auth done set, clear picked"	ds
+1400a8458	NTLM-proxy picked AND auth done set, clear picked	"NTLM-proxy picked AND auth done set, clear picked"	ds
+1400a84b0	recv: no filter connected	"recv: no filter connected"	ds
+1400a84d0	send: no filter connected	"send: no filter connected"	ds
+1400a84ec	added	"added"	ds
+1400a8510	[%s] 	"[%s] "	ds
+1400a85a8	client	"client"	ds
+1400a85b0	download	"download"	ds
+1400a85c0	Write callback asked for PAUSE when not supported	"Write callback asked for PAUSE when not supported"	ds
+1400a85f8	Failure writing output to destination	"Failure writing output to destination"	ds
+1400a8620	Failed writing header	"Failed writing header"	ds
+1400a8640	Excess found writing body: excess = %zu, size = %lld, maxdownload = %lld, bytecount = %lld	"Excess found writing body: excess = %zu, size = %lld, maxdownload = %lld, bytecount = %lld"	ds
+1400a86a0	Exceeded the maximum allowed file size (%lld) with %lld bytes	"Exceeded the maximum allowed file size (%lld) with %lld bytes"	ds
+1400a86e0	HAPPY-EYEBALLS	"HAPPY-EYEBALLS"	ds
+1400a8720	SETUP	"SETUP"	ds
+1400a8738	%s failed	"%s failed"	ds
+1400a8748	%s connect timeout after %lldms, move on!	"%s connect timeout after %lldms, move on!"	ds
+1400a8778	%s connect -> %d, connected=%d	"%s connect -> %d, connected=%d"	ds
+1400a8798	%s done	"%s done"	ds
+1400a87a0	%s trying next	"%s trying next"	ds
+1400a87b0	Connection timeout after %lld ms	"Connection timeout after %lld ms"	ds
+1400a87d8	%s starting (timeout=%lldms)	"%s starting (timeout=%lldms)"	ds
+1400a87f8	all eyeballers failed	"all eyeballers failed"	ds
+1400a8810	%s assess started=%d, result=%d	"%s assess started=%d, result=%d"	ds
+1400a8830	Failed to connect to %s port %u after %lld ms: %s	"Failed to connect to %s port %u after %lld ms: %s"	ds
+1400a8868	Connection time-out	"Connection time-out"	ds
+1400a8880	created %s (timeout %lldms)	"created %s (timeout %lldms)"	ds
+1400a88a0	adjust_pollset -> %d socks	"adjust_pollset -> %d socks"	ds
+1400a88bc	close	"close"	ds
+1400a88c8	query connect reply: %dms	"query connect reply: %dms"	ds
+1400a88e8	destroy	"destroy"	ds
+1400a88f0	unsupported transport type %d	"unsupported transport type %d"	ds
+1400a8910	haproxy protocol not support with SSL encryption in place (QUIC?)	"haproxy protocol not support with SSL encryption in place (QUIC?)"	ds
+1400a8954	Digest	"Digest"	ds
+1400a8964	Proxy-	"Proxy-"	ds
+1400a8970	%sAuthorization: Digest %s
+	"%sAuthorization: Digest %s\r\n"	ds
+1400a8990	iphlpapi.dll	"iphlpapi.dll"	ds
+1400a89a0	if_nametoindex	"if_nametoindex"	ds
+1400a89b0	ws2_32	"ws2_32"	ds
+1400a89b8	FreeAddrInfoExW	"FreeAddrInfoExW"	ds
+1400a89c8	GetAddrInfoExCancel	"GetAddrInfoExCancel"	ds
+1400a89e0	GetAddrInfoExW	"GetAddrInfoExW"	ds
+1400a89f0	kernel32	"kernel32"	ds
+1400a8a00	LoadLibraryExA	"LoadLibraryExA"	ds
+1400a8a18	AddDllDirectory	"AddDllDirectory"	ds
+1400a8a38	%10s %512s %u %10s %512s %u "%64[^"]" %u %u	"%10s %512s %u %10s %512s %u \"%64[^\"]\" %u %u"	ds
+1400a8a68	%s %s%s%s %u %s %s%s%s %u "%d%02d%02d %02d:%02d:%02d" %u %d
+	"%s %s%s%s %u %s %s%s%s %u \"%d%02d%02d %02d:%02d:%02d\" %u %d\n"	ds
+1400a8ab0	# Your alt-svc cache. https://curl.se/docs/alt-svc.html
+# This file was generated by libcurl! Edit at your own risk.
+	"# Your alt-svc cache. https://curl.se/docs/alt-svc.html\n# This file was generated by libcurl! Edit at your own risk.\n"	ds
+1400a8b28	Excessive alt-svc header, ignoring.	"Excessive alt-svc header, ignoring."	ds
+1400a8b4c	clear	"clear"	ds
+1400a8b58	0123456789abcdefABCDEF:.	"0123456789abcdefABCDEF:."	ds
+1400a8b78	Excessive alt-svc host name, ignoring.	"Excessive alt-svc host name, ignoring."	ds
+1400a8ba0	Unknown alt-svc port number, ignoring.	"Unknown alt-svc port number, ignoring."	ds
+1400a8bd0	persist	"persist"	ds
+1400a8bd8	Added alt-svc: %s:%d over %s	"Added alt-svc: %s:%d over %s"	ds
+1400a8bf8	max-age=	"max-age="	ds
+1400a8c08	includesubdomains	"includesubdomains"	ds
+1400a8c20	%d%02d%02d %02d:%02d:%02d	"%d%02d%02d %02d:%02d:%02d"	ds
+1400a8c40	unlimited	"unlimited"	ds
+1400a8c50	%s%s "%d%02d%02d %02d:%02d:%02d"
+	"%s%s \"%d%02d%02d %02d:%02d:%02d\"\n"	ds
+1400a8c78	%s%s "%s"
+	"%s%s \"%s\"\n"	ds
+1400a8c90	# Your HSTS cache. https://curl.se/docs/hsts.html
+# This file was generated by libcurl! Edit at your own risk.
+	"# Your HSTS cache. https://curl.se/docs/hsts.html\n# This file was generated by libcurl! Edit at your own risk.\n"	ds
+1400a8d00	%256s "%64[^"]"	"%256s \"%64[^\"]\""	ds
+1400a8f90	identity	"identity"	ds
+1400a8fa8	ce-error	"ce-error"	ds
+1400a8fc0	Unrecognized content encoding type. libcurl understands %s content encodings.	"Unrecognized content encoding type. libcurl understands %s content encodings."	ds
+1400a9010	chunked	"chunked"	ds
+1400a9018	Reject response due to more than %u content encodings	"Reject response due to more than %u content encodings"	ds
+1400a9050	Moving trailers state machine from initialized to sending.	"Moving trailers state machine from initialized to sending."	ds
+1400a9090	operation aborted by trailing headers callback	"operation aborted by trailing headers callback"	ds
+1400a90c0	Successfully compiled trailers.	"Successfully compiled trailers."	ds
+1400a90e0	operation aborted by callback	"operation aborted by callback"	ds
+1400a9100	Read callback asked for PAUSE when not supported	"Read callback asked for PAUSE when not supported"	ds
+1400a9138	read function returned funny value	"read function returned funny value"	ds
+1400a9160	%zx%s	"%zx%s"	ds
+1400a9168	Signaling end of chunked upload after trailers.	"Signaling end of chunked upload after trailers."	ds
+1400a9198	Signaling end of chunked upload via terminating chunk.	"Signaling end of chunked upload via terminating chunk."	ds
+1400a91d0	The requested document is not new enough	"The requested document is not new enough"	ds
+1400a9200	The requested document is not old enough	"The requested document is not old enough"	ds
+1400a9230	we are done reading and this is set to close, stop send	"we are done reading and this is set to close, stop send"	ds
+1400a9268	Failed to alloc scratch buffer	"Failed to alloc scratch buffer"	ds
+1400a9288	We are completely uploaded and fine	"We are completely uploaded and fine"	ds
+1400a92b0	select/poll returned error	"select/poll returned error"	ds
+1400a92d0	Done waiting for 100-continue	"Done waiting for 100-continue"	ds
+1400a92f0	transfer closed with %lld bytes remaining to read	"transfer closed with %lld bytes remaining to read"	ds
+1400a9328	No URL set	"No URL set"	ds
+1400a9338	cannot mix POSTFIELDS with RESUME_FROM	"cannot mix POSTFIELDS with RESUME_FROM"	ds
+1400a9360	User-Agent: %s
+	"User-Agent: %s\r\n"	ds
+1400a9378	The redirect target URL could not be parsed: %s	"The redirect target URL could not be parsed: %s"	ds
+1400a93a8	Clear auth, redirects to port from %u to %u	"Clear auth, redirects to port from %u to %u"	ds
+1400a93d8	Clear auth, redirects scheme from %s to %s	"Clear auth, redirects scheme from %s to %s"	ds
+1400a9408	Maximum (%ld) redirects followed	"Maximum (%ld) redirects followed"	ds
+1400a9430	Issue another request to this URL: '%s'	"Issue another request to this URL: '%s'"	ds
+1400a9458	Switch from POST to GET	"Switch from POST to GET"	ds
+1400a9470	Switch to %s	"Switch to %s"	ds
+1400a9480	REFUSED_STREAM, retrying a fresh connect	"REFUSED_STREAM, retrying a fresh connect"	ds
+1400a94b0	Connection died, tried %d times before giving up	"Connection died, tried %d times before giving up"	ds
+1400a94e8	Connection died, retrying a fresh connect (retry count: %d)	"Connection died, retrying a fresh connect (retry count: %d)"	ds
+1400a9528	state.rewindbeforesend = TRUE	"state.rewindbeforesend = TRUE"	ds
+1400a9548	0123456789abcdefghijklmnopqrstuvwxyz	"0123456789abcdefghijklmnopqrstuvwxyz"	ds
+1400a9570	0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ	"0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"	ds
+1400a95b8	Hostname in DNS cache was stale, zapped	"Hostname in DNS cache was stale, zapped"	ds
+1400a95e0	Hostname in DNS cache doesn't have needed family, zapped	"Hostname in DNS cache doesn't have needed family, zapped"	ds
+1400a9620	Shuffling %i addresses	"Shuffling %i addresses"	ds
+1400a9640	127.0.0.1	"127.0.0.1"	ds
+1400a964c	.onion	".onion"	ds
+1400a9658	.onion.	".onion."	ds
+1400a9660	Not resolving .onion address (RFC 7686)	"Not resolving .onion address (RFC 7686)"	ds
+1400a9688	Hostname %s was found in DNS cache	"Hostname %s was found in DNS cache"	ds
+1400a96b0	.localhost	".localhost"	ds
+1400a96c0	Bad syntax CURLOPT_RESOLVE removal entry '%s'	"Bad syntax CURLOPT_RESOLVE removal entry '%s'"	ds
+1400a96f0	Resolve address '%s' found illegal	"Resolve address '%s' found illegal"	ds
+1400a9718	Couldn't parse CURLOPT_RESOLVE entry '%s'	"Couldn't parse CURLOPT_RESOLVE entry '%s'"	ds
+1400a9748	RESOLVE %.*s:%d - old addresses discarded	"RESOLVE %.*s:%d - old addresses discarded"	ds
+1400a9778	 (non-permanent)	" (non-permanent)"	ds
+1400a9790	Added %.*s:%d:%s to DNS cache%s	"Added %.*s:%d:%s to DNS cache%s"	ds
+1400a97b0	RESOLVE *:%d using wildcard	"RESOLVE *:%d using wildcard"	ds
+1400a97cc	(none)	"(none)"	ds
+1400a97d8	Host %s:%d was resolved.	"Host %s:%d was resolved."	ds
+1400a97f8	too many IP, can't show	"too many IP, can't show"	ds
+1400a9810	IPv6: %s	"IPv6: %s"	ds
+1400a9820	IPv4: %s	"IPv4: %s"	ds
+1400a9830	Could not resolve %s: %s	"Could not resolve %s: %s"	ds
+1400a9888	HTTPS	"HTTPS"	ds
+1400a9898	Transfer-Encoding	"Transfer-Encoding"	ds
+1400a98b0	Proxy-Connection	"Proxy-Connection"	ds
+1400a98c8	Upgrade	"Upgrade"	ds
+1400a98d0	Connection	"Connection"	ds
+1400a98e0	Keep-Alive	"Keep-Alive"	ds
+1400a9a10	%s:%s	"%s:%s"	ds
+1400a9a18	%sAuthorization: Basic %s
+	"%sAuthorization: Basic %s\r\n"	ds
+1400a9a38	Authorization: Bearer %s
+	"Authorization: Bearer %s\r\n"	ds
+1400a9a58	Rewind stream before next send	"Rewind stream before next send"	ds
+1400a9a78	NTLM send, close instead of sending %lld bytes	"NTLM send, close instead of sending %lld bytes"	ds
+1400a9aa8	NEGOTIATE send, close instead of sending %lld bytes	"NEGOTIATE send, close instead of sending %lld bytes"	ds
+1400a9ae0	Please rewind output before next send	"Please rewind output before next send"	ds
+1400a9b08	Forcing HTTP/1.1 for NTLM	"Forcing HTTP/1.1 for NTLM"	ds
+1400a9b28	The requested URL returned error: %d	"The requested URL returned error: %d"	ds
+1400a9b50	AWS_SIGV4	"AWS_SIGV4"	ds
+1400a9b60	Negotiate	"Negotiate"	ds
+1400a9b78	Proxy-authorization	"Proxy-authorization"	ds
+1400a9b90	Authorization	"Authorization"	ds
+1400a9ba0	Basic	"Basic"	ds
+1400a9ba8	Bearer	"Bearer"	ds
+1400a9bb0	Proxy	"Proxy"	ds
+1400a9bb8	Server	"Server"	ds
+1400a9bc0	%s auth using %s with user '%s'	"%s auth using %s with user '%s'"	ds
+1400a9be0	Authentication problem. Ignoring this.	"Authentication problem. Ignoring this."	ds
+1400a9c08	Ignoring duplicate digest auth header.	"Ignoring duplicate digest auth header."	ds
+1400a9c30	Empty reply from server	"Empty reply from server"	ds
+1400a9c50	Expect	"Expect"	ds
+1400a9c58	100-continue	"100-continue"	ds
+1400a9c68	Expect:	"Expect:"	ds
+1400a9c70	Expect: 100-continue
+	"Expect: 100-continue\r\n"	ds
+1400a9c88	Malformatted trailing header, skipping trailer	"Malformatted trailing header, skipping trailer"	ds
+1400a9cb8	Host:	"Host:"	ds
+1400a9cc0	Content-Type:	"Content-Type:"	ds
+1400a9cd0	Content-Length:	"Content-Length:"	ds
+1400a9ce0	Connection:	"Connection:"	ds
+1400a9cf0	Transfer-Encoding:	"Transfer-Encoding:"	ds
+1400a9d08	Authorization:	"Authorization:"	ds
+1400a9d18	Cookie:	"Cookie:"	ds
+1400a9d28	Invalid TIMEVALUE	"Invalid TIMEVALUE"	ds
+1400a9d40	If-Modified-Since	"If-Modified-Since"	ds
+1400a9d58	If-Unmodified-Since	"If-Unmodified-Since"	ds
+1400a9d70	Last-Modified	"Last-Modified"	ds
+1400a9d80	%s: %s, %02d %s %4d %02d:%02d:%02d GMT
+	"%s: %s, %02d %s %4d %02d:%02d:%02d GMT\r\n"	ds
+1400a9db0	User-Agent	"User-Agent"	ds
+1400a9dc0	Host:%s
+	"Host:%s\r\n"	ds
+1400a9dd0	Host: %s%s%s
+	"Host: %s%s%s\r\n"	ds
+1400a9de0	Host: %s%s%s:%d
+	"Host: %s%s%s:%d\r\n"	ds
+1400a9df8	;type=	";type="	ds
+1400a9e00	;type=%c	";type=%c"	ds
+1400a9e10	Chunky upload is not supported by HTTP 1.0	"Chunky upload is not supported by HTTP 1.0"	ds
+1400a9e40	Transfer-Encoding: chunked
+	"Transfer-Encoding: chunked\r\n"	ds
+1400a9e60	Content-Length	"Content-Length"	ds
+1400a9e70	Content-Length: %lld
+	"Content-Length: %lld\r\n"	ds
+1400a9e88	Failed sending PUT request	"Failed sending PUT request"	ds
+1400a9ea8	Content-Length: 0
+
+	"Content-Length: 0\r\n\r\n"	ds
+1400a9ec0	Failed sending POST request	"Failed sending POST request"	ds
+1400a9ee0	Content-Type: application/x-www-form-urlencoded
+	"Content-Type: application/x-www-form-urlencoded\r\n"	ds
+1400a9f1c	0
+
+	"0\r\n\r\n"	ds
+1400a9f28	Failed sending HTTP POST request	"Failed sending HTTP POST request"	ds
+1400a9f50	Failed sending HTTP request	"Failed sending HTTP request"	ds
+1400a9f6c	Cookie	"Cookie"	ds
+1400a9f78	Cookie: 	"Cookie: "	ds
+1400a9f88	Restricted outgoing cookies due to header size, '%s' not sent	"Restricted outgoing cookies due to header size, '%s' not sent"	ds
+1400a9fd0	%s%s=%s	"%s%s=%s"	ds
+1400a9fe0	Range	"Range"	ds
+1400a9fe8	Range: bytes=%s
+	"Range: bytes=%s\r\n"	ds
+1400aa000	Content-Range	"Content-Range"	ds
+1400aa010	Content-Range: bytes 0-%lld/%lld
+	"Content-Range: bytes 0-%lld/%lld\r\n"	ds
+1400aa038	Content-Range: bytes %s%lld/%lld
+	"Content-Range: bytes %s%lld/%lld\r\n"	ds
+1400aa060	Content-Range: bytes %s/%lld
+	"Content-Range: bytes %s/%lld\r\n"	ds
+1400aa080	Could not seek stream	"Could not seek stream"	ds
+1400aa098	Could only read %lld bytes from the input	"Could only read %lld bytes from the input"	ds
+1400aa0c8	File already completely uploaded	"File already completely uploaded"	ds
+1400aa0f0	Ignoring the response-body	"Ignoring the response-body"	ds
+1400aa110	The entire document is already downloaded	"The entire document is already downloaded"	ds
+1400aa140	HTTP server doesn't seem to support byte ranges. Cannot resume.	"HTTP server doesn't seem to support byte ranges. Cannot resume."	ds
+1400aa180	Simulate an HTTP 304 response	"Simulate an HTTP 304 response"	ds
+1400aa1a0	%s?%s	"%s?%s"	ds
+1400aa1a8	Referer	"Referer"	ds
+1400aa1b0	Referer: %s
+	"Referer: %s\r\n"	ds
+1400aa1c0	Accept-Encoding	"Accept-Encoding"	ds
+1400aa1d0	Accept-Encoding: %s
+	"Accept-Encoding: %s\r\n"	ds
+1400aa1e8	Accept	"Accept"	ds
+1400aa1f0	Accept: */*
+	"Accept: */*\r\n"	ds
+1400aa208	Alt-Used	"Alt-Used"	ds
+1400aa218	Alt-Used: %s:%d
+	"Alt-Used: %s:%d\r\n"	ds
+1400aa230	Proxy-Connection: Keep-Alive
+	"Proxy-Connection: Keep-Alive\r\n"	ds
+1400aa250	 HTTP/%s
+%s%s%s%s%s%s%s%s%s%s%s%s	" HTTP/%s\r\n%s%s%s%s%s%s%s%s%s%s%s%s"	ds
+1400aa278	upload completely sent off: %lld out of %lld bytes	"upload completely sent off: %lld out of %lld bytes"	ds
+1400aa2b0	HTTP request too large	"HTTP request too large"	ds
+1400aa2c8	HTTP/	"HTTP/"	ds
+1400aa2d0	RTSP/	"RTSP/"	ds
+1400aa2d8	Maximum file size exceeded	"Maximum file size exceeded"	ds
+1400aa2f8	Overflow Content-Length: value	"Overflow Content-Length: value"	ds
+1400aa318	Invalid Content-Length: value	"Invalid Content-Length: value"	ds
+1400aa338	keep-alive	"keep-alive"	ds
+1400aa348	Proxy-Connection:	"Proxy-Connection:"	ds
+1400aa360	HTTP/1.0 proxy connection set to keep alive	"HTTP/1.0 proxy connection set to keep alive"	ds
+1400aa390	HTTP/1.1 proxy connection set close	"HTTP/1.1 proxy connection set close"	ds
+1400aa3b8	HTTP/1.0 connection set to keep alive	"HTTP/1.0 connection set to keep alive"	ds
+1400aa3e0	Content-Encoding:	"Content-Encoding:"	ds
+1400aa3f8	Retry-After:	"Retry-After:"	ds
+1400aa408	Content-Range:	"Content-Range:"	ds
+1400aa418	Last-Modified:	"Last-Modified:"	ds
+1400aa428	WWW-Authenticate:	"WWW-Authenticate:"	ds
+1400aa440	Proxy-authenticate:	"Proxy-authenticate:"	ds
+1400aa458	Persistent-Auth:	"Persistent-Auth:"	ds
+1400aa470	Negotiate: noauthpersist -> %d, header part: %s	"Negotiate: noauthpersist -> %d, header part: %s"	ds
+1400aa4a0	Location:	"Location:"	ds
+1400aa4b0	Strict-Transport-Security:	"Strict-Transport-Security:"	ds
+1400aa4d0	Illegal STS header skipped	"Illegal STS header skipped"	ds
+1400aa4f0	Alt-Svc:	"Alt-Svc:"	ds
+1400aa500	HTTP 1.0, assume close after body	"HTTP 1.0, assume close after body"	ds
+1400aa528	Nul byte in header	"Nul byte in header"	ds
+1400aa540	Header without colon	"Header without colon"	ds
+1400aa558	Too large response headers: %zu > %u	"Too large response headers: %zu > %u"	ds
+1400aa580	Received HTTP/0.9 when not allowed	"Received HTTP/0.9 when not allowed"	ds
+1400aa5a8	Received 101, Switching to HTTP/2	"Received 101, Switching to HTTP/2"	ds
+1400aa5d0	unexpected 101 response code	"unexpected 101 response code"	ds
+1400aa5f0	no chunk, no close, no size. Assume close to signal end	"no chunk, no close, no size. Assume close to signal end"	ds
+1400aa628	Connection closure while negotiating auth (HTTP 1.0?)	"Connection closure while negotiating auth (HTTP 1.0?)"	ds
+1400aa660	Got HTTP failure 417 while waiting for a 100	"Got HTTP failure 417 while waiting for a 100"	ds
+1400aa690	Got HTTP failure 417 while sending data	"Got HTTP failure 417 while sending data"	ds
+1400aa6b8	HTTP error before end of send, keep sending	"HTTP error before end of send, keep sending"	ds
+1400aa6e8	HTTP error before end of send, stop sending	"HTTP error before end of send, stop sending"	ds
+1400aa718	Keep sending data to get tossed away	"Keep sending data to get tossed away"	ds
+1400aa740	Unsupported HTTP/1 subversion in response	"Unsupported HTTP/1 subversion in response"	ds
+1400aa770	Unsupported HTTP version in response	"Unsupported HTTP version in response"	ds
+1400aa798	Unsupported response code in HTTP response	"Unsupported response code in HTTP response"	ds
+1400aa7c8	Unsupported HTTP version (%u.%d) in response	"Unsupported HTTP version (%u.%d) in response"	ds
+1400aa7f8	Lying server, not serving HTTP/2	"Lying server, not serving HTTP/2"	ds
+1400aa820	CONNECT	"CONNECT"	ds
+1400aa830	total 	"total "	ds
+1400aa838	rwx-tTsS	"rwx-tTsS"	ds
+1400aa848	0123456789-	"0123456789-"	ds
+1400aa858	APM0123456789:	"APM0123456789:"	ds
+1400aa880	%2lld:%02lld:%02lld	"%2lld:%02lld:%02lld"	ds
+1400aa898	%3lldd %02lldh	"%3lldd %02lldh"	ds
+1400aa8a8	%7lldd	"%7lldd"	ds
+1400aa8b0	%5lld	"%5lld"	ds
+1400aa8b8	%4lldk	"%4lldk"	ds
+1400aa8c0	%2lld.%0lldM	"%2lld.%0lldM"	ds
+1400aa8d0	%4lldM	"%4lldM"	ds
+1400aa8d8	%2lld.%0lldG	"%2lld.%0lldG"	ds
+1400aa8e8	%4lldG	"%4lldG"	ds
+1400aa8f0	%4lldT	"%4lldT"	ds
+1400aa8f8	%4lldP	"%4lldP"	ds
+1400aa900	** Resuming transfer from byte position %lld
+	"** Resuming transfer from byte position %lld\n"	ds
+1400aa930	  %% Total    %% Received %% Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+	"  %% Total    %% Received %% Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n"	ds
+1400aa9d8	
+%3lld %s  %3lld %s  %3lld %s  %s  %s %s %s %s %s	"\r%3lld %s  %3lld %s  %3lld %s  %s  %s %s %s %s %s"	ds
+1400aaa10	Callback aborted	"Callback aborted"	ds
+1400aaa2f	@Operation too slow. Less than %ld bytes/sec transferred the last %ld seconds	"@Operation too slow. Less than %ld bytes/sec transferred the last %ld seconds"	ds
+1400aaa80	No error	"No error"	ds
+1400aaa90	Unsupported protocol	"Unsupported protocol"	ds
+1400aaaa8	Failed initialization	"Failed initialization"	ds
+1400aaac0	URL using bad/illegal format or missing URL	"URL using bad/illegal format or missing URL"	ds
+1400aaaf0	A requested feature, protocol or option was not found built-in in this libcurl due to a build-time decision.	"A requested feature, protocol or option was not found built-in in this libcurl due to a build-time decision."	ds
+1400aab60	Couldn't resolve proxy name	"Couldn't resolve proxy name"	ds
+1400aab80	Couldn't resolve host name	"Couldn't resolve host name"	ds
+1400aaba0	Couldn't connect to server	"Couldn't connect to server"	ds
+1400aabc0	Weird server reply	"Weird server reply"	ds
+1400aabd8	Access denied to remote resource	"Access denied to remote resource"	ds
+1400aac00	FTP: The server failed to connect to data port	"FTP: The server failed to connect to data port"	ds
+1400aac30	FTP: Accepting server connect has timed out	"FTP: Accepting server connect has timed out"	ds
+1400aac60	FTP: The server did not accept the PRET command.	"FTP: The server did not accept the PRET command."	ds
+1400aac98	FTP: unknown PASS reply	"FTP: unknown PASS reply"	ds
+1400aacb0	FTP: unknown PASV reply	"FTP: unknown PASV reply"	ds
+1400aacc8	FTP: unknown 227 response format	"FTP: unknown 227 response format"	ds
+1400aacf0	FTP: can't figure out the host in the PASV response	"FTP: can't figure out the host in the PASV response"	ds
+1400aad28	Error in the HTTP2 framing layer	"Error in the HTTP2 framing layer"	ds
+1400aad50	FTP: couldn't set file type	"FTP: couldn't set file type"	ds
+1400aad70	Transferred a partial file	"Transferred a partial file"	ds
+1400aad90	FTP: couldn't retrieve (RETR failed) the specified file	"FTP: couldn't retrieve (RETR failed) the specified file"	ds
+1400aadc8	Quote command returned error	"Quote command returned error"	ds
+1400aade8	HTTP response code said error	"HTTP response code said error"	ds
+1400aae08	Failed writing received data to disk/application	"Failed writing received data to disk/application"	ds
+1400aae40	Upload failed (at start/before it took off)	"Upload failed (at start/before it took off)"	ds
+1400aae70	Failed to open/read local data from file/application	"Failed to open/read local data from file/application"	ds
+1400aaea8	Out of memory	"Out of memory"	ds
+1400aaeb8	Timeout was reached	"Timeout was reached"	ds
+1400aaed0	FTP: command PORT failed	"FTP: command PORT failed"	ds
+1400aaef0	FTP: command REST failed	"FTP: command REST failed"	ds
+1400aaf10	Requested range was not delivered by the server	"Requested range was not delivered by the server"	ds
+1400aaf40	Internal problem setting up the POST	"Internal problem setting up the POST"	ds
+1400aaf68	SSL connect error	"SSL connect error"	ds
+1400aaf80	Couldn't resume download	"Couldn't resume download"	ds
+1400aafa0	Couldn't read a file:// file	"Couldn't read a file:// file"	ds
+1400aafc0	LDAP: cannot bind	"LDAP: cannot bind"	ds
+1400aafd8	LDAP: search failed	"LDAP: search failed"	ds
+1400aaff0	A required function in the library was not found	"A required function in the library was not found"	ds
+1400ab028	Operation was aborted by an application callback	"Operation was aborted by an application callback"	ds
+1400ab060	A libcurl function was given a bad argument	"A libcurl function was given a bad argument"	ds
+1400ab090	Failed binding local connection end	"Failed binding local connection end"	ds
+1400ab0b8	Number of redirects hit maximum amount	"Number of redirects hit maximum amount"	ds
+1400ab0e0	An unknown option was passed in to libcurl	"An unknown option was passed in to libcurl"	ds
+1400ab110	Malformed option provided in a setopt	"Malformed option provided in a setopt"	ds
+1400ab138	Server returned nothing (no headers, no data)	"Server returned nothing (no headers, no data)"	ds
+1400ab168	SSL crypto engine not found	"SSL crypto engine not found"	ds
+1400ab188	Can not set SSL crypto engine as default	"Can not set SSL crypto engine as default"	ds
+1400ab1b8	Failed to initialise SSL crypto engine	"Failed to initialise SSL crypto engine"	ds
+1400ab1e0	Failed sending data to the peer	"Failed sending data to the peer"	ds
+1400ab200	Failure when receiving data from the peer	"Failure when receiving data from the peer"	ds
+1400ab230	Problem with the local SSL certificate	"Problem with the local SSL certificate"	ds
+1400ab258	Couldn't use specified SSL cipher	"Couldn't use specified SSL cipher"	ds
+1400ab280	SSL peer certificate or SSH remote key was not OK	"SSL peer certificate or SSH remote key was not OK"	ds
+1400ab2b8	Problem with the SSL CA cert (path? access rights?)	"Problem with the SSL CA cert (path? access rights?)"	ds
+1400ab2f0	Unrecognized or bad HTTP Content or Transfer-Encoding	"Unrecognized or bad HTTP Content or Transfer-Encoding"	ds
+1400ab328	Requested SSL level failed	"Requested SSL level failed"	ds
+1400ab348	Failed to shut down the SSL connection	"Failed to shut down the SSL connection"	ds
+1400ab370	Failed to load CRL file (path? access rights?, format?)	"Failed to load CRL file (path? access rights?, format?)"	ds
+1400ab3a8	Issuer check against peer certificate failed	"Issuer check against peer certificate failed"	ds
+1400ab3d8	Send failed since rewinding of the data stream failed	"Send failed since rewinding of the data stream failed"	ds
+1400ab410	Login denied	"Login denied"	ds
+1400ab420	TFTP: File Not Found	"TFTP: File Not Found"	ds
+1400ab438	TFTP: Access Violation	"TFTP: Access Violation"	ds
+1400ab450	Disk full or allocation exceeded	"Disk full or allocation exceeded"	ds
+1400ab478	TFTP: Illegal operation	"TFTP: Illegal operation"	ds
+1400ab490	TFTP: Unknown transfer ID	"TFTP: Unknown transfer ID"	ds
+1400ab4b0	Remote file already exists	"Remote file already exists"	ds
+1400ab4d0	TFTP: No such user	"TFTP: No such user"	ds
+1400ab4e8	Remote file not found	"Remote file not found"	ds
+1400ab500	Error in the SSH layer	"Error in the SSH layer"	ds
+1400ab518	Socket not ready for send/recv	"Socket not ready for send/recv"	ds
+1400ab538	RTSP CSeq mismatch or invalid CSeq	"RTSP CSeq mismatch or invalid CSeq"	ds
+1400ab560	RTSP session error	"RTSP session error"	ds
+1400ab578	Unable to parse FTP file list	"Unable to parse FTP file list"	ds
+1400ab598	Chunk callback failed	"Chunk callback failed"	ds
+1400ab5b0	The max connection limit is reached	"The max connection limit is reached"	ds
+1400ab5d8	SSL public key does not match pinned public key	"SSL public key does not match pinned public key"	ds
+1400ab608	SSL server certificate status verification FAILED	"SSL server certificate status verification FAILED"	ds
+1400ab640	Stream error in the HTTP/2 framing layer	"Stream error in the HTTP/2 framing layer"	ds
+1400ab670	API function called from within callback	"API function called from within callback"	ds
+1400ab6a0	An authentication function returned an error	"An authentication function returned an error"	ds
+1400ab6d0	HTTP/3 error	"HTTP/3 error"	ds
+1400ab6e0	QUIC connection error	"QUIC connection error"	ds
+1400ab6f8	proxy handshake error	"proxy handshake error"	ds
+1400ab710	SSL Client Certificate required	"SSL Client Certificate required"	ds
+1400ab730	Unrecoverable error in select/poll	"Unrecoverable error in select/poll"	ds
+1400ab758	A value or data field grew larger than allowed	"A value or data field grew larger than allowed"	ds
+1400ab788	Unknown error	"Unknown error"	ds
+1400ab798	An invalid CURLU pointer was passed as argument	"An invalid CURLU pointer was passed as argument"	ds
+1400ab7c8	An invalid 'part' argument was passed as argument	"An invalid 'part' argument was passed as argument"	ds
+1400ab800	Malformed input to a URL function	"Malformed input to a URL function"	ds
+1400ab828	Port number was not a decimal number between 0 and 65535	"Port number was not a decimal number between 0 and 65535"	ds
+1400ab868	Unsupported URL scheme	"Unsupported URL scheme"	ds
+1400ab880	URL decode error, most likely because of rubbish in the input	"URL decode error, most likely because of rubbish in the input"	ds
+1400ab8c0	A memory function failed	"A memory function failed"	ds
+1400ab8e0	Credentials was passed in the URL when prohibited	"Credentials was passed in the URL when prohibited"	ds
+1400ab918	An unknown part ID was passed to a URL API function	"An unknown part ID was passed to a URL API function"	ds
+1400ab950	No scheme part in the URL	"No scheme part in the URL"	ds
+1400ab970	No user part in the URL	"No user part in the URL"	ds
+1400ab988	No password part in the URL	"No password part in the URL"	ds
+1400ab9a8	No options part in the URL	"No options part in the URL"	ds
+1400ab9c8	No host part in the URL	"No host part in the URL"	ds
+1400ab9e0	No port part in the URL	"No port part in the URL"	ds
+1400ab9f8	No query part in the URL	"No query part in the URL"	ds
+1400aba18	No fragment part in the URL	"No fragment part in the URL"	ds
+1400aba38	No zoneid part in the URL	"No zoneid part in the URL"	ds
+1400aba58	Bad login part	"Bad login part"	ds
+1400aba68	Bad IPv6 address	"Bad IPv6 address"	ds
+1400aba80	Bad hostname	"Bad hostname"	ds
+1400aba90	Bad file:// URL	"Bad file:// URL"	ds
+1400abaa0	Unsupported number of slashes following scheme	"Unsupported number of slashes following scheme"	ds
+1400abad0	Bad scheme	"Bad scheme"	ds
+1400abae0	Bad path	"Bad path"	ds
+1400abaf0	Bad fragment	"Bad fragment"	ds
+1400abb00	Bad query	"Bad query"	ds
+1400abb10	Bad password	"Bad password"	ds
+1400abb20	Bad user	"Bad user"	ds
+1400abb30	libcurl lacks IDN support	"libcurl lacks IDN support"	ds
+1400abb50	A value or data field is larger than allowed	"A value or data field is larger than allowed"	ds
+1400abb80	CURLUcode unknown	"CURLUcode unknown"	ds
+1400abb98	Call interrupted	"Call interrupted"	ds
+1400abbb0	Bad file	"Bad file"	ds
+1400abbc0	Bad access	"Bad access"	ds
+1400abbd0	Bad argument	"Bad argument"	ds
+1400abbe0	Invalid arguments	"Invalid arguments"	ds
+1400abbf8	Out of file descriptors	"Out of file descriptors"	ds
+1400abc10	Call would block	"Call would block"	ds
+1400abc28	Blocking call in progress	"Blocking call in progress"	ds
+1400abc48	Descriptor is not a socket	"Descriptor is not a socket"	ds
+1400abc68	Need destination address	"Need destination address"	ds
+1400abc88	Bad message size	"Bad message size"	ds
+1400abca0	Bad protocol	"Bad protocol"	ds
+1400abcb0	Protocol option is unsupported	"Protocol option is unsupported"	ds
+1400abcd0	Protocol is unsupported	"Protocol is unsupported"	ds
+1400abce8	Socket is unsupported	"Socket is unsupported"	ds
+1400abd00	Operation not supported	"Operation not supported"	ds
+1400abd18	Address family not supported	"Address family not supported"	ds
+1400abd38	Protocol family not supported	"Protocol family not supported"	ds
+1400abd58	Address already in use	"Address already in use"	ds
+1400abd70	Address not available	"Address not available"	ds
+1400abd88	Network down	"Network down"	ds
+1400abd98	Network unreachable	"Network unreachable"	ds
+1400abdb0	Network has been reset	"Network has been reset"	ds
+1400abdc8	Connection was aborted	"Connection was aborted"	ds
+1400abde0	Connection was reset	"Connection was reset"	ds
+1400abdf8	No buffer space	"No buffer space"	ds
+1400abe08	Socket is already connected	"Socket is already connected"	ds
+1400abe28	Socket is not connected	"Socket is not connected"	ds
+1400abe40	Socket has been shut down	"Socket has been shut down"	ds
+1400abe60	Too many references	"Too many references"	ds
+1400abe78	Timed out	"Timed out"	ds
+1400abe88	Connection refused	"Connection refused"	ds
+1400abe9c	Loop??	"Loop??"	ds
+1400abea8	Name too long	"Name too long"	ds
+1400abeb8	Host down	"Host down"	ds
+1400abec8	Host unreachable	"Host unreachable"	ds
+1400abee0	Not empty	"Not empty"	ds
+1400abef0	Process limit reached	"Process limit reached"	ds
+1400abf08	Too many users	"Too many users"	ds
+1400abf18	Bad quota	"Bad quota"	ds
+1400abf28	Something is stale	"Something is stale"	ds
+1400abf40	Remote error	"Remote error"	ds
+1400abf50	Disconnected	"Disconnected"	ds
+1400abf60	Winsock library is not ready	"Winsock library is not ready"	ds
+1400abf80	Winsock library not initialised	"Winsock library not initialised"	ds
+1400abfa0	Winsock version not supported	"Winsock version not supported"	ds
+1400abfc0	Host not found	"Host not found"	ds
+1400abfd0	Host not found, try again	"Host not found, try again"	ds
+1400abff0	Unrecoverable error in call to nameserver	"Unrecoverable error in call to nameserver"	ds
+1400ac020	No data record of requested type	"No data record of requested type"	ds
+1400ac048	Unknown error %d (%#x)	"Unknown error %d (%#x)"	ds
+1400ac060	Unknown error %lu (0x%08lX)	"Unknown error %lu (0x%08lX)"	ds
+1400ac080	CRYPT_E_REVOKED	"CRYPT_E_REVOKED"	ds
+1400ac090	CRYPT_E_NO_REVOCATION_DLL	"CRYPT_E_NO_REVOCATION_DLL"	ds
+1400ac0b0	CRYPT_E_NO_REVOCATION_CHECK	"CRYPT_E_NO_REVOCATION_CHECK"	ds
+1400ac0d0	CRYPT_E_REVOCATION_OFFLINE	"CRYPT_E_REVOCATION_OFFLINE"	ds
+1400ac0f0	CRYPT_E_NOT_IN_REVOCATION_DATABASE	"CRYPT_E_NOT_IN_REVOCATION_DATABASE"	ds
+1400ac118	SEC_E_ALGORITHM_MISMATCH	"SEC_E_ALGORITHM_MISMATCH"	ds
+1400ac138	SEC_E_BAD_BINDINGS	"SEC_E_BAD_BINDINGS"	ds
+1400ac150	SEC_E_BAD_PKGID	"SEC_E_BAD_PKGID"	ds
+1400ac160	SEC_E_BUFFER_TOO_SMALL	"SEC_E_BUFFER_TOO_SMALL"	ds
+1400ac178	SEC_E_CANNOT_INSTALL	"SEC_E_CANNOT_INSTALL"	ds
+1400ac190	SEC_E_CANNOT_PACK	"SEC_E_CANNOT_PACK"	ds
+1400ac1a8	SEC_E_CERT_EXPIRED	"SEC_E_CERT_EXPIRED"	ds
+1400ac1c0	SEC_E_CERT_UNKNOWN	"SEC_E_CERT_UNKNOWN"	ds
+1400ac1d8	SEC_E_CERT_WRONG_USAGE	"SEC_E_CERT_WRONG_USAGE"	ds
+1400ac1f0	SEC_E_CONTEXT_EXPIRED	"SEC_E_CONTEXT_EXPIRED"	ds
+1400ac208	SEC_E_CROSSREALM_DELEGATION_FAILURE	"SEC_E_CROSSREALM_DELEGATION_FAILURE"	ds
+1400ac230	SEC_E_CRYPTO_SYSTEM_INVALID	"SEC_E_CRYPTO_SYSTEM_INVALID"	ds
+1400ac250	SEC_E_DECRYPT_FAILURE	"SEC_E_DECRYPT_FAILURE"	ds
+1400ac268	SEC_E_DELEGATION_POLICY	"SEC_E_DELEGATION_POLICY"	ds
+1400ac280	SEC_E_DELEGATION_REQUIRED	"SEC_E_DELEGATION_REQUIRED"	ds
+1400ac2a0	SEC_E_DOWNGRADE_DETECTED	"SEC_E_DOWNGRADE_DETECTED"	ds
+1400ac2c0	SEC_E_ENCRYPT_FAILURE	"SEC_E_ENCRYPT_FAILURE"	ds
+1400ac2d8	SEC_E_INCOMPLETE_CREDENTIALS	"SEC_E_INCOMPLETE_CREDENTIALS"	ds
+1400ac2f8	SEC_E_INCOMPLETE_MESSAGE	"SEC_E_INCOMPLETE_MESSAGE"	ds
+1400ac318	SEC_E_INSUFFICIENT_MEMORY	"SEC_E_INSUFFICIENT_MEMORY"	ds
+1400ac338	SEC_E_INTERNAL_ERROR	"SEC_E_INTERNAL_ERROR"	ds
+1400ac350	SEC_E_INVALID_HANDLE	"SEC_E_INVALID_HANDLE"	ds
+1400ac368	SEC_E_INVALID_PARAMETER	"SEC_E_INVALID_PARAMETER"	ds
+1400ac380	SEC_E_INVALID_TOKEN	"SEC_E_INVALID_TOKEN"	ds
+1400ac398	SEC_E_ISSUING_CA_UNTRUSTED	"SEC_E_ISSUING_CA_UNTRUSTED"	ds
+1400ac3b8	SEC_E_ISSUING_CA_UNTRUSTED_KDC	"SEC_E_ISSUING_CA_UNTRUSTED_KDC"	ds
+1400ac3d8	SEC_E_KDC_CERT_EXPIRED	"SEC_E_KDC_CERT_EXPIRED"	ds
+1400ac3f0	SEC_E_KDC_CERT_REVOKED	"SEC_E_KDC_CERT_REVOKED"	ds
+1400ac408	SEC_E_KDC_INVALID_REQUEST	"SEC_E_KDC_INVALID_REQUEST"	ds
+1400ac428	SEC_E_KDC_UNABLE_TO_REFER	"SEC_E_KDC_UNABLE_TO_REFER"	ds
+1400ac448	SEC_E_KDC_UNKNOWN_ETYPE	"SEC_E_KDC_UNKNOWN_ETYPE"	ds
+1400ac460	SEC_E_LOGON_DENIED	"SEC_E_LOGON_DENIED"	ds
+1400ac478	SEC_E_MAX_REFERRALS_EXCEEDED	"SEC_E_MAX_REFERRALS_EXCEEDED"	ds
+1400ac498	SEC_E_MESSAGE_ALTERED	"SEC_E_MESSAGE_ALTERED"	ds
+1400ac4b0	SEC_E_MULTIPLE_ACCOUNTS	"SEC_E_MULTIPLE_ACCOUNTS"	ds
+1400ac4c8	SEC_E_MUST_BE_KDC	"SEC_E_MUST_BE_KDC"	ds
+1400ac4e0	SEC_E_NOT_OWNER	"SEC_E_NOT_OWNER"	ds
+1400ac4f0	SEC_E_NO_AUTHENTICATING_AUTHORITY	"SEC_E_NO_AUTHENTICATING_AUTHORITY"	ds
+1400ac518	SEC_E_NO_CREDENTIALS	"SEC_E_NO_CREDENTIALS"	ds
+1400ac530	SEC_E_NO_IMPERSONATION	"SEC_E_NO_IMPERSONATION"	ds
+1400ac548	SEC_E_NO_IP_ADDRESSES	"SEC_E_NO_IP_ADDRESSES"	ds
+1400ac560	SEC_E_NO_KERB_KEY	"SEC_E_NO_KERB_KEY"	ds
+1400ac578	SEC_E_NO_PA_DATA	"SEC_E_NO_PA_DATA"	ds
+1400ac590	SEC_E_NO_S4U_PROT_SUPPORT	"SEC_E_NO_S4U_PROT_SUPPORT"	ds
+1400ac5b0	SEC_E_NO_TGT_REPLY	"SEC_E_NO_TGT_REPLY"	ds
+1400ac5c8	SEC_E_OUT_OF_SEQUENCE	"SEC_E_OUT_OF_SEQUENCE"	ds
+1400ac5e0	SEC_E_PKINIT_CLIENT_FAILURE	"SEC_E_PKINIT_CLIENT_FAILURE"	ds
+1400ac600	SEC_E_PKINIT_NAME_MISMATCH	"SEC_E_PKINIT_NAME_MISMATCH"	ds
+1400ac620	SEC_E_POLICY_NLTM_ONLY	"SEC_E_POLICY_NLTM_ONLY"	ds
+1400ac638	SEC_E_QOP_NOT_SUPPORTED	"SEC_E_QOP_NOT_SUPPORTED"	ds
+1400ac650	SEC_E_REVOCATION_OFFLINE_C	"SEC_E_REVOCATION_OFFLINE_C"	ds
+1400ac670	SEC_E_REVOCATION_OFFLINE_KDC	"SEC_E_REVOCATION_OFFLINE_KDC"	ds
+1400ac690	SEC_E_SECPKG_NOT_FOUND	"SEC_E_SECPKG_NOT_FOUND"	ds
+1400ac6a8	SEC_E_SECURITY_QOS_FAILED	"SEC_E_SECURITY_QOS_FAILED"	ds
+1400ac6c8	SEC_E_SHUTDOWN_IN_PROGRESS	"SEC_E_SHUTDOWN_IN_PROGRESS"	ds
+1400ac6e8	SEC_E_SMARTCARD_CERT_EXPIRED	"SEC_E_SMARTCARD_CERT_EXPIRED"	ds
+1400ac708	SEC_E_SMARTCARD_CERT_REVOKED	"SEC_E_SMARTCARD_CERT_REVOKED"	ds
+1400ac728	SEC_E_SMARTCARD_LOGON_REQUIRED	"SEC_E_SMARTCARD_LOGON_REQUIRED"	ds
+1400ac748	SEC_E_STRONG_CRYPTO_NOT_SUPPORTED	"SEC_E_STRONG_CRYPTO_NOT_SUPPORTED"	ds
+1400ac770	SEC_E_TARGET_UNKNOWN	"SEC_E_TARGET_UNKNOWN"	ds
+1400ac788	SEC_E_TIME_SKEW	"SEC_E_TIME_SKEW"	ds
+1400ac798	SEC_E_TOO_MANY_PRINCIPALS	"SEC_E_TOO_MANY_PRINCIPALS"	ds
+1400ac7b8	SEC_E_UNFINISHED_CONTEXT_DELETED	"SEC_E_UNFINISHED_CONTEXT_DELETED"	ds
+1400ac7e0	SEC_E_UNKNOWN_CREDENTIALS	"SEC_E_UNKNOWN_CREDENTIALS"	ds
+1400ac800	SEC_E_UNSUPPORTED_FUNCTION	"SEC_E_UNSUPPORTED_FUNCTION"	ds
+1400ac820	SEC_E_UNSUPPORTED_PREAUTH	"SEC_E_UNSUPPORTED_PREAUTH"	ds
+1400ac840	SEC_E_UNTRUSTED_ROOT	"SEC_E_UNTRUSTED_ROOT"	ds
+1400ac858	SEC_E_WRONG_CREDENTIAL_HANDLE	"SEC_E_WRONG_CREDENTIAL_HANDLE"	ds
+1400ac878	SEC_E_WRONG_PRINCIPAL	"SEC_E_WRONG_PRINCIPAL"	ds
+1400ac890	SEC_I_COMPLETE_AND_CONTINUE	"SEC_I_COMPLETE_AND_CONTINUE"	ds
+1400ac8b0	SEC_I_COMPLETE_NEEDED	"SEC_I_COMPLETE_NEEDED"	ds
+1400ac8c8	SEC_I_CONTEXT_EXPIRED	"SEC_I_CONTEXT_EXPIRED"	ds
+1400ac8e0	SEC_I_CONTINUE_NEEDED	"SEC_I_CONTINUE_NEEDED"	ds
+1400ac8f8	SEC_I_INCOMPLETE_CREDENTIALS	"SEC_I_INCOMPLETE_CREDENTIALS"	ds
+1400ac918	SEC_I_LOCAL_LOGON	"SEC_I_LOCAL_LOGON"	ds
+1400ac930	SEC_I_NO_LSA_CONTEXT	"SEC_I_NO_LSA_CONTEXT"	ds
+1400ac948	SEC_I_RENEGOTIATE	"SEC_I_RENEGOTIATE"	ds
+1400ac960	SEC_I_SIGNATURE_NEEDED	"SEC_I_SIGNATURE_NEEDED"	ds
+1400ac980	SEC_E_ILLEGAL_MESSAGE (0x%08X) - This error usually occurs when a fatal SSL/TLS alert is received (e.g. handshake failed). More detail may be available in the Windows System event log.	"SEC_E_ILLEGAL_MESSAGE (0x%08X) - This error usually occurs when a fatal SSL/TLS alert is received (e.g. handshake failed). More detail may be available in the Windows System event log."	ds
+1400aca40	%s (0x%08X) - %s	"%s (0x%08X) - %s"	ds
+1400aca58	%s (0x%08X)	"%s (0x%08X)"	ds
+1400acf0c	Monday	"Monday"	ds
+1400acf18	Tuesday	"Tuesday"	ds
+1400acf20	Wednesday	"Wednesday"	ds
+1400acf30	Thursday	"Thursday"	ds
+1400acf3c	Friday	"Friday"	ds
+1400acf48	Saturday	"Saturday"	ds
+1400acf54	Sunday	"Sunday"	ds
+1400acf68	%s%s.tmp	"%s%s.tmp"	ds
+1400acf78	ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789	"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"	ds
+1400ad3b0	CALG_MD2	"CALG_MD2"	ds
+1400ad3e0	CALG_SHA	"CALG_SHA"	ds
+1400ad3f0	CALG_SHA1	"CALG_SHA1"	ds
+1400ad400	CALG_MAC	"CALG_MAC"	ds
+1400ad410	CALG_RSA_SIGN	"CALG_RSA_SIGN"	ds
+1400ad420	CALG_DSS_SIGN	"CALG_DSS_SIGN"	ds
+1400ad430	CALG_NO_SIGN	"CALG_NO_SIGN"	ds
+1400ad440	CALG_RSA_KEYX	"CALG_RSA_KEYX"	ds
+1400ad450	CALG_DES	"CALG_DES"	ds
+1400ad460	CALG_3DES_112	"CALG_3DES_112"	ds
+1400ad470	CALG_3DES	"CALG_3DES"	ds
+1400ad480	CALG_DESX	"CALG_DESX"	ds
+1400ad4b0	CALG_SEAL	"CALG_SEAL"	ds
+1400ad4d0	CALG_DH_EPHEM	"CALG_DH_EPHEM"	ds
+1400ad4e0	CALG_AGREEDKEY_ANY	"CALG_AGREEDKEY_ANY"	ds
+1400ad4f8	CALG_HUGHES_MD5	"CALG_HUGHES_MD5"	ds
+1400ad508	CALG_SKIPJACK	"CALG_SKIPJACK"	ds
+1400ad528	CALG_CYLINK_MEK	"CALG_CYLINK_MEK"	ds
+1400ad538	CALG_SSL3_SHAMD5	"CALG_SSL3_SHAMD5"	ds
+1400ad550	CALG_SSL3_MASTER	"CALG_SSL3_MASTER"	ds
+1400ad568	CALG_SCHANNEL_MASTER_HASH	"CALG_SCHANNEL_MASTER_HASH"	ds
+1400ad588	CALG_SCHANNEL_MAC_KEY	"CALG_SCHANNEL_MAC_KEY"	ds
+1400ad5a0	CALG_SCHANNEL_ENC_KEY	"CALG_SCHANNEL_ENC_KEY"	ds
+1400ad5b8	CALG_PCT1_MASTER	"CALG_PCT1_MASTER"	ds
+1400ad5d0	CALG_SSL2_MASTER	"CALG_SSL2_MASTER"	ds
+1400ad5e8	CALG_TLS1_MASTER	"CALG_TLS1_MASTER"	ds
+1400ad610	CALG_HMAC	"CALG_HMAC"	ds
+1400ad630	CALG_HASH_REPLACE_OWF	"CALG_HASH_REPLACE_OWF"	ds
+1400ad648	CALG_AES_128	"CALG_AES_128"	ds
+1400ad658	CALG_AES_192	"CALG_AES_192"	ds
+1400ad668	CALG_AES_256	"CALG_AES_256"	ds
+1400ad678	CALG_AES	"CALG_AES"	ds
+1400ad688	CALG_SHA_256	"CALG_SHA_256"	ds
+1400ad698	CALG_SHA_384	"CALG_SHA_384"	ds
+1400ad6a8	CALG_SHA_512	"CALG_SHA_512"	ds
+1400ad6e8	CALG_ECDH_EPHEM	"CALG_ECDH_EPHEM"	ds
+1400ad6f8	schannel	"schannel"	ds
+1400ad708	schannel: TLS 1.3 not supported on Windows prior to 11	"schannel: TLS 1.3 not supported on Windows prior to 11"	ds
+1400ad740	USE_STRONG_CRYPTO	"USE_STRONG_CRYPTO"	ds
+1400ad758	SCH_USE_STRONG_CRYPTO	"SCH_USE_STRONG_CRYPTO"	ds
+1400ad770	CurrentUser	"CurrentUser"	ds
+1400ad780	LocalMachine	"LocalMachine"	ds
+1400ad790	CurrentService	"CurrentService"	ds
+1400ad7a0	Services	"Services"	ds
+1400ad7ac	Users	"Users"	ds
+1400ad7b8	CurrentUserGroupPolicy	"CurrentUserGroupPolicy"	ds
+1400ad7d0	LocalMachineGroupPolicy	"LocalMachineGroupPolicy"	ds
+1400ad7e8	LocalMachineEnterprise	"LocalMachineEnterprise"	ds
+1400ad800	schannel: disabled automatic use of client certificate	"schannel: disabled automatic use of client certificate"	ds
+1400ad838	schannel: enabled automatic use of client certificate	"schannel: enabled automatic use of client certificate"	ds
+1400ad870	SSL versions not supported	"SSL versions not supported"	ds
+1400ad890	Unrecognized parameter passed via CURLOPT_SSLVERSION	"Unrecognized parameter passed via CURLOPT_SSLVERSION"	ds
+1400ad8c8	schannel: Failed to get certificate location or file for %s	"schannel: Failed to get certificate location or file for %s"	ds
+1400ad908	(memory blob)	"(memory blob)"	ds
+1400ad918	schannel: certificate format compatibility error  for %s	"schannel: certificate format compatibility error  for %s"	ds
+1400ad958	schannel: Failed to read cert file %s	"schannel: Failed to read cert file %s"	ds
+1400ad980	schannel: Failed to import cert file %s, password is bad	"schannel: Failed to import cert file %s, password is bad"	ds
+1400ad9c0	schannel: Failed to import cert file %s, last error is 0x%lx	"schannel: Failed to import cert file %s, last error is 0x%lx"	ds
+1400ada00	schannel: Failed to get certificate from file %s, last error is 0x%lx	"schannel: Failed to get certificate from file %s, last error is 0x%lx"	ds
+1400ada48	(unknown)	"(unknown)"	ds
+1400ada60	schannel: Failed to open cert store %lx %s, last error is 0x%lx	"schannel: Failed to open cert store %lx %s, last error is 0x%lx"	ds
+1400adaa0	schannel: unable to allocate memory	"schannel: unable to allocate memory"	ds
+1400adac8	TLS_AES_256_GCM_SHA384	"TLS_AES_256_GCM_SHA384"	ds
+1400adae0	TLS_AES_128_GCM_SHA256	"TLS_AES_128_GCM_SHA256"	ds
+1400adaf8	TLS_CHACHA20_POLY1305_SHA256	"TLS_CHACHA20_POLY1305_SHA256"	ds
+1400adb18	TLS_AES_128_CCM_8_SHA256	"TLS_AES_128_CCM_8_SHA256"	ds
+1400adb38	TLS_AES_128_CCM_SHA256	"TLS_AES_128_CCM_SHA256"	ds
+1400adb50	schannel: Unknown TLS 1.3 cipher: %.*s	"schannel: Unknown TLS 1.3 cipher: %.*s"	ds
+1400adb78	schannel: All available TLS 1.3 ciphers were disabled	"schannel: All available TLS 1.3 ciphers were disabled"	ds
+1400adbb0	ChainingModeCCM	u"ChainingModeCCM"	unicode
+1400adbd8	ChainingModeGCM	u"ChainingModeGCM"	unicode
+1400adbf8	SHA384	u"SHA384"	unicode
+1400adc08	SHA256	u"SHA256"	unicode
+1400adc18	CHACHA20_POLY1305	u"CHACHA20_POLY1305"	unicode
+1400adc40	Microsoft Unified Security Protocol Provider	"Microsoft Unified Security Protocol Provider"	ds
+1400adc70	schannel: WARNING: This version of Schannel may negotiate a less-secure TLS version than TLS 1.3 because the user set an algorithm cipher list.	"schannel: WARNING: This version of Schannel may negotiate a less-secure TLS version than TLS 1.3 because the user set an algorithm cipher list."	ds
+1400add00	schannel: This version of Schannel does not support setting an algorithm cipher list and TLS 1.3 cipher list at the same time	"schannel: This version of Schannel does not support setting an algorithm cipher list and TLS 1.3 cipher list at the same time"	ds
+1400add80	schannel: Failed setting algorithm cipher list	"schannel: Failed setting algorithm cipher list"	ds
+1400addb0	schannel: AcquireCredentialsHandle failed: %s	"schannel: AcquireCredentialsHandle failed: %s"	ds
+1400adde0	schannel: Windows version is old and may not be able to connect to some servers due to lack of SNI, algorithms, etc.	"schannel: Windows version is old and may not be able to connect to some servers due to lack of SNI, algorithms, etc."	ds
+1400ade58	wine_get_version	"wine_get_version"	ds
+1400ade6c	ntdll	"ntdll"	ds
+1400ade80	schannel: this version of Windows is too old to support certificate verification via CA bundle file.	"schannel: this version of Windows is too old to support certificate verification via CA bundle file."	ds
+1400adee8	schannel: using IP address, SNI is not supported by OS.	"schannel: using IP address, SNI is not supported by OS."	ds
+1400adf20	Error setting ALPN	"Error setting ALPN"	ds
+1400adf38	ALPN: curl offers %s	"ALPN: curl offers %s"	ds
+1400adf50	schannel: initial InitializeSecurityContext failed: %s	"schannel: initial InitializeSecurityContext failed: %s"	ds
+1400adf88	schannel: SNI or certificate check failed: %s	"schannel: SNI or certificate check failed: %s"	ds
+1400adfc0	schannel: failed to send initial handshake data: sent %zd of %lu bytes	"schannel: failed to send initial handshake data: sent %zd of %lu bytes"	ds
+1400ae008	schannel: unable to re-allocate memory	"schannel: unable to re-allocate memory"	ds
+1400ae030	schannel: failed to receive handshake, SSL/TLS connection failed	"schannel: failed to receive handshake, SSL/TLS connection failed"	ds
+1400ae080	schannel: failed to send next handshake data: sent %zd of %lu bytes	"schannel: failed to send next handshake data: sent %zd of %lu bytes"	ds
+1400ae0c8	schannel: next InitializeSecurityContext failed: %s	"schannel: next InitializeSecurityContext failed: %s"	ds
+1400ae100	schannel: %s	"schannel: %s"	ds
+1400ae110	SSL: public key does not match pinned public key	"SSL: public key does not match pinned public key"	ds
+1400ae148	schannel: failed to setup sequence detection	"schannel: failed to setup sequence detection"	ds
+1400ae178	schannel: failed to setup replay detection	"schannel: failed to setup replay detection"	ds
+1400ae1a8	schannel: failed to setup confidentiality	"schannel: failed to setup confidentiality"	ds
+1400ae1d8	schannel: failed to setup memory allocation	"schannel: failed to setup memory allocation"	ds
+1400ae208	schannel: failed to setup stream orientation	"schannel: failed to setup stream orientation"	ds
+1400ae238	schannel: failed to retrieve ALPN result	"schannel: failed to retrieve ALPN result"	ds
+1400ae268	schannel: server selected an ALPN protocol too late	"schannel: server selected an ALPN protocol too late"	ds
+1400ae2a0	schannel: failed to store credential handle	"schannel: failed to store credential handle"	ds
+1400ae2d0	schannel: failed to retrieve remote cert context	"schannel: failed to retrieve remote cert context"	ds
+1400ae308	SSL/TLS connection timeout	"SSL/TLS connection timeout"	ds
+1400ae328	select/poll on SSL/TLS socket, errno: %d	"select/poll on SSL/TLS socket, errno: %d"	ds
+1400ae358	schannel: timed out sending data (bytes sent: %zd)	"schannel: timed out sending data (bytes sent: %zd)"	ds
+1400ae390	select/poll on SSL socket, errno: %d	"select/poll on SSL socket, errno: %d"	ds
+1400ae3b8	schannel: enough decrypted data is already available	"schannel: enough decrypted data is already available"	ds
+1400ae3f0	schannel: an unrecoverable error occurred in a prior call	"schannel: an unrecoverable error occurred in a prior call"	ds
+1400ae430	schannel: server indicated shutdown in a prior call	"schannel: server indicated shutdown in a prior call"	ds
+1400ae468	schannel: recv returned CURLE_RECV_ERROR	"schannel: recv returned CURLE_RECV_ERROR"	ds
+1400ae498	schannel: recv returned error %d	"schannel: recv returned error %d"	ds
+1400ae4c0	schannel: remote party requests renegotiation	"schannel: remote party requests renegotiation"	ds
+1400ae4f0	schannel: can't renegotiate, an error is pending	"schannel: can't renegotiate, an error is pending"	ds
+1400ae528	schannel: renegotiating SSL/TLS connection	"schannel: renegotiating SSL/TLS connection"	ds
+1400ae558	schannel: renegotiation failed	"schannel: renegotiation failed"	ds
+1400ae578	schannel: SSL/TLS connection renegotiated	"schannel: SSL/TLS connection renegotiated"	ds
+1400ae5a8	schannel: server closed the connection	"schannel: server closed the connection"	ds
+1400ae5d0	schannel: failed to decrypt data, need more data	"schannel: failed to decrypt data, need more data"	ds
+1400ae608	schannel: failed to read data from server: %s	"schannel: failed to read data from server: %s"	ds
+1400ae638	schannel: server closed abruptly (missing close_notify)	"schannel: server closed abruptly (missing close_notify)"	ds
+1400ae670	schannel: shutting down SSL/TLS connection with %s port %d	"schannel: shutting down SSL/TLS connection with %s port %d"	ds
+1400ae6b0	schannel: ApplyControlToken failure: %s	"schannel: ApplyControlToken failure: %s"	ds
+1400ae6d8	schannel: failed to send close msg: %s (bytes written: %zd)	"schannel: failed to send close msg: %s (bytes written: %zd)"	ds
+1400ae718	Schannel	"Schannel"	ds
+1400ae728	schannel: Failed to read remote certificate context: %s	"schannel: Failed to read remote certificate context: %s"	ds
+1400ae760	SSL: failed retrieving public key from server certificate	"SSL: failed retrieving public key from server certificate"	ds
+1400ae7a0	ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=	"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/="	ds
+1400ae7f0	ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_	"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_"	ds
+1400ae938	/MATCH:	"/MATCH:"	ds
+1400ae944	/FIND:	"/FIND:"	ds
+1400ae950	lookup word is missing	"lookup word is missing"	ds
+1400ae968	default	"default"	ds
+1400ae978	CLIENT libcurl 8.6.0-DEV
+MATCH %s %s %s
+QUIT
+	"CLIENT libcurl 8.6.0-DEV\r\nMATCH %s %s %s\r\nQUIT\r\n"	ds
+1400ae9b0	Failed sending DICT request	"Failed sending DICT request"	ds
+1400ae9d0	/DEFINE:	"/DEFINE:"	ds
+1400ae9e0	/LOOKUP:	"/LOOKUP:"	ds
+1400ae9f0	CLIENT libcurl 8.6.0-DEV
+DEFINE %s %s
+QUIT
+	"CLIENT libcurl 8.6.0-DEV\r\nDEFINE %s %s\r\nQUIT\r\n"	ds
+1400aea20	CLIENT libcurl 8.6.0-DEV
+%s
+QUIT
+	"CLIENT libcurl 8.6.0-DEV\r\n%s\r\nQUIT\r\n"	ds
+1400aecc0	BINARY	"BINARY"	ds
+1400aecd8	SUPPRESS GO AHEAD	"SUPPRESS GO AHEAD"	ds
+1400aecf4	STATUS	"STATUS"	ds
+1400aed00	TIMING MARK	"TIMING MARK"	ds
+1400aed24	NAOCRD	"NAOCRD"	ds
+1400aed2c	NAOHTS	"NAOHTS"	ds
+1400aed34	NAOHTD	"NAOHTD"	ds
+1400aed3c	NAOFFD	"NAOFFD"	ds
+1400aed44	NAOVTS	"NAOVTS"	ds
+1400aed4c	NAOVTD	"NAOVTD"	ds
+1400aed54	NAOLFD	"NAOLFD"	ds
+1400aed60	EXTEND ASCII	"EXTEND ASCII"	ds
+1400aed70	LOGOUT	"LOGOUT"	ds
+1400aed78	BYTE MACRO	"BYTE MACRO"	ds
+1400aed88	DE TERMINAL	"DE TERMINAL"	ds
+1400aed94	SUPDUP	"SUPDUP"	ds
+1400aeda0	SUPDUP OUTPUT	"SUPDUP OUTPUT"	ds
+1400aedb0	SEND LOCATION	"SEND LOCATION"	ds
+1400aedc0	TERM TYPE	"TERM TYPE"	ds
+1400aedd0	END OF RECORD	"END OF RECORD"	ds
+1400aede0	TACACS UID	"TACACS UID"	ds
+1400aedf0	OUTPUT MARKING	"OUTPUT MARKING"	ds
+1400aee00	TTYLOC	"TTYLOC"	ds
+1400aee08	3270 REGIME	"3270 REGIME"	ds
+1400aee14	X3 PAD	"X3 PAD"	ds
+1400aee28	TERM SPEED	"TERM SPEED"	ds
+1400aee34	LFLOW	"LFLOW"	ds
+1400aee40	LINEMODE	"LINEMODE"	ds
+1400aee50	XDISPLOC	"XDISPLOC"	ds
+1400aee60	OLD-ENVIRON	"OLD-ENVIRON"	ds
+1400aee70	AUTHENTICATION	"AUTHENTICATION"	ds
+1400aee80	ENCRYPT	"ENCRYPT"	ds
+1400aee88	NEW-ENVIRON	"NEW-ENVIRON"	ds
+1400aeea0	ABORT	"ABORT"	ds
+1400aeeb4	DMARK	"DMARK"	ds
+1400aeefc	TELNET	"TELNET"	ds
+1400aef08	%s IAC %s	"%s IAC %s"	ds
+1400aef18	%s IAC %d	"%s IAC %d"	ds
+1400aef24	EXOPL	"EXOPL"	ds
+1400aef30	%s %s %s	"%s %s %s"	ds
+1400aef40	%s %s %d	"%s %s %d"	ds
+1400aef50	%s %d %d	"%s %d %d"	ds
+1400aef60	Sending data failed (%d)	"Sending data failed (%d)"	ds
+1400aef90	%s IAC SB 	"%s IAC SB "	ds
+1400aefa0	(terminated by 	"(terminated by "	ds
+1400aefb8	, not IAC SE) 	", not IAC SE) "	ds
+1400aefc8	(Empty suboption?)	"(Empty suboption?)"	ds
+1400aefe0	%s (unsupported)	"%s (unsupported)"	ds
+1400aeff8	%d (unknown)	"%d (unknown)"	ds
+1400af008	Width: %d ; Height: %d	"Width: %d ; Height: %d"	ds
+1400af024	 SEND	" SEND"	ds
+1400af030	 INFO/REPLY	" INFO/REPLY"	ds
+1400af03c	 NAME	" NAME"	ds
+1400af044	 "%s"	" \"%s\""	ds
+1400af054	 %.2x	" %.2x"	ds
+1400af060	USER,%s	"USER,%s"	ds
+1400af068	TTYPE	"TTYPE"	ds
+1400af070	NEW_ENV	"NEW_ENV"	ds
+1400af080	Syntax error in telnet option: %s	"Syntax error in telnet option: %s"	ds
+1400af0a8	Unknown telnet option %s	"Unknown telnet option %s"	ds
+1400af0c8	%c%c%c%c%s%c%c	"%c%c%c%c%s%c%c"	ds
+1400af0d8	%c%c%c%c	"%c%c%c%c"	ds
+1400af0f0	%c%.*s%c%s	"%c%.*s%c%s"	ds
+1400af108	In SUBOPTION processing, RCVD	"In SUBOPTION processing, RCVD"	ds
+1400af130	WSACreateEvent failed (%d)	"WSACreateEvent failed (%d)"	ds
+1400af150	WSAEnumNetworkEvents failed (%d)	"WSAEnumNetworkEvents failed (%d)"	ds
+1400af178	Time-out	"Time-out"	ds
+1400af188	WSACloseEvent failed (%d)	"WSACloseEvent failed (%d)"	ds
+1400af248	set timeouts for state %d; Total % lld, retry %d maxtry %d	"set timeouts for state %d; Total % lld, retry %d maxtry %d"	ds
+1400af288	Malformed ACK packet, rejecting	"Malformed ACK packet, rejecting"	ds
+1400af2a8	got option=(%s) value=(%s)	"got option=(%s) value=(%s)"	ds
+1400af2c8	blksize	"blksize"	ds
+1400af2d0	invalid blocksize value in OACK packet	"invalid blocksize value in OACK packet"	ds
+1400af2f8	blksize is larger than max supported	"blksize is larger than max supported"	ds
+1400af320	%s (%d)	"%s (%d)"	ds
+1400af328	blksize is smaller than min supported	"blksize is smaller than min supported"	ds
+1400af350	server requested blksize larger than allocated	"server requested blksize larger than allocated"	ds
+1400af380	%s (%ld)	"%s (%ld)"	ds
+1400af390	requested	"requested"	ds
+1400af3a0	blksize parsed from OACK	"blksize parsed from OACK"	ds
+1400af3c0	%s (%d) %s (%d)	"%s (%d) %s (%d)"	ds
+1400af3d0	tsize	"tsize"	ds
+1400af3d8	tsize parsed from OACK	"tsize parsed from OACK"	ds
+1400af3f0	invalid tsize -:%s:- value in OACK packet	"invalid tsize -:%s:- value in OACK packet"	ds
+1400af420	Connected for transmit	"Connected for transmit"	ds
+1400af438	Connected for receive	"Connected for receive"	ds
+1400af450	octet	"octet"	ds
+1400af458	netascii	"netascii"	ds
+1400af468	TFTP file name too long	"TFTP file name too long"	ds
+1400af480	%s%c%s%c	"%s%c%s%c"	ds
+1400af498	timeout	"timeout"	ds
+1400af4a0	TFTP buffer too small for options	"TFTP buffer too small for options"	ds
+1400af4c8	tftp_send_first: internal error	"tftp_send_first: internal error"	ds
+1400af4e8	Received last DATA packet block %d again.	"Received last DATA packet block %d again."	ds
+1400af518	Received unexpected DATA packet block %d, expecting block %d	"Received unexpected DATA packet block %d, expecting block %d"	ds
+1400af558	Timeout waiting for block %d ACK.  Retries = %d	"Timeout waiting for block %d ACK.  Retries = %d"	ds
+1400af588	tftp_rx: internal error	"tftp_rx: internal error"	ds
+1400af5a0	Received ACK for block %d, expecting %d	"Received ACK for block %d, expecting %d"	ds
+1400af5c8	tftp_tx: giving up waiting for block %d ack	"tftp_tx: giving up waiting for block %d ack"	ds
+1400af5f8	tftp_tx: internal error, event: %i	"tftp_tx: internal error, event: %i"	ds
+1400af620	TFTP finished	"TFTP finished"	ds
+1400af630	Internal state machine error	"Internal state machine error"	ds
+1400af650	bind() failed; %s	"bind() failed; %s"	ds
+1400af668	Received too short packet	"Received too short packet"	ds
+1400af688	TFTP error: %s	"TFTP error: %s"	ds
+1400af698	Internal error: Unexpected packet	"Internal error: Unexpected packet"	ds
+1400af6bc	;mode=	";mode="	ds
+1400af800	Microsoft Corporation.	"Microsoft Corporation."	ds
+1400af818	LDAP local: LDAP Vendor = %s ; LDAP Version = %d	"LDAP local: LDAP Vendor = %s ; LDAP Version = %d"	ds
+1400af850	LDAP local: %s	"LDAP local: %s"	ds
+1400af860	Bad LDAP URL: %s	"Bad LDAP URL: %s"	ds
+1400af878	encrypted	"encrypted"	ds
+1400af888	cleartext	"cleartext"	ds
+1400af898	LDAP local: trying to establish %s connection	"LDAP local: trying to establish %s connection"	ds
+1400af8c8	LDAP local: explicit TLS not supported	"LDAP local: explicit TLS not supported"	ds
+1400af8f0	LDAP local: Cannot connect to %s:%u	"LDAP local: Cannot connect to %s:%u"	ds
+1400af918	LDAP local: bind via ldap_win_bind %s	"LDAP local: bind via ldap_win_bind %s"	ds
+1400af940	LDAP remote: %s	"LDAP remote: %s"	ds
+1400af958	;binary	";binary"	ds
+1400af960	There are more than %d entries	"There are more than %d entries"	ds
+1400af988	onetree	"onetree"	ds
+1400af9a0	subtree	"subtree"	ds
+1400afad0	GOPHER	"GOPHER"	ds
+1400afad8	GOPHERS	"GOPHERS"	ds
+1400afae0	Failed sending Gopher request	"Failed sending Gopher request"	ds
+1400afb08	IMAPS	"IMAPS"	ds
+1400afc78	CAPABILITY	"CAPABILITY"	ds
+1400afc8c	STORE	"STORE"	ds
+1400afc94	FETCH	"FETCH"	ds
+1400afc9c	SELECT	"SELECT"	ds
+1400afca8	EXAMINE	"EXAMINE"	ds
+1400afcb0	SEARCH	"SEARCH"	ds
+1400afcb8	EXPUNGE	"EXPUNGE"	ds
+1400afcd0	GETQUOTAROOT	"GETQUOTAROOT"	ds
+1400afce8	Unexpected continuation response	"Unexpected continuation response"	ds
+1400afd10	STARTTLS	"STARTTLS"	ds
+1400afd20	LOGIN %s %s	"LOGIN %s %s"	ds
+1400afd30	AUTHENTICATE %s %s	"AUTHENTICATE %s %s"	ds
+1400afd48	AUTHENTICATE %s	"AUTHENTICATE %s"	ds
+1400afd58	No known authentication mechanisms supported	"No known authentication mechanisms supported"	ds
+1400afd88	LIST "%s" *	"LIST \"%s\" *"	ds
+1400afd98	Cannot SELECT without a mailbox.	"Cannot SELECT without a mailbox."	ds
+1400afdc0	SELECT %s	"SELECT %s"	ds
+1400afdd0	UID FETCH %s BODY[%s]<%s>	"UID FETCH %s BODY[%s]<%s>"	ds
+1400afdf0	UID FETCH %s BODY[%s]	"UID FETCH %s BODY[%s]"	ds
+1400afe08	FETCH %s BODY[%s]<%s>	"FETCH %s BODY[%s]<%s>"	ds
+1400afe20	FETCH %s BODY[%s]	"FETCH %s BODY[%s]"	ds
+1400afe38	Cannot FETCH without a UID.	"Cannot FETCH without a UID."	ds
+1400afe58	Cannot APPEND without a mailbox.	"Cannot APPEND without a mailbox."	ds
+1400afe80	Mime-Version	"Mime-Version"	ds
+1400afe90	Mime-Version: 1.0	"Mime-Version: 1.0"	ds
+1400afea8	Cannot APPEND with unknown input file size	"Cannot APPEND with unknown input file size"	ds
+1400afed8	APPEND %s (\Seen) {%lld}	"APPEND %s (\\Seen) {%lld}"	ds
+1400afef8	Cannot SEARCH without a query string.	"Cannot SEARCH without a query string."	ds
+1400aff20	SEARCH %s	"SEARCH %s"	ds
+1400aff30	PREAUTH connection, already authenticated	"PREAUTH connection, already authenticated"	ds
+1400aff60	Got unexpected imap-server response	"Got unexpected imap-server response"	ds
+1400aff84	AUTH=	"AUTH="	ds
+1400aff90	STARTTLS not available.	"STARTTLS not available."	ds
+1400affa8	STARTTLS denied	"STARTTLS denied"	ds
+1400affb8	Authentication cancelled	"Authentication cancelled"	ds
+1400affd8	Access denied. %c	"Access denied. %c"	ds
+1400afff0	OK [UIDVALIDITY 	"OK [UIDVALIDITY "	ds
+1400b0008	Mailbox UIDVALIDITY has changed	"Mailbox UIDVALIDITY has changed"	ds
+1400b0028	Select failed	"Select failed"	ds
+1400b0038	Found %lld bytes to download	"Found %lld bytes to download"	ds
+1400b0058	Written %zu bytes, %llu bytes are left for transfer	"Written %zu bytes, %llu bytes are left for transfer"	ds
+1400b0090	Failed to parse FETCH response.	"Failed to parse FETCH response."	ds
+1400b00b0	%c%03d	"%c%03d"	ds
+1400b00b8	%s %s	"%s %s"	ds
+1400b00c0	() {%*]\"	"() {%*]\\\""	ds
+1400b00d0	AUTH=+LOGIN	"AUTH=+LOGIN"	ds
+1400b00e0	UIDVALIDITY	"UIDVALIDITY"	ds
+1400b00f0	MAILINDEX	"MAILINDEX"	ds
+1400b0100	SECTION	"SECTION"	ds
+1400b0108	PARTIAL	"PARTIAL"	ds
+1400b0118	POP3S	"POP3S"	ds
+1400b0298	USER %s	"USER %s"	ds
+1400b02a0	APOP %s %s	"APOP %s %s"	ds
+1400b02b0	AUTH %s %s	"AUTH %s %s"	ds
+1400b02c0	AUTH %s	"AUTH %s"	ds
+1400b02d8	Got unexpected pop3-server response	"Got unexpected pop3-server response"	ds
+1400b0300	STLS not supported.	"STLS not supported."	ds
+1400b0318	Authentication failed: %d	"Authentication failed: %d"	ds
+1400b0338	PASS %s	"PASS %s"	ds
+1400b0340	+APOP	"+APOP"	ds
+1400b0358	SMTPS	"SMTPS"	ds
+1400b04c8	EHLO %s	"EHLO %s"	ds
+1400b04d0	HELO %s	"HELO %s"	ds
+1400b04d8	 SMTPUTF8	" SMTPUTF8"	ds
+1400b04e8	VRFY %s%s%s%s	"VRFY %s%s%s%s"	ds
+1400b0500	%s %s%s	"%s %s%s"	ds
+1400b0510	<%s@%s>	"<%s@%s>"	ds
+1400b0524	 SIZE=	" SIZE="	ds
+1400b052c	 AUTH=	" AUTH="	ds
+1400b0538	MAIL FROM:%s%s%s%s%s%s	"MAIL FROM:%s%s%s%s%s%s"	ds
+1400b0550	RCPT TO:<%s@%s>	"RCPT TO:<%s@%s>"	ds
+1400b0560	RCPT TO:<%s>	"RCPT TO:<%s>"	ds
+1400b0570	Got unexpected smtp-server response: %d	"Got unexpected smtp-server response: %d"	ds
+1400b0598	STARTTLS denied, code %d	"STARTTLS denied, code %d"	ds
+1400b05b8	Remote access denied: %d	"Remote access denied: %d"	ds
+1400b05d8	STARTTLS not supported.	"STARTTLS not supported."	ds
+1400b05f0	Unexpectedly short EHLO response	"Unexpectedly short EHLO response"	ds
+1400b0618	Command failed: %d	"Command failed: %d"	ds
+1400b0630	MAIL failed: %d	"MAIL failed: %d"	ds
+1400b0640	RCPT failed: %d	"RCPT failed: %d"	ds
+1400b0650	RCPT failed: %d (last error)	"RCPT failed: %d (last error)"	ds
+1400b0678	DATA failed: %d	"DATA failed: %d"	ds
+1400b07f8	Error accept()ing server connect	"Error accept()ing server connect"	ds
+1400b0820	Connection accepted from server	"Connection accepted from server"	ds
+1400b0840	Checking for server connect	"Checking for server connect"	ds
+1400b0860	Accept timeout occurred while waiting server connect	"Accept timeout occurred while waiting server connect"	ds
+1400b0898	There is negative response in cache while serv connect	"There is negative response in cache while serv connect"	ds
+1400b08d0	Error while waiting for server connect	"Error while waiting for server connect"	ds
+1400b08f8	Ready to accept data connection from server	"Ready to accept data connection from server"	ds
+1400b0928	Ctrl conn has data while waiting for data conn	"Ctrl conn has data while waiting for data conn"	ds
+1400b0958	Preparing for accepting server on data port	"Preparing for accepting server on data port"	ds
+1400b0988	We got a 421 - timeout	"We got a 421 - timeout"	ds
+1400b09a0	FTP response timeout	"FTP response timeout"	ds
+1400b09b8	FTP response aborted due to select/poll error: %d	"FTP response aborted due to select/poll error: %d"	ds
+1400b09f0	CWD %s	"CWD %s"	ds
+1400b09f8	getsockname() failed: %s	"getsockname() failed: %s"	ds
+1400b0a18	failed to resolve the address provided to PORT: %s	"failed to resolve the address provided to PORT: %s"	ds
+1400b0a50	socket failure: %s	"socket failure: %s"	ds
+1400b0a68	bind(port=%hu) on non-local address failed: %s	"bind(port=%hu) on non-local address failed: %s"	ds
+1400b0a98	bind(port=%hu) failed: %s	"bind(port=%hu) failed: %s"	ds
+1400b0ab8	bind() failed, we ran out of ports	"bind() failed, we ran out of ports"	ds
+1400b0ae0	%s |%d|%s|%hu|	"%s |%d|%s|%hu|"	ds
+1400b0af0	Failure sending EPRT command: %s	"Failure sending EPRT command: %s"	ds
+1400b0b14	,%d,%d	",%d,%d"	ds
+1400b0b20	Failure sending PORT command: %s	"Failure sending PORT command: %s"	ds
+1400b0b48	Connect data stream passively	"Connect data stream passively"	ds
+1400b0b70	PRET %s	"PRET %s"	ds
+1400b0b78	PRET STOR %s	"PRET STOR %s"	ds
+1400b0b88	PRET RETR %s	"PRET RETR %s"	ds
+1400b0b98	REST %d	"REST %d"	ds
+1400b0ba0	SIZE %s	"SIZE %s"	ds
+1400b0ba8	MDTM %s	"MDTM %s"	ds
+1400b0bb0	Failed to read data	"Failed to read data"	ds
+1400b0bc8	APPE %s	"APPE %s"	ds
+1400b0bd0	STOR %s	"STOR %s"	ds
+1400b0bd8	RETR %s	"RETR %s"	ds
+1400b0be0	Failed EPSV attempt, exiting	"Failed EPSV attempt, exiting"	ds
+1400b0c00	Failed EPSV attempt. Disabling EPSV	"Failed EPSV attempt. Disabling EPSV"	ds
+1400b0c30	Illegal port number in EPSV reply	"Illegal port number in EPSV reply"	ds
+1400b0c58	Weirdly formatted EPSV reply	"Weirdly formatted EPSV reply"	ds
+1400b0c78	Couldn't interpret the 227-response	"Couldn't interpret the 227-response"	ds
+1400b0ca0	Skip %u.%u.%u.%u for data connection, reuse %s instead	"Skip %u.%u.%u.%u for data connection, reuse %s instead"	ds
+1400b0cd8	%u.%u.%u.%u	"%u.%u.%u.%u"	ds
+1400b0ce8	Bad PASV/EPSV response: %03d	"Bad PASV/EPSV response: %03d"	ds
+1400b0d08	Can't resolve proxy host %s:%hu	"Can't resolve proxy host %s:%hu"	ds
+1400b0d28	Can't resolve new host %s:%hu	"Can't resolve new host %s:%hu"	ds
+1400b0d48	disabling EPRT usage	"disabling EPRT usage"	ds
+1400b0d60	Failed to do PORT	"Failed to do PORT"	ds
+1400b0d78	Connect data stream actively	"Connect data stream actively"	ds
+1400b0d98	%04d%02d%02d %02d:%02d:%02d GMT	"%04d%02d%02d %02d:%02d:%02d GMT"	ds
+1400b0db8	Last-Modified: %s, %02d %s %4d %02d:%02d:%02d GMT
+	"Last-Modified: %s, %02d %s %4d %02d:%02d:%02d GMT\r\n"	ds
+1400b0df0	unsupported MDTM reply format	"unsupported MDTM reply format"	ds
+1400b0e10	MDTM failed: file does not exist or permission problem, continuing	"MDTM failed: file does not exist or permission problem, continuing"	ds
+1400b0e58	Skipping time comparison	"Skipping time comparison"	ds
+1400b0e78	Couldn't set desired mode	"Couldn't set desired mode"	ds
+1400b0e98	Got a %03d response code instead of the assumed 200	"Got a %03d response code instead of the assumed 200"	ds
+1400b0ed0	ftp server doesn't support SIZE	"ftp server doesn't support SIZE"	ds
+1400b0ef0	Offset (%lld) was beyond file size (%lld)	"Offset (%lld) was beyond file size (%lld)"	ds
+1400b0f20	File already completely downloaded	"File already completely downloaded"	ds
+1400b0f48	Instructs server to resume from offset %lld	"Instructs server to resume from offset %lld"	ds
+1400b0f78	REST %lld	"REST %lld"	ds
+1400b0f88	The file does not exist	"The file does not exist"	ds
+1400b0fa0	Accept-ranges: bytes
+	"Accept-ranges: bytes\r\n"	ds
+1400b0fb8	Couldn't use REST	"Couldn't use REST"	ds
+1400b0fd0	Failed FTP upload: %0d	"Failed FTP upload: %0d"	ds
+1400b0fe8	Data conn was not available immediately	"Data conn was not available immediately"	ds
+1400b1010	 bytes	" bytes"	ds
+1400b1018	Maxdownload = %lld	"Maxdownload = %lld"	ds
+1400b1030	Getting file with size: %lld	"Getting file with size: %lld"	ds
+1400b1050	RETR response: %03d	"RETR response: %03d"	ds
+1400b1068	PBSZ %d	"PBSZ %d"	ds
+1400b1070	ACCT %s	"ACCT %s"	ds
+1400b1078	ACCT requested but none available	"ACCT requested but none available"	ds
+1400b10a0	Access denied: %03d	"Access denied: %03d"	ds
+1400b10b8	ACCT rejected by server: %03d	"ACCT rejected by server: %03d"	ds
+1400b10d8	Got a %03d ftp-server response when 220 was expected	"Got a %03d ftp-server response when 220 was expected"	ds
+1400b1110	unsupported parameter to CURLOPT_FTPSSLAUTH: %d	"unsupported parameter to CURLOPT_FTPSSLAUTH: %d"	ds
+1400b1140	PROT %c	"PROT %c"	ds
+1400b1150	Failed to clear the command channel (CCC)	"Failed to clear the command channel (CCC)"	ds
+1400b1188	Entry path is '%s'	"Entry path is '%s'"	ds
+1400b11a0	Failed to figure out path	"Failed to figure out path"	ds
+1400b11bc	OS/400	"OS/400"	ds
+1400b11c8	SITE NAMEFMT 1	"SITE NAMEFMT 1"	ds
+1400b11d8	QUOT command failed with %03d	"QUOT command failed with %03d"	ds
+1400b11f8	MKD %s	"MKD %s"	ds
+1400b1200	Server denied you to change to the given directory	"Server denied you to change to the given directory"	ds
+1400b1238	Failed to MKD dir: %03d	"Failed to MKD dir: %03d"	ds
+1400b1250	PRET command not accepted: %03d	"PRET command not accepted: %03d"	ds
+1400b1270	Remembering we are in dir "%s"	"Remembering we are in dir \"%s\""	ds
+1400b1298	Failure sending ABOR command: %s	"Failure sending ABOR command: %s"	ds
+1400b12c0	control connection looks dead	"control connection looks dead"	ds
+1400b12e0	partial download completed, closing connection	"partial download completed, closing connection"	ds
+1400b1310	Exceeded storage allocation	"Exceeded storage allocation"	ds
+1400b1330	server did not report OK, got %d	"server did not report OK, got %d"	ds
+1400b1358	Uploaded unaligned file size (%lld out of %lld bytes)	"Uploaded unaligned file size (%lld out of %lld bytes)"	ds
+1400b1390	Received only partial file: %lld bytes	"Received only partial file: %lld bytes"	ds
+1400b13b8	No data was received	"No data was received"	ds
+1400b13d0	QUOT string not accepted: %s	"QUOT string not accepted: %s"	ds
+1400b13f0	TYPE %c	"TYPE %c"	ds
+1400b13f8	Connecting to %s (%s) port %d	"Connecting to %s (%s) port %d"	ds
+1400b1418	ftp_perform ends with SECONDARY: %d	"ftp_perform ends with SECONDARY: %d"	ds
+1400b1440	Wildcard - Parsing started	"Wildcard - Parsing started"	ds
+1400b1460	Wildcard - START of "%s"	"Wildcard - START of \"%s\""	ds
+1400b1480	Wildcard - "%s" skipped by user	"Wildcard - \"%s\" skipped by user"	ds
+1400b14a0	Failure sending QUIT command: %s	"Failure sending QUIT command: %s"	ds
+1400b14c8	path contains control characters	"path contains control characters"	ds
+1400b14f0	Uploading to a URL without a file name	"Uploading to a URL without a file name"	ds
+1400b1518	Request has same path as previous transfer	"Request has same path as previous transfer"	ds
+1400b15e0	Couldn't open file %s	"Couldn't open file %s"	ds
+1400b15f8	Can't open %s for writing	"Can't open %s for writing"	ds
+1400b1618	Can't get the size of %s	"Can't get the size of %s"	ds
+1400b1638	Last-Modified: %s, %02d %s %4d %02d:%02d:%02d GMT
+%s	"Last-Modified: %s, %02d %s %4d %02d:%02d:%02d GMT\r\n%s"	ds
+1400b1670	Can't get the size of file.	"Can't get the size of file."	ds
+1400b1690	failed to resume file:// transfer	"failed to resume file:// transfer"	ds
+1400b1750	The CSeq of this request %ld did not match the response %ld	"The CSeq of this request %ld did not match the response %ld"	ds
+1400b1790	Got an RTP Receive with a CSeq of %ld	"Got an RTP Receive with a CSeq of %ld"	ds
+1400b17b8	Got invalid RTSP request	"Got invalid RTSP request"	ds
+1400b17d8	OPTIONS	"OPTIONS"	ds
+1400b17e0	DESCRIBE	"DESCRIBE"	ds
+1400b17f0	ANNOUNCE	"ANNOUNCE"	ds
+1400b1804	PAUSE	"PAUSE"	ds
+1400b1810	TEARDOWN	"TEARDOWN"	ds
+1400b1820	GET_PARAMETER	"GET_PARAMETER"	ds
+1400b1830	SET_PARAMETER	"SET_PARAMETER"	ds
+1400b1840	RECORD	"RECORD"	ds
+1400b1848	Got invalid RTSP request: RTSPREQ_LAST	"Got invalid RTSP request: RTSPREQ_LAST"	ds
+1400b1870	Refusing to issue an RTSP request [%s] without a session ID.	"Refusing to issue an RTSP request [%s] without a session ID."	ds
+1400b18b0	Transport	"Transport"	ds
+1400b18c0	Transport: %s
+	"Transport: %s\r\n"	ds
+1400b18d0	Refusing to issue an RTSP SETUP without a Transport: header.	"Refusing to issue an RTSP SETUP without a Transport: header."	ds
+1400b1910	Accept: application/sdp
+	"Accept: application/sdp\r\n"	ds
+1400b1930	Range: %s
+	"Range: %s\r\n"	ds
+1400b1948	CSeq cannot be set as a custom header.	"CSeq cannot be set as a custom header."	ds
+1400b1970	Session	"Session"	ds
+1400b1978	Session ID cannot be set as a custom header.	"Session ID cannot be set as a custom header."	ds
+1400b19a8	%s %s RTSP/1.0
+CSeq: %ld
+	"%s %s RTSP/1.0\r\nCSeq: %ld\r\n"	ds
+1400b19c8	Session: %s
+	"Session: %s\r\n"	ds
+1400b19d8	%s%s%s%s%s%s%s%s	"%s%s%s%s%s%s%s%s"	ds
+1400b19f0	Content-Type: text/parameters
+	"Content-Type: text/parameters\r\n"	ds
+1400b1a10	Content-Type: application/sdp
+	"Content-Type: application/sdp\r\n"	ds
+1400b1a30	Failed sending RTSP request	"Failed sending RTSP request"	ds
+1400b1a50	Cannot write a 0 size RTP packet.	"Cannot write a 0 size RTP packet."	ds
+1400b1a78	Cannot pause RTP	"Cannot pause RTP"	ds
+1400b1a90	Failed writing RTP data	"Failed writing RTP data"	ds
+1400b1aa8	CSeq:	"CSeq:"	ds
+1400b1ab0	Unable to read the CSeq header: [%s]	"Unable to read the CSeq header: [%s]"	ds
+1400b1ad8	Session:	"Session:"	ds
+1400b1ae8	Got a blank Session ID	"Got a blank Session ID"	ds
+1400b1b00	Got RTSP Session ID Line [%s], but wanted ID [%s]	"Got RTSP Session ID Line [%s], but wanted ID [%s]"	ds
+1400b1b38	Transport:	"Transport:"	ds
+1400b1b48	interleaved=	"interleaved="	ds
+1400b1b60	Unable to read the interleaved parameter from Transport header: [%s]	"Unable to read the interleaved parameter from Transport header: [%s]"	ds
+1400b1d08	SMB upload needs to know the size up front	"SMB upload needs to know the size up front"	ds
+1400b1d38	Invalid input packet	"Invalid input packet"	ds
+1400b1d50	missing share in URL path for SMB	"missing share in URL path for SMB"	ds
+1400b1e10	Client ID length mismatched: [%zu]	"Client ID length mismatched: [%zu]"	ds
+1400b1e38	Using client id '%s'	"Using client id '%s'"	ds
+1400b1e50	Username is too large: [%zu]	"Username is too large: [%zu]"	ds
+1400b1e70	Password is too large: [%zu]	"Password is too large: [%zu]"	ds
+1400b1e98	Expected %02x%02x but got %02x%02x	"Expected %02x%02x but got %02x%02x"	ds
+1400b1ec0	Too long MQTT topic	"Too long MQTT topic"	ds
+1400b1ed8	No MQTT topic found. Forgot to URL encode it?	"No MQTT topic found. Forgot to URL encode it?"	ds
+1400b1f08	Got DISCONNECT	"Got DISCONNECT"	ds
+1400b1f18	Remaining length: %zu bytes	"Remaining length: %zu bytes"	ds
+1400b1f38	EEEE AAAAGAIN	"EEEE AAAAGAIN"	ds
+1400b1f48	server disconnected	"server disconnected"	ds
+1400b1f60	Error %d sending MQTT CONNECT request	"Error %d sending MQTT CONNECT request"	ds
+1400b1f88	mqtt_doing: state [%d]	"mqtt_doing: state [%d]"	ds
+1400b1fa0	Connection disconnected	"Connection disconnected"	ds
+1400b1fb8	State not handled yet	"State not handled yet"	ds
+1400b1fd0	0123456789abcdef	"0123456789abcdef"	ds
+1400b2020	 
+	/:#?!@{}[]\$'"^`*<>=;,+&()%	" \r\n\t/:#?!@{}[]\\$'\"^`*<>=;,+&()%"	ds
+1400b2070	127.0.0.1/	"127.0.0.1/"	ds
+1400b2080	/\:*?"<>|	"/\\:*?\"<>|"	ds
+1400b2098	dict.	"dict."	ds
+1400b20a8	ldap.	"ldap."	ds
+1400b20b8	imap.	"imap."	ds
+1400b20c0	smtp.	"smtp."	ds
+1400b20c8	pop3.	"pop3."	ds
+1400b20e0	file://%s%s%s	"file://%s%s%s"	ds
+1400b20f0	%.*s%%25%s]	"%.*s%%25%s]"	ds
+1400b2110	%s://%s%s%s%s%s%s%s%s%s%s%s%s%s%s	"%s://%s%s%s%s%s%s%s%s%s%s%s%s%s%s"	ds
+1400b2138	macdef	"macdef"	ds
+1400b2140	machine	"machine"	ds
+1400b2148	login	"login"	ds
+1400b2150	password	"password"	ds
+1400b2168	USERPROFILE	"USERPROFILE"	ds
+1400b2178	%s%s.netrc	"%s%s.netrc"	ds
+1400b2188	%s%s_netrc	"%s%s_netrc"	ds
+1400b21d0	0123456789abcdef	"0123456789abcdef"	ds
+1400b21e8	Negotiate auth restarted	"Negotiate auth restarted"	ds
+1400b2210	Curl_output_negotiate, no persistent authentication: cleanup existing context	"Curl_output_negotiate, no persistent authentication: cleanup existing context"	ds
+1400b2260	%sAuthorization: Negotiate %s
+	"%sAuthorization: Negotiate %s\r\n"	ds
+1400b2280	NTLM auth restarted	"NTLM auth restarted"	ds
+1400b2298	NTLM handshake rejected	"NTLM handshake rejected"	ds
+1400b22b0	NTLM handshake failure (internal error)	"NTLM handshake failure (internal error)"	ds
+1400b22d8	%sAuthorization: NTLM %s
+	"%sAuthorization: NTLM %s\r\n"	ds
+1400b22f8	HTTP-PROXY	"HTTP-PROXY"	ds
+1400b2308	%s%s%s:%d	"%s%s%s:%d"	ds
+1400b2318	connect	"connect"	ds
+1400b2320	installing subfilter for HTTP/1.1	"installing subfilter for HTTP/1.1"	ds
+1400b2348	CONNECT tunnel: HTTP/1.%d negotiated	"CONNECT tunnel: HTTP/1.%d negotiated"	ds
+1400b2370	CONNECT tunnel: unsupported ALPN(%d) negotiated	"CONNECT tunnel: unsupported ALPN(%d) negotiated"	ds
+1400b23a0	H1-PROXY	"H1-PROXY"	ds
+1400b23b0	%s cannot be done over CONNECT	"%s cannot be done over CONNECT"	ds
+1400b23d0	allocate connect buffer	"allocate connect buffer"	ds
+1400b23e8	new tunnel state 'init'	"new tunnel state 'init'"	ds
+1400b2400	new tunnel state 'connect'	"new tunnel state 'connect'"	ds
+1400b2420	new tunnel state 'receive'	"new tunnel state 'receive'"	ds
+1400b2440	new tunnel state 'response'	"new tunnel state 'response'"	ds
+1400b2460	new tunnel state 'established'	"new tunnel state 'established'"	ds
+1400b2480	CONNECT phase completed	"CONNECT phase completed"	ds
+1400b2498	new tunnel state 'failed'	"new tunnel state 'failed'"	ds
+1400b24b8	Establish HTTP proxy tunnel to %s	"Establish HTTP proxy tunnel to %s"	ds
+1400b24e0	Failed sending CONNECT to proxy	"Failed sending CONNECT to proxy"	ds
+1400b2500	CONNECT: fwd auth header '%s'	"CONNECT: fwd auth header '%s'"	ds
+1400b2520	Ignoring Content-Length in CONNECT %03d response	"Ignoring Content-Length in CONNECT %03d response"	ds
+1400b2558	Ignoring Transfer-Encoding in CONNECT %03d response	"Ignoring Transfer-Encoding in CONNECT %03d response"	ds
+1400b2590	CONNECT responded chunked	"CONNECT responded chunked"	ds
+1400b25b0	HTTP/1.	"HTTP/1."	ds
+1400b25b8	Proxy CONNECT connection closed	"Proxy CONNECT connection closed"	ds
+1400b25d8	Proxy CONNECT aborted	"Proxy CONNECT aborted"	ds
+1400b25f0	chunk reading DONE	"chunk reading DONE"	ds
+1400b2608	CONNECT response too large	"CONNECT response too large"	ds
+1400b2628	Ignore %lld bytes of response-body	"Ignore %lld bytes of response-body"	ds
+1400b2650	Ignore chunked response-body	"Ignore chunked response-body"	ds
+1400b2670	CONNECT: no content-length or chunked	"CONNECT: no content-length or chunked"	ds
+1400b2698	Proxy CONNECT aborted due to timeout	"Proxy CONNECT aborted due to timeout"	ds
+1400b26c0	CONNECT start	"CONNECT start"	ds
+1400b26d0	CONNECT send	"CONNECT send"	ds
+1400b26e0	CONNECT receive	"CONNECT receive"	ds
+1400b26f0	CONNECT response	"CONNECT response"	ds
+1400b2708	CONNECT need to close+open	"CONNECT need to close+open"	ds
+1400b2728	Connect me again please	"Connect me again please"	ds
+1400b2740	CONNECT tunnel failed, response %d	"CONNECT tunnel failed, response %d"	ds
+1400b2768	CONNECT tunnel established, response %d	"CONNECT tunnel established, response %d"	ds
+1400b2790	HAPROXY	"HAPROXY"	ds
+1400b2798	PROXY UNKNOWN
+	"PROXY UNKNOWN\r\n"	ds
+1400b27b8	PROXY %s %s %s %i %i
+	"PROXY %s %s %s %i %i\r\n"	ds
+1400b27d0	HTTPS-CONNECT	"HTTPS-CONNECT"	ds
+1400b27e0	connect+handshake %s: %dms, 1st data: %dms	"connect+handshake %s: %dms, 1st data: %dms"	ds
+1400b2810	using HTTP/3	"using HTTP/3"	ds
+1400b2820	using HTTP/2	"using HTTP/2"	ds
+1400b2830	using HTTP/1.x	"using HTTP/1.x"	ds
+1400b2840	hard timeout of %dms reached, starting h21	"hard timeout of %dms reached, starting h21"	ds
+1400b2870	soft timeout of %dms reached, h3 has not seen any data, starting h21	"soft timeout of %dms reached, h3 has not seen any data, starting h21"	ds
+1400b28b8	connect, init	"connect, init"	ds
+1400b28d0	connect, check h21	"connect, check h21"	ds
+1400b28e8	connect, all failed	"connect, all failed"	ds
+1400b2900	connect -> %d, done=%d	"connect -> %d, done=%d"	ds
+1400b2918	data_pending	"data_pending"	ds
+1400b2950	SOCKS-PROXYY	"SOCKS-PROXYY"	ds
+1400b2960	connection to proxy closed	"connection to proxy closed"	ds
+1400b2980	Failed to send %s: %s	"Failed to send %s: %s"	ds
+1400b2998	SOCKS: Failed receiving %s: %s	"SOCKS: Failed receiving %s: %s"	ds
+1400b29c0	SOCKS4%s: connecting to HTTP proxy %s port %d	"SOCKS4%s: connecting to HTTP proxy %s port %d"	ds
+1400b29f0	SOCKS4 communication to %s:%d	"SOCKS4 communication to %s:%d"	ds
+1400b2a10	SOCKS4 non-blocking resolve of %s	"SOCKS4 non-blocking resolve of %s"	ds
+1400b2a38	Hostname '%s' was found	"Hostname '%s' was found"	ds
+1400b2a50	SOCKS4 connect to IPv4 %s (locally resolved)	"SOCKS4 connect to IPv4 %s (locally resolved)"	ds
+1400b2a80	SOCKS4 connection to %s not supported	"SOCKS4 connection to %s not supported"	ds
+1400b2aa8	Failed to resolve "%s" for SOCKS4 connect.	"Failed to resolve \"%s\" for SOCKS4 connect."	ds
+1400b2ad8	Too long SOCKS proxy user name	"Too long SOCKS proxy user name"	ds
+1400b2af8	SOCKS4: too long host name	"SOCKS4: too long host name"	ds
+1400b2b18	SOCKS4 connect request	"SOCKS4 connect request"	ds
+1400b2b30	connect request ack	"connect request ack"	ds
+1400b2b48	SOCKS4 reply has wrong version, version should be 0.	"SOCKS4 reply has wrong version, version should be 0."	ds
+1400b2b80	SOCKS4%s request granted.	"SOCKS4%s request granted."	ds
+1400b2ba0	Can't complete SOCKS4 connection to %d.%d.%d.%d:%d. (%d), request rejected or failed.	"Can't complete SOCKS4 connection to %d.%d.%d.%d:%d. (%d), request rejected or failed."	ds
+1400b2c00	Can't complete SOCKS4 connection to %d.%d.%d.%d:%d. (%d), request rejected because SOCKS server cannot connect to identd on the client.	"Can't complete SOCKS4 connection to %d.%d.%d.%d:%d. (%d), request rejected because SOCKS server cannot connect to identd on the client."	ds
+1400b2c90	Can't complete SOCKS4 connection to %d.%d.%d.%d:%d. (%d), request rejected because the client program and identd report different user-ids.	"Can't complete SOCKS4 connection to %d.%d.%d.%d:%d. (%d), request rejected because the client program and identd report different user-ids."	ds
+1400b2d20	Can't complete SOCKS4 connection to %d.%d.%d.%d:%d. (%d), Unknown.	"Can't complete SOCKS4 connection to %d.%d.%d.%d:%d. (%d), Unknown."	ds
+1400b2d68	SOCKS5: connecting to HTTP proxy %s port %d	"SOCKS5: connecting to HTTP proxy %s port %d"	ds
+1400b2da0	SOCKS5: the destination hostname is too long to be resolved remotely by the proxy.	"SOCKS5: the destination hostname is too long to be resolved remotely by the proxy."	ds
+1400b2df8	warning: unsupported value passed to CURLOPT_SOCKS5_AUTH: %u	"warning: unsupported value passed to CURLOPT_SOCKS5_AUTH: %u"	ds
+1400b2e38	initial SOCKS5 request	"initial SOCKS5 request"	ds
+1400b2e50	initial SOCKS5 response	"initial SOCKS5 response"	ds
+1400b2e68	Received invalid version in initial SOCKS5 response.	"Received invalid version in initial SOCKS5 response."	ds
+1400b2ea0	Unable to negotiate SOCKS5 GSS-API context.	"Unable to negotiate SOCKS5 GSS-API context."	ds
+1400b2ed0	SOCKS5 GSSAPI per-message authentication is not supported.	"SOCKS5 GSSAPI per-message authentication is not supported."	ds
+1400b2f10	No authentication method was acceptable.	"No authentication method was acceptable."	ds
+1400b2f40	Undocumented SOCKS5 mode attempted to be used by server.	"Undocumented SOCKS5 mode attempted to be used by server."	ds
+1400b2f80	Excessive user name length for proxy auth	"Excessive user name length for proxy auth"	ds
+1400b2fb0	Excessive password length for proxy auth	"Excessive password length for proxy auth"	ds
+1400b2fe0	SOCKS5 sub-negotiation request	"SOCKS5 sub-negotiation request"	ds
+1400b3000	SOCKS5 sub-negotiation response	"SOCKS5 sub-negotiation response"	ds
+1400b3020	User was rejected by the SOCKS5 server (%d %d).	"User was rejected by the SOCKS5 server (%d %d)."	ds
+1400b3050	SOCKS5: hostname '%s' found	"SOCKS5: hostname '%s' found"	ds
+1400b3070	Failed to resolve "%s" for SOCKS5 connect.	"Failed to resolve \"%s\" for SOCKS5 connect."	ds
+1400b30a0	SOCKS5 connect to %s:%d (locally resolved)	"SOCKS5 connect to %s:%d (locally resolved)"	ds
+1400b30d0	SOCKS5 connect to [%s]:%d (locally resolved)	"SOCKS5 connect to [%s]:%d (locally resolved)"	ds
+1400b3100	SOCKS5 connection to %s not supported	"SOCKS5 connection to %s not supported"	ds
+1400b3128	SOCKS5 connect to %s:%d (remotely resolved)	"SOCKS5 connect to %s:%d (remotely resolved)"	ds
+1400b3158	SOCKS5 GSS-API protection not yet implemented.	"SOCKS5 GSS-API protection not yet implemented."	ds
+1400b3188	SOCKS5 connect request	"SOCKS5 connect request"	ds
+1400b31a0	SOCKS5 connect request ack	"SOCKS5 connect request ack"	ds
+1400b31c0	SOCKS5 reply has wrong version, version should be 5.	"SOCKS5 reply has wrong version, version should be 5."	ds
+1400b31f8	Can't complete SOCKS5 connection to %s. (%d)	"Can't complete SOCKS5 connection to %s. (%d)"	ds
+1400b3228	SOCKS5 reply has wrong address type.	"SOCKS5 reply has wrong address type."	ds
+1400b3250	SOCKS5 connect request address	"SOCKS5 connect request address"	ds
+1400b3270	SOCKS5 request granted.	"SOCKS5 request granted."	ds
+1400b3288	unknown proxytype option given	"unknown proxytype option given"	ds
+1400b32ac	host!	"host!"	ds
+1400b32c8	TCP-ACCEPT	"TCP-ACCEPT"	ds
+1400b32d8	Could not set TCP_NODELAY: %s	"Could not set TCP_NODELAY: %s"	ds
+1400b32f8	Failed to set SO_KEEPALIVE on fd %qd: errno %d	"Failed to set SO_KEEPALIVE on fd %qd: errno %d"	ds
+1400b3328	Failed to set SIO_KEEPALIVE_VALS on fd %qd: errno %d	"Failed to set SIO_KEEPALIVE_VALS on fd %qd: errno %d"	ds
+1400b3360	Couldn't bind to interface '%s'	"Couldn't bind to interface '%s'"	ds
+1400b3380	Local Interface %s is ip %s using address family %i	"Local Interface %s is ip %s using address family %i"	ds
+1400b33b8	Name '%s' family %i resolved to '%s' family %i	"Name '%s' family %i resolved to '%s' family %i"	ds
+1400b33e8	Couldn't bind to '%s'	"Couldn't bind to '%s'"	ds
+1400b3400	getsockname() failed with errno %d: %s	"getsockname() failed with errno %d: %s"	ds
+1400b3428	Local port: %hu	"Local port: %hu"	ds
+1400b3438	Bind to local port %d failed, trying next	"Bind to local port %d failed, trying next"	ds
+1400b3468	bind failed with errno %d: %s	"bind failed with errno %d: %s"	ds
+1400b3488	Immediate connect fail for %s: %s	"Immediate connect fail for %s: %s"	ds
+1400b34b0	Recv failure: %s	"Recv failure: %s"	ds
+1400b34c8	nw_in_read(len=%zu) -> %d, err=%d	"nw_in_read(len=%zu) -> %d, err=%d"	ds
+1400b34f0	cf_socket_close(%qd)	"cf_socket_close(%qd)"	ds
+1400b3508	ssloc inet_ntop() failed with errno %d: %s	"ssloc inet_ntop() failed with errno %d: %s"	ds
+1400b3538	sa_addr inet_ntop() failed with errno %d: %s	"sa_addr inet_ntop() failed with errno %d: %s"	ds
+1400b3568	  Trying [%s]:%d...	"  Trying [%s]:%d..."	ds
+1400b3580	  Trying %s:%d...	"  Trying %s:%d..."	ds
+1400b3598	cf_socket_open() -> %d, fd=%qd	"cf_socket_open() -> %d, fd=%qd"	ds
+1400b35b8	local address %s port %d...	"local address %s port %d..."	ds
+1400b35d8	not connected yet	"not connected yet"	ds
+1400b35f0	connected	"connected"	ds
+1400b3600	connect to %s port %u from %s port %d failed: %s	"connect to %s port %u from %s port %d failed: %s"	ds
+1400b3638	adjust_pollset(!connected) -> %d socks	"adjust_pollset(!connected) -> %d socks"	ds
+1400b3660	adjust_pollset(!active) -> %d socks	"adjust_pollset(!active) -> %d socks"	ds
+1400b3688	Send failure: %s	"Send failure: %s"	ds
+1400b36a0	send(len=%zu) -> %d, err=%d	"send(len=%zu) -> %d, err=%d"	ds
+1400b36c0	recv from buffer	"recv from buffer"	ds
+1400b36d8	partial read: empty buffer first	"partial read: empty buffer first"	ds
+1400b3700	buffered %zd additional bytes	"buffered %zd additional bytes"	ds
+1400b3720	recv(len=%zu) -> %d, err=%d	"recv(len=%zu) -> %d, err=%d"	ds
+1400b3740	is_alive: poll error, assume dead	"is_alive: poll error, assume dead"	ds
+1400b3768	is_alive: poll timeout, assume alive	"is_alive: poll timeout, assume alive"	ds
+1400b3790	is_alive: err/hup/etc events, assume dead	"is_alive: err/hup/etc events, assume dead"	ds
+1400b37c0	is_alive: valid events, looks alive	"is_alive: valid events, looks alive"	ds
+1400b37f0	%s socket %qd connected: [%s:%d] -> [%s:%d]	"%s socket %qd connected: [%s:%d] -> [%s:%d]"	ds
+1400b3820	cf_udp_connect(), open failed -> %d	"cf_udp_connect(), open failed -> %d"	ds
+1400b3848	cf_udp_connect(), opened socket=%qd (%s:%d)	"cf_udp_connect(), opened socket=%qd (%s:%d)"	ds
+1400b3878	cf_udp_connect(), opened socket=%qd (unconnected)	"cf_udp_connect(), opened socket=%qd (unconnected)"	ds
+1400b38b0	Curl_conn_tcp_listen_set(%qd)	"Curl_conn_tcp_listen_set(%qd)"	ds
+1400b38d0	getpeername() failed with errno %d: %s	"getpeername() failed with errno %d: %s"	ds
+1400b38f8	ssrem inet_ntop() failed with errno %d: %s	"ssrem inet_ntop() failed with errno %d: %s"	ds
+1400b3928	accepted_set(sock=%qd, remote=%s port=%d)	"accepted_set(sock=%qd, remote=%s port=%d)"	ds
+1400b3958	WDigest	"WDigest"	ds
+1400b3960	DIGEST-MD5 handshake failure (empty challenge message)	"DIGEST-MD5 handshake failure (empty challenge message)"	ds
+1400b3998	SSPI: couldn't get auth info	"SSPI: couldn't get auth info"	ds
+1400b39b8	schannel: InitializeSecurityContext failed: %s	"schannel: InitializeSecurityContext failed: %s"	ds
+1400b39e8	realm	"realm"	ds
+1400b39f0	stale	"stale"	ds
+1400b39f8	digest_sspi: MakeSignature failed, error 0x%08lx	"digest_sspi: MakeSignature failed, error 0x%08lx"	ds
+1400b3a30	RtlVerifyVersionInfo	"RtlVerifyVersionInfo"	ds
+1400b3a48	security.dll	"security.dll"	ds
+1400b3a58	secur32.dll	"secur32.dll"	ds
+1400b3a68	InitSecurityInterfaceA	"InitSecurityInterfaceA"	ds
+1400b3ab0	chunk hex-length longer than %d	"chunk hex-length longer than %d"	ds
+1400b3ad0	chunk hex-length char not a hex digit: 0x%x	"chunk hex-length char not a hex digit: 0x%x"	ds
+1400b3b00	chunk hex-length not valid: '%s'	"chunk hex-length not valid: '%s'"	ds
+1400b3b28	Too long hexadecimal number	"Too long hexadecimal number"	ds
+1400b3b48	Illegal or missing hexadecimal sequence	"Illegal or missing hexadecimal sequence"	ds
+1400b3b70	Malformed encoding found	"Malformed encoding found"	ds
+1400b3b90	Error writing data to client	"Error writing data to client"	ds
+1400b3bb0	Bad content-encoding found	"Bad content-encoding found"	ds
+1400b3bd0	Failed reading the chunked-encoded stream	"Failed reading the chunked-encoded stream"	ds
+1400b3c00	%s in chunked-encoding	"%s in chunked-encoding"	ds
+1400b3c18	Leftovers after chunking: %zu bytes	"Leftovers after chunking: %zu bytes"	ds
+1400b3c40	transfer closed with outstanding read data remaining	"transfer closed with outstanding read data remaining"	ds
+1400b3cf0	Bad label	"Bad label"	ds
+1400b3d00	Out of range	"Out of range"	ds
+1400b3d10	Label loop	"Label loop"	ds
+1400b3d20	Too small	"Too small"	ds
+1400b3d30	RDATA length	"RDATA length"	ds
+1400b3d40	Malformat	"Malformat"	ds
+1400b3d50	Bad RCODE	"Bad RCODE"	ds
+1400b3d60	Unexpected TYPE	"Unexpected TYPE"	ds
+1400b3d70	Unexpected CLASS	"Unexpected CLASS"	ds
+1400b3d88	No content	"No content"	ds
+1400b3d94	Bad ID	"Bad ID"	ds
+1400b3da0	bad error code	"bad error code"	ds
+1400b3db0	a DoH request is completed, %u to go	"a DoH request is completed, %u to go"	ds
+1400b3dd8	DoH request %s	"DoH request %s"	ds
+1400b3de8	Failed to encode DoH packet [%d]	"Failed to encode DoH packet [%d]"	ds
+1400b3e10	Content-Type: application/dns-message	"Content-Type: application/dns-message"	ds
+1400b3e38	TTL: %u seconds	"TTL: %u seconds"	ds
+1400b3e48	DoH A: %u.%u.%u.%u	"DoH A: %u.%u.%u.%u"	ds
+1400b3e60	DoH AAAA: 	"DoH AAAA: "	ds
+1400b3e70	%s%02x%02x	"%s%02x%02x"	ds
+1400b3e80	CNAME: %s	"CNAME: %s"	ds
+1400b3e98	Could not DoH-resolve: %s	"Could not DoH-resolve: %s"	ds
+1400b3eb8	DoH: %s type %s for %s	"DoH: %s type %s for %s"	ds
+1400b3ed0	DoH Host name: %s	"DoH Host name: %s"	ds
+1400b3ee8	%.*s: %.*s
+	"%.*s: %.*s\r\n"	ds
+1400b3ef8	%s/%s	"%s/%s"	ds
+1400b3f08	NTLM handshake failure (empty type-2 message)	"NTLM handshake failure (empty type-2 message)"	ds
+1400b3f38	NTLM handshake failure (type-3 message): Status=%lx	"NTLM handshake failure (type-3 message): Status=%lx"	ds
+1400b3f70	SPNEGO handshake failure (empty challenge message)	"SPNEGO handshake failure (empty challenge message)"	ds
+1400b3fa8	InitializeSecurityContext failed: %s	"InitializeSecurityContext failed: %s"	ds
+1400b3fd0	CompleteAuthToken failed: %s	"CompleteAuthToken failed: %s"	ds
+1400b3ff8	X-%s-Date	"X-%s-Date"	ds
+1400b4008	x-%s-date:%s	"x-%s-date:%s"	ds
+1400b4020	host:%s	"host:%s"	ds
+1400b4028	%s: %s
+	"%s: %s\r\n"	ds
+1400b4038	x-%s-content-sha256	"x-%s-content-sha256"	ds
+1400b4050	UNSIGNED-PAYLOAD	"UNSIGNED-PAYLOAD"	ds
+1400b4068	x-%s-content-sha256: %s	"x-%s-content-sha256: %s"	ds
+1400b4080	aws-sigv4: too many query pairs in URL	"aws-sigv4: too many query pairs in URL"	ds
+1400b40b0	aws:amz	"aws:amz"	ds
+1400b40b8	%64[^:]:%64[^:]:%64[^:]:%64s	"%64[^:]:%64[^:]:%64[^:]:%64s"	ds
+1400b40d8	first aws-sigv4 provider can't be empty	"first aws-sigv4 provider can't be empty"	ds
+1400b4100	aws-sigv4: service missing in parameters and hostname	"aws-sigv4: service missing in parameters and hostname"	ds
+1400b4138	aws-sigv4: service too long in hostname	"aws-sigv4: service too long in hostname"	ds
+1400b4160	aws_sigv4: picked service %s from host	"aws_sigv4: picked service %s from host"	ds
+1400b4188	aws-sigv4: region missing in parameters and hostname	"aws-sigv4: region missing in parameters and hostname"	ds
+1400b41c0	aws-sigv4: region too long in hostname	"aws-sigv4: region too long in hostname"	ds
+1400b41e8	aws_sigv4: picked region %s from host	"aws_sigv4: picked region %s from host"	ds
+1400b4218	%Y%m%dT%H%M%SZ	"%Y%m%dT%H%M%SZ"	ds
+1400b4228	%s
+%s
+%s
+%s
+%s
+%.*s	"%s\n%s\n%s\n%s\n%s\n%.*s"	ds
+1400b4240	%s4_request	"%s4_request"	ds
+1400b4250	%s/%s/%s/%s	"%s/%s/%s/%s"	ds
+1400b4260	%s4-HMAC-SHA256
+%s
+%s
+%s	"%s4-HMAC-SHA256\n%s\n%s\n%s"	ds
+1400b427c	%s4%s	"%s4%s"	ds
+1400b4290	Authorization: %s4-HMAC-SHA256 Credential=%s/%s, SignedHeaders=%s, Signature=%s
+%s%s	"Authorization: %s4-HMAC-SHA256 Credential=%s/%s, SignedHeaders=%s, Signature=%s\r\n%s%s"	ds
+1400b42e8	digit	"digit"	ds
+1400b42f0	alnum	"alnum"	ds
+1400b42f8	alpha	"alpha"	ds
+1400b4301	digit	"digit"	ds
+1400b4308	print	"print"	ds
+1400b4310	graph	"graph"	ds
+1400b4318	space	"space"	ds
+1400b4320	blank	"blank"	ds
+1400b4328	upper	"upper"	ds
+1400b4330	lower	"lower"	ds
+1400b4338	-----BEGIN CERTIFICATE-----	"-----BEGIN CERTIFICATE-----"	ds
+1400b4358	
+-----END CERTIFICATE-----	"\n-----END CERTIFICATE-----"	ds
+1400b4378	schannel: CA file '%s' is not correctly formatted	"schannel: CA file '%s' is not correctly formatted"	ds
+1400b43b0	schannel: failed to extract certificate from CA file '%s': %s	"schannel: failed to extract certificate from CA file '%s': %s"	ds
+1400b43f0	schannel: unexpected content type '%lu' when extracting certificate from CA file '%s'	"schannel: unexpected content type '%lu' when extracting certificate from CA file '%s'"	ds
+1400b4450	schannel: failed to add certificate from CA file '%s' to certificate store: %s	"schannel: failed to add certificate from CA file '%s' to certificate store: %s"	ds
+1400b44a0	schannel: did not add any certificates from CA file '%s'	"schannel: did not add any certificates from CA file '%s'"	ds
+1400b44e0	schannel: added %d certificate(s) from CA file '%s'	"schannel: added %d certificate(s) from CA file '%s'"	ds
+1400b4518	schannel: invalid path name for CA file '%s': %s	"schannel: invalid path name for CA file '%s': %s"	ds
+1400b4550	schannel: failed to open CA file '%s': %s	"schannel: failed to open CA file '%s': %s"	ds
+1400b4580	schannel: failed to determine size of CA file '%s': %s	"schannel: failed to determine size of CA file '%s': %s"	ds
+1400b45b8	schannel: CA file exceeds max size of %u bytes	"schannel: CA file exceeds max size of %u bytes"	ds
+1400b45e8	schannel: failed to read from CA file '%s': %s	"schannel: failed to read from CA file '%s': %s"	ds
+1400b4618	schannel: Null certificate context.	"schannel: Null certificate context."	ds
+1400b4640	schannel: Null certificate info.	"schannel: Null certificate info."	ds
+1400b4668	2.5.29.17	"2.5.29.17"	ds
+1400b4678	schannel: CertFindExtension() returned no extension.	"schannel: CertFindExtension() returned no extension."	ds
+1400b46b0	schannel: CryptDecodeObjectEx() returned no alternate name information.	"schannel: CryptDecodeObjectEx() returned no alternate name information."	ds
+1400b46f8	schannel: Empty DNS name.	"schannel: Empty DNS name."	ds
+1400b4718	schannel: Not enough memory to list all host names.	"schannel: Not enough memory to list all host names."	ds
+1400b4750	schannel: CertGetNameString() returned no certificate name information	"schannel: CertGetNameString() returned no certificate name information"	ds
+1400b47a0	schannel: CertGetNameString() returned certificate name information of unexpected size	"schannel: CertGetNameString() returned certificate name information of unexpected size"	ds
+1400b4800	schannel: connection hostname (%s) validated against certificate name (%s)	"schannel: connection hostname (%s) validated against certificate name (%s)"	ds
+1400b4850	schannel: connection hostname (%s) did not match against certificate name (%s)	"schannel: connection hostname (%s) did not match against certificate name (%s)"	ds
+1400b48a0	schannel: CertGetNameString() failed to match connection hostname (%s) against server certificate names	"schannel: CertGetNameString() failed to match connection hostname (%s) against server certificate names"	ds
+1400b4908	schannel: server certificate name verification failed	"schannel: server certificate name verification failed"	ds
+1400b4940	schannel: reusing certificate store from cache	"schannel: reusing certificate store from cache"	ds
+1400b4970	schannel: failed to create certificate store: %s	"schannel: failed to create certificate store: %s"	ds
+1400b49a8	schannel: failed to create certificate chain engine: %s	"schannel: failed to create certificate chain engine: %s"	ds
+1400b49e0	schannel: CertGetCertificateChain failed: %s	"schannel: CertGetCertificateChain failed: %s"	ds
+1400b4a10	schannel: CertGetCertificateChain trust error CERT_TRUST_IS_REVOKED	"schannel: CertGetCertificateChain trust error CERT_TRUST_IS_REVOKED"	ds
+1400b4a60	schannel: CertGetCertificateChain trust error CERT_TRUST_IS_PARTIAL_CHAIN	"schannel: CertGetCertificateChain trust error CERT_TRUST_IS_PARTIAL_CHAIN"	ds
+1400b4ab0	schannel: CertGetCertificateChain trust error CERT_TRUST_IS_UNTRUSTED_ROOT	"schannel: CertGetCertificateChain trust error CERT_TRUST_IS_UNTRUSTED_ROOT"	ds
+1400b4b00	schannel: CertGetCertificateChain trust error CERT_TRUST_IS_NOT_TIME_VALID	"schannel: CertGetCertificateChain trust error CERT_TRUST_IS_NOT_TIME_VALID"	ds
+1400b4b50	schannel: CertGetCertificateChain trust error CERT_TRUST_REVOCATION_STATUS_UNKNOWN	"schannel: CertGetCertificateChain trust error CERT_TRUST_REVOCATION_STATUS_UNKNOWN"	ds
+1400b4ba8	schannel: CertGetCertificateChain error mask: 0x%08lx	"schannel: CertGetCertificateChain error mask: 0x%08lx"	ds
+1400b4be0	2.5.4.3	"2.5.4.3"	ds
+1400b4be8	2.5.29.17	"2.5.29.17"	ds
+1400b4ef0	1.2.840.10040.4.1	"1.2.840.10040.4.1"	ds
+1400b4f08	1.2.840.10040.4.3	"1.2.840.10040.4.3"	ds
+1400b4f20	dsa-with-sha1	"dsa-with-sha1"	ds
+1400b4f30	1.2.840.10045.2.1	"1.2.840.10045.2.1"	ds
+1400b4f48	ecPublicKey	"ecPublicKey"	ds
+1400b4f58	1.2.840.10045.3.0.1	"1.2.840.10045.3.0.1"	ds
+1400b4f70	c2pnb163v1	"c2pnb163v1"	ds
+1400b4f80	1.2.840.10045.4.1	"1.2.840.10045.4.1"	ds
+1400b4f98	ecdsa-with-SHA1	"ecdsa-with-SHA1"	ds
+1400b4fa8	1.2.840.10046.2.1	"1.2.840.10046.2.1"	ds
+1400b4fc0	dhpublicnumber	"dhpublicnumber"	ds
+1400b4fd0	1.2.840.113549.1.1.1	"1.2.840.113549.1.1.1"	ds
+1400b4fe8	rsaEncryption	"rsaEncryption"	ds
+1400b4ff8	1.2.840.113549.1.1.2	"1.2.840.113549.1.1.2"	ds
+1400b5010	md2WithRSAEncryption	"md2WithRSAEncryption"	ds
+1400b5028	1.2.840.113549.1.1.4	"1.2.840.113549.1.1.4"	ds
+1400b5040	md5WithRSAEncryption	"md5WithRSAEncryption"	ds
+1400b5058	1.2.840.113549.1.1.5	"1.2.840.113549.1.1.5"	ds
+1400b5070	sha1WithRSAEncryption	"sha1WithRSAEncryption"	ds
+1400b5088	1.2.840.113549.1.1.10	"1.2.840.113549.1.1.10"	ds
+1400b50a0	RSASSA-PSS	"RSASSA-PSS"	ds
+1400b50b0	1.2.840.113549.1.1.14	"1.2.840.113549.1.1.14"	ds
+1400b50c8	sha224WithRSAEncryption	"sha224WithRSAEncryption"	ds
+1400b50e0	1.2.840.113549.1.1.11	"1.2.840.113549.1.1.11"	ds
+1400b50f8	sha256WithRSAEncryption	"sha256WithRSAEncryption"	ds
+1400b5110	1.2.840.113549.1.1.12	"1.2.840.113549.1.1.12"	ds
+1400b5128	sha384WithRSAEncryption	"sha384WithRSAEncryption"	ds
+1400b5140	1.2.840.113549.1.1.13	"1.2.840.113549.1.1.13"	ds
+1400b5158	sha512WithRSAEncryption	"sha512WithRSAEncryption"	ds
+1400b5170	1.2.840.113549.2.2	"1.2.840.113549.2.2"	ds
+1400b5188	1.2.840.113549.2.5	"1.2.840.113549.2.5"	ds
+1400b51a0	1.3.14.3.2.26	"1.3.14.3.2.26"	ds
+1400b51c0	2.5.4.4	"2.5.4.4"	ds
+1400b51d0	2.5.4.5	"2.5.4.5"	ds
+1400b51d8	serialNumber	"serialNumber"	ds
+1400b51e8	2.5.4.6	"2.5.4.6"	ds
+1400b51f8	2.5.4.7	"2.5.4.7"	ds
+1400b5208	2.5.4.8	"2.5.4.8"	ds
+1400b5218	2.5.4.9	"2.5.4.9"	ds
+1400b5220	streetAddress	"streetAddress"	ds
+1400b5230	2.5.4.10	"2.5.4.10"	ds
+1400b5240	2.5.4.11	"2.5.4.11"	ds
+1400b5250	2.5.4.12	"2.5.4.12"	ds
+1400b525c	title	"title"	ds
+1400b5268	2.5.4.13	"2.5.4.13"	ds
+1400b5278	description	"description"	ds
+1400b5288	2.5.4.17	"2.5.4.17"	ds
+1400b5298	postalCode	"postalCode"	ds
+1400b52a8	2.5.4.41	"2.5.4.41"	ds
+1400b52c0	2.5.4.42	"2.5.4.42"	ds
+1400b52d0	givenName	"givenName"	ds
+1400b52e0	2.5.4.43	"2.5.4.43"	ds
+1400b52f0	initials	"initials"	ds
+1400b5300	2.5.4.44	"2.5.4.44"	ds
+1400b5310	generationQualifier	"generationQualifier"	ds
+1400b5328	2.5.4.45	"2.5.4.45"	ds
+1400b5338	X500UniqueIdentifier	"X500UniqueIdentifier"	ds
+1400b5350	2.5.4.46	"2.5.4.46"	ds
+1400b5360	dnQualifier	"dnQualifier"	ds
+1400b5370	2.5.4.65	"2.5.4.65"	ds
+1400b5380	pseudonym	"pseudonym"	ds
+1400b5390	1.2.840.113549.1.9.1	"1.2.840.113549.1.9.1"	ds
+1400b53a8	emailAddress	"emailAddress"	ds
+1400b53b8	2.5.4.72	"2.5.4.72"	ds
+1400b53d0	subjectAltName	"subjectAltName"	ds
+1400b53e0	2.5.29.18	"2.5.29.18"	ds
+1400b53f0	issuerAltName	"issuerAltName"	ds
+1400b5400	2.5.29.19	"2.5.29.19"	ds
+1400b5410	basicConstraints	"basicConstraints"	ds
+1400b5428	2.16.840.1.101.3.4.2.4	"2.16.840.1.101.3.4.2.4"	ds
+1400b5440	sha224	"sha224"	ds
+1400b5448	2.16.840.1.101.3.4.2.1	"2.16.840.1.101.3.4.2.1"	ds
+1400b5460	sha256	"sha256"	ds
+1400b5468	2.16.840.1.101.3.4.2.2	"2.16.840.1.101.3.4.2.2"	ds
+1400b5480	sha384	"sha384"	ds
+1400b5488	2.16.840.1.101.3.4.2.3	"2.16.840.1.101.3.4.2.3"	ds
+1400b54a0	sha512	"sha512"	ds
+1400b54a8	%02x:	"%02x:"	ds
+1400b54bc	%u.%u	"%u.%u"	ds
+1400b54d0	%.4s-%.2s-%.2s %.2s:%.2s:%c%c%s%.*s%s%.*s	"%.4s-%.2s-%.2s %.2s:%.2s:%c%c%s%.*s%s%.*s"	ds
+1400b5508	%u%.2s-%.2s-%.2s %.2s:%.2s:%.2s %.*s	"%u%.2s-%.2s-%.2s %.2s:%.2s:%.2s %.*s"	ds
+1400b5530	   %s: %s	"   %s: %s"	ds
+1400b5540	   ECC Public Key (%zu bits)	"   ECC Public Key (%zu bits)"	ds
+1400b5568	ECC Public Key	"ECC Public Key"	ds
+1400b5578	   RSA Public Key (%zu bits)	"   RSA Public Key (%zu bits)"	ds
+1400b5598	RSA Public Key	"RSA Public Key"	ds
+1400b55a8	rsa(n)	"rsa(n)"	ds
+1400b55b0	rsa(e)	"rsa(e)"	ds
+1400b55b8	dsa(p)	"dsa(p)"	ds
+1400b55c0	dsa(q)	"dsa(q)"	ds
+1400b55c8	dsa(g)	"dsa(g)"	ds
+1400b55d0	dsa(pub_key)	"dsa(pub_key)"	ds
+1400b55e0	dh(p)	"dh(p)"	ds
+1400b55e8	dh(g)	"dh(g)"	ds
+1400b55f0	dh(pub_key)	"dh(pub_key)"	ds
+1400b5600	Subject	"Subject"	ds
+1400b5608	Issuer	"Issuer"	ds
+1400b5618	Version	"Version"	ds
+1400b5620	Serial Number	"Serial Number"	ds
+1400b5630	Signature Algorithm	"Signature Algorithm"	ds
+1400b5648	Start Date	"Start Date"	ds
+1400b5658	Expire Date	"Expire Date"	ds
+1400b5668	Public Key Algorithm	"Public Key Algorithm"	ds
+1400b5680	Signature	"Signature"	ds
+1400b5690	-----BEGIN CERTIFICATE-----
+	"-----BEGIN CERTIFICATE-----\n"	ds
+1400b56b0	-----END CERTIFICATE-----
+	"-----END CERTIFICATE-----\n"	ds
+1400b56d8	server response timeout	"server response timeout"	ds
+1400b56f0	select/poll error	"select/poll error"	ds
+1400b5708	response reading failed (errno: %d)	"response reading failed (errno: %d)"	ds
+1400b5850	LOGIN	"LOGIN"	ds
+1400b5858	PLAIN	"PLAIN"	ds
+1400b5860	CRAM-MD5	"CRAM-MD5"	ds
+1400b5870	DIGEST-MD5	"DIGEST-MD5"	ds
+1400b587c	GSSAPI	"GSSAPI"	ds
+1400b5888	EXTERNAL	"EXTERNAL"	ds
+1400b5898	XOAUTH2	"XOAUTH2"	ds
+1400b58a0	OAUTHBEARER	"OAUTHBEARER"	ds
+1400b58b0	SCRAM-SHA-1	"SCRAM-SHA-1"	ds
+1400b58c0	SCRAM-SHA-256	"SCRAM-SHA-256"	ds
+1400b58d8	Unsupported SASL authentication mechanism	"Unsupported SASL authentication mechanism"	ds
+1400b5960	%s %s%s%s%s HTTP/1.%d
+	"%s %s%s%s%s HTTP/1.%d\r\n"	ds
+1400b5978	SSPI error: %s failed: %s	"SSPI error: %s failed: %s"	ds
+1400b59a0	Kerberos	"Kerberos"	ds
+1400b59b0	AcquireCredentialsHandle	"AcquireCredentialsHandle"	ds
+1400b59d0	Failed to acquire credentials.	"Failed to acquire credentials."	ds
+1400b59f0	InitializeSecurityContext	"InitializeSecurityContext"	ds
+1400b5a10	Failed to initialise security context.	"Failed to initialise security context."	ds
+1400b5a38	Failed to send SSPI authentication request.	"Failed to send SSPI authentication request."	ds
+1400b5a68	Failed to send SSPI authentication token.	"Failed to send SSPI authentication token."	ds
+1400b5a98	Failed to receive SSPI authentication response.	"Failed to receive SSPI authentication response."	ds
+1400b5ac8	User was rejected by the SOCKS5 server (%u %u).	"User was rejected by the SOCKS5 server (%u %u)."	ds
+1400b5af8	Invalid SSPI authentication response type (%u %u).	"Invalid SSPI authentication response type (%u %u)."	ds
+1400b5b30	Failed to receive SSPI authentication token.	"Failed to receive SSPI authentication token."	ds
+1400b5b60	QueryCredentialAttributes	"QueryCredentialAttributes"	ds
+1400b5b80	Failed to determine user name.	"Failed to determine user name."	ds
+1400b5ba0	SOCKS5 server authenticated user %s with GSS-API.	"SOCKS5 server authenticated user %s with GSS-API."	ds
+1400b5bd8	integrity	"integrity"	ds
+1400b5be8	confidentiality	"confidentiality"	ds
+1400b5bf8	SOCKS5 server supports GSS-API %s data protection.	"SOCKS5 server supports GSS-API %s data protection."	ds
+1400b5c30	QueryContextAttributes	"QueryContextAttributes"	ds
+1400b5c48	Failed to query security context attributes.	"Failed to query security context attributes."	ds
+1400b5c78	EncryptMessage	"EncryptMessage"	ds
+1400b5c88	Failed to send SSPI encryption request.	"Failed to send SSPI encryption request."	ds
+1400b5cb0	Failed to send SSPI encryption type.	"Failed to send SSPI encryption type."	ds
+1400b5cd8	Failed to receive SSPI encryption response.	"Failed to receive SSPI encryption response."	ds
+1400b5d08	Invalid SSPI encryption response type (%u %u).	"Invalid SSPI encryption response type (%u %u)."	ds
+1400b5d38	Failed to receive SSPI encryption type.	"Failed to receive SSPI encryption type."	ds
+1400b5d60	DecryptMessage	"DecryptMessage"	ds
+1400b5d70	Invalid SSPI encryption response length (%lu).	"Invalid SSPI encryption response length (%lu)."	ds
+1400b5da0	out GSS-API data	"out GSS-API data"	ds
+1400b5db8	 GSS-API integrity	" GSS-API integrity"	ds
+1400b5dd0	 GSS-API confidentiality	" GSS-API confidentiality"	ds
+1400b5df0	SOCKS5 access with%s protection granted.	"SOCKS5 access with%s protection granted."	ds
+1400b5e50	%s %02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x	"%s %02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x"	ds
+1400b5f10	GSSAPI handshake failure (empty challenge message)	"GSSAPI handshake failure (empty challenge message)"	ds
+1400b5f48	GSSAPI handshake failure (empty security message)	"GSSAPI handshake failure (empty security message)"	ds
+1400b5f80	GSSAPI handshake failure (invalid security data)	"GSSAPI handshake failure (invalid security data)"	ds
+1400b5fb8	GSSAPI handshake failure (invalid security layer)	"GSSAPI handshake failure (invalid security layer)"	ds
+1400b86a0	!x-sys-default-locale	u"!x-sys-default-locale"	unicode
+1400b86e0	bad allocation	"bad allocation"	ds
+1400ba36c	.rdata	".rdata"	ds
+1400ba3a4	.rdata$voltmd	".rdata$voltmd"	ds
+1400ba4cc	.data	".data"	ds
+1400ba510	.pdata	".pdata"	ds
+1400c6c4a	GetEnvironmentVariableA	"GetEnvironmentVariableA"	ds
+1400c6c64	CreateFileA	"CreateFileA"	ds
+1400c6c72	DeleteFileA	"DeleteFileA"	ds
+1400c6c80	ReadFile	"ReadFile"	ds
+1400c6c8c	GetTempPathA	"GetTempPathA"	ds
+1400c6c9c	GetTempFileNameA	"GetTempFileNameA"	ds
+1400c6cb0	CloseHandle	"CloseHandle"	ds
+1400c6cbe	GetLastError	"GetLastError"	ds
+1400c6cce	ConnectNamedPipe	"ConnectNamedPipe"	ds
+1400c6ce2	DisconnectNamedPipe	"DisconnectNamedPipe"	ds
+1400c6cf8	QueryPerformanceCounter	"QueryPerformanceCounter"	ds
+1400c6d12	QueryPerformanceFrequency	"QueryPerformanceFrequency"	ds
+1400c6d2e	DeviceIoControl	"DeviceIoControl"	ds
+1400c6d40	CancelIoEx	"CancelIoEx"	ds
+1400c6d4e	WaitForSingleObject	"WaitForSingleObject"	ds
+1400c6d64	Sleep	"Sleep"	ds
+1400c6d6c	ExitProcess	"ExitProcess"	ds
+1400c6d7a	TerminateProcess	"TerminateProcess"	ds
+1400c6d8e	CreateRemoteThread	"CreateRemoteThread"	ds
+1400c6da4	GetExitCodeThread	"GetExitCodeThread"	ds
+1400c6db8	CreateProcessA	"CreateProcessA"	ds
+1400c6dca	OpenProcess	"OpenProcess"	ds
+1400c6dd8	GetLocalTime	"GetLocalTime"	ds
+1400c6de8	GetSystemFirmwareTable	"GetSystemFirmwareTable"	ds
+1400c6e02	VirtualAllocEx	"VirtualAllocEx"	ds
+1400c6e14	WriteProcessMemory	"WriteProcessMemory"	ds
+1400c6e2a	VirtualFreeEx	"VirtualFreeEx"	ds
+1400c6e3a	GetModuleFileNameA	"GetModuleFileNameA"	ds
+1400c6e50	LoadResource	"LoadResource"	ds
+1400c6e60	LockResource	"LockResource"	ds
+1400c6e70	SizeofResource	"SizeofResource"	ds
+1400c6e82	LoadLibraryA	"LoadLibraryA"	ds
+1400c6e92	GlobalAlloc	"GlobalAlloc"	ds
+1400c6ea0	GlobalUnlock	"GlobalUnlock"	ds
+1400c6eb0	GlobalLock	"GlobalLock"	ds
+1400c6ebe	GlobalFree	"GlobalFree"	ds
+1400c6ecc	FindResourceA	"FindResourceA"	ds
+1400c6edc	MoveFileA	"MoveFileA"	ds
+1400c6ee8	CreateNamedPipeA	"CreateNamedPipeA"	ds
+1400c6efc	MultiByteToWideChar	"MultiByteToWideChar"	ds
+1400c6f12	WideCharToMultiByte	"WideCharToMultiByte"	ds
+1400c6f28	CreateToolhelp32Snapshot	"CreateToolhelp32Snapshot"	ds
+1400c6f44	Process32First	"Process32First"	ds
+1400c6f56	Process32Next	"Process32Next"	ds
+1400c6f64	KERNEL32.dll	"KERNEL32.dll"	ds
+1400c6f74	GetMessageA	"GetMessageA"	ds
+1400c6f82	TranslateMessage	"TranslateMessage"	ds
+1400c6f96	DispatchMessageA	"DispatchMessageA"	ds
+1400c6faa	SendMessageA	"SendMessageA"	ds
+1400c6fba	PostMessageA	"PostMessageA"	ds
+1400c6fca	DefWindowProcA	"DefWindowProcA"	ds
+1400c6fdc	PostQuitMessage	"PostQuitMessage"	ds
+1400c6fee	RegisterClassExA	"RegisterClassExA"	ds
+1400c7002	CreateWindowExA	"CreateWindowExA"	ds
+1400c7014	DestroyWindow	"DestroyWindow"	ds
+1400c7024	ShowWindow	"ShowWindow"	ds
+1400c7032	AnimateWindow	"AnimateWindow"	ds
+1400c7042	SetWindowPos	"SetWindowPos"	ds
+1400c7052	OpenClipboard	"OpenClipboard"	ds
+1400c7062	CloseClipboard	"CloseClipboard"	ds
+1400c7074	SetClipboardData	"SetClipboardData"	ds
+1400c7088	EmptyClipboard	"EmptyClipboard"	ds
+1400c709a	SetTimer	"SetTimer"	ds
+1400c70a6	KillTimer	"KillTimer"	ds
+1400c70b2	GetSystemMetrics	"GetSystemMetrics"	ds
+1400c70c6	UpdateWindow	"UpdateWindow"	ds
+1400c70d6	BeginPaint	"BeginPaint"	ds
+1400c70e4	EndPaint	"EndPaint"	ds
+1400c70f0	InvalidateRect	"InvalidateRect"	ds
+1400c7102	MessageBoxA	"MessageBoxA"	ds
+1400c7110	ScreenToClient	"ScreenToClient"	ds
+1400c7122	LoadCursorA	"LoadCursorA"	ds
+1400c7130	LoadIconA	"LoadIconA"	ds
+1400c713c	LoadImageA	"LoadImageA"	ds
+1400c714a	SetProcessDpiAwarenessContext	"SetProcessDpiAwarenessContext"	ds
+1400c7168	USER32.dll	"USER32.dll"	ds
+1400c7176	AllocateAndInitializeSid	"AllocateAndInitializeSid"	ds
+1400c7192	CheckTokenMembership	"CheckTokenMembership"	ds
+1400c71aa	FreeSid	"FreeSid"	ds
+1400c71b4	InitializeSecurityDescriptor	"InitializeSecurityDescriptor"	ds
+1400c71d4	SetSecurityDescriptorDacl	"SetSecurityDescriptorDacl"	ds
+1400c71f0	CryptAcquireContextA	"CryptAcquireContextA"	ds
+1400c7208	CryptReleaseContext	"CryptReleaseContext"	ds
+1400c721e	CryptGetHashParam	"CryptGetHashParam"	ds
+1400c7232	CryptCreateHash	"CryptCreateHash"	ds
+1400c7244	CryptHashData	"CryptHashData"	ds
+1400c7254	CryptDestroyHash	"CryptDestroyHash"	ds
+1400c7266	ADVAPI32.dll	"ADVAPI32.dll"	ds
+1400c7276	ShellExecuteA	"ShellExecuteA"	ds
+1400c7286	ShellExecuteW	"ShellExecuteW"	ds
+1400c7296	ShellExecuteExA	"ShellExecuteExA"	ds
+1400c72a6	SHELL32.dll	"SHELL32.dll"	ds
+1400c72b4	BitBlt	"BitBlt"	ds
+1400c72be	CreateCompatibleBitmap	"CreateCompatibleBitmap"	ds
+1400c72d8	CreateCompatibleDC	"CreateCompatibleDC"	ds
+1400c72ee	DeleteDC	"DeleteDC"	ds
+1400c72fa	DeleteObject	"DeleteObject"	ds
+1400c730a	GetStockObject	"GetStockObject"	ds
+1400c731c	SelectObject	"SelectObject"	ds
+1400c732a	GDI32.dll	"GDI32.dll"	ds
+1400c7336	DwmSetWindowAttribute	"DwmSetWindowAttribute"	ds
+1400c734e	DwmFlush	"DwmFlush"	ds
+1400c7358	dwmapi.dll	"dwmapi.dll"	ds
+1400c7366	InternetCrackUrlA	"InternetCrackUrlA"	ds
+1400c737a	InternetOpenA	"InternetOpenA"	ds
+1400c738a	InternetCloseHandle	"InternetCloseHandle"	ds
+1400c73a0	InternetConnectA	"InternetConnectA"	ds
+1400c73b4	InternetOpenUrlA	"InternetOpenUrlA"	ds
+1400c73c8	InternetReadFile	"InternetReadFile"	ds
+1400c73dc	InternetSetOptionA	"InternetSetOptionA"	ds
+1400c73f2	HttpOpenRequestA	"HttpOpenRequestA"	ds
+1400c7406	HttpSendRequestA	"HttpSendRequestA"	ds
+1400c741a	HttpQueryInfoA	"HttpQueryInfoA"	ds
+1400c742a	WININET.dll	"WININET.dll"	ds
+1400c7438	WSACloseEvent	"WSACloseEvent"	ds
+1400c7448	WSACreateEvent	"WSACreateEvent"	ds
+1400c745a	WSAEnumNetworkEvents	"WSAEnumNetworkEvents"	ds
+1400c7472	WSAEventSelect	"WSAEventSelect"	ds
+1400c7484	WSAResetEvent	"WSAResetEvent"	ds
+1400c7494	WSAWaitForMultipleEvents	"WSAWaitForMultipleEvents"	ds
+1400c74b0	inet_pton	"inet_pton"	ds
+1400c74bc	inet_ntop	"inet_ntop"	ds
+1400c74c8	WSAIoctl	"WSAIoctl"	ds
+1400c74d4	getaddrinfo	"getaddrinfo"	ds
+1400c74e2	freeaddrinfo	"freeaddrinfo"	ds
+1400c74f0	WS2_32.dll	"WS2_32.dll"	ds
+1400c74fe	BCryptGenRandom	"BCryptGenRandom"	ds
+1400c750e	bcrypt.dll	"bcrypt.dll"	ds
+1400c751a	WLDAP32.dll	"WLDAP32.dll"	ds
+1400c7528	CreateStreamOnHGlobal	"CreateStreamOnHGlobal"	ds
+1400c7540	CoUninitialize	"CoUninitialize"	ds
+1400c7552	CoInitializeEx	"CoInitializeEx"	ds
+1400c7564	CoCreateInstance	"CoCreateInstance"	ds
+1400c7578	StringFromGUID2	"StringFromGUID2"	ds
+1400c758a	CoCreateGuid	"CoCreateGuid"	ds
+1400c759a	CoTaskMemFree	"CoTaskMemFree"	ds
+1400c75a8	ole32.dll	"ole32.dll"	ds
+1400c75b4	??0_Lockit@std@@QEAA@H@Z	"??0_Lockit@std@@QEAA@H@Z"	ds
+1400c75d0	??1_Lockit@std@@QEAA@XZ	"??1_Lockit@std@@QEAA@XZ"	ds
+1400c75ea	?_Xbad_alloc@std@@YAXXZ	"?_Xbad_alloc@std@@YAXXZ"	ds
+1400c7604	?_Xlength_error@std@@YAXPEBD@Z	"?_Xlength_error@std@@YAXPEBD@Z"	ds
+1400c7626	?_Xout_of_range@std@@YAXPEBD@Z	"?_Xout_of_range@std@@YAXPEBD@Z"	ds
+1400c7648	?uncaught_exceptions@std@@YAHXZ	"?uncaught_exceptions@std@@YAHXZ"	ds
+1400c766a	_Query_perf_counter	"_Query_perf_counter"	ds
+1400c7680	_Query_perf_frequency	"_Query_perf_frequency"	ds
+1400c7698	_Thrd_detach	"_Thrd_detach"	ds
+1400c76a8	_Cnd_do_broadcast_at_thread_exit	"_Cnd_do_broadcast_at_thread_exit"	ds
+1400c76cc	?_Throw_Cpp_error@std@@YAXH@Z	"?_Throw_Cpp_error@std@@YAXH@Z"	ds
+1400c76ec	?_Syserror_map@std@@YAPEBDH@Z	"?_Syserror_map@std@@YAPEBDH@Z"	ds
+1400c770c	?_Winerror_map@std@@YAHH@Z	"?_Winerror_map@std@@YAHH@Z"	ds
+1400c772a	?_Getgloballocale@locale@std@@CAPEAV_Locimp@12@XZ	"?_Getgloballocale@locale@std@@CAPEAV_Locimp@12@XZ"	ds
+1400c775e	?always_noconv@codecvt_base@std@@QEBA_NXZ	"?always_noconv@codecvt_base@std@@QEBA_NXZ"	ds
+1400c778a	?_Getcat@?$ctype@D@std@@SA_KPEAPEBVfacet@locale@2@PEBV42@@Z	"?_Getcat@?$ctype@D@std@@SA_KPEAPEBVfacet@locale@2@PEBV42@@Z"	ds
+1400c77c8	?is@?$ctype@_W@std@@QEBA_NF_W@Z	"?is@?$ctype@_W@std@@QEBA_NF_W@Z"	ds
+1400c77ea	?_Getcat@?$ctype@_W@std@@SA_KPEAPEBVfacet@locale@2@PEBV42@@Z	"?_Getcat@?$ctype@_W@std@@SA_KPEAPEBVfacet@locale@2@PEBV42@@Z"	ds
+1400c782a	?in@?$codecvt@DDU_Mbstatet@@@std@@QEBAHAEAU_Mbstatet@@PEBD1AEAPEBDPEAD3AEAPEAD@Z	"?in@?$codecvt@DDU_Mbstatet@@@std@@QEBAHAEAU_Mbstatet@@PEBD1AEAPEBDPEAD3AEAPEAD@Z"	ds
+1400c787e	?out@?$codecvt@DDU_Mbstatet@@@std@@QEBAHAEAU_Mbstatet@@PEBD1AEAPEBDPEAD3AEAPEAD@Z	"?out@?$codecvt@DDU_Mbstatet@@@std@@QEBAHAEAU_Mbstatet@@PEBD1AEAPEBDPEAD3AEAPEAD@Z"	ds
+1400c78d2	?unshift@?$codecvt@DDU_Mbstatet@@@std@@QEBAHAEAU_Mbstatet@@PEAD1AEAPEAD@Z	"?unshift@?$codecvt@DDU_Mbstatet@@@std@@QEBAHAEAU_Mbstatet@@PEAD1AEAPEAD@Z"	ds
+1400c791e	?_Getcat@?$codecvt@DDU_Mbstatet@@@std@@SA_KPEAPEBVfacet@locale@2@PEBV42@@Z	"?_Getcat@?$codecvt@DDU_Mbstatet@@@std@@SA_KPEAPEBVfacet@locale@2@PEBV42@@Z"	ds
+1400c796c	??Bios_base@std@@QEBA_NXZ	"??Bios_base@std@@QEBA_NXZ"	ds
+1400c7988	??7ios_base@std@@QEBA_NXZ	"??7ios_base@std@@QEBA_NXZ"	ds
+1400c79a4	?rdstate@ios_base@std@@QEBAHXZ	"?rdstate@ios_base@std@@QEBAHXZ"	ds
+1400c79c6	?good@ios_base@std@@QEBA_NXZ	"?good@ios_base@std@@QEBA_NXZ"	ds
+1400c79e6	?flags@ios_base@std@@QEBAHXZ	"?flags@ios_base@std@@QEBAHXZ"	ds
+1400c7a06	?setf@ios_base@std@@QEAAHHH@Z	"?setf@ios_base@std@@QEAAHHH@Z"	ds
+1400c7a26	?width@ios_base@std@@QEBA_JXZ	"?width@ios_base@std@@QEBA_JXZ"	ds
+1400c7a46	?width@ios_base@std@@QEAA_J_J@Z	"?width@ios_base@std@@QEAA_J_J@Z"	ds
+1400c7a68	?getloc@ios_base@std@@QEBA?AVlocale@2@XZ	"?getloc@ios_base@std@@QEBA?AVlocale@2@XZ"	ds
+1400c7a94	??0?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAA@XZ	"??0?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAA@XZ"	ds
+1400c7ad0	??1?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAA@XZ	"??1?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAA@XZ"	ds
+1400c7b0c	?getloc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEBA?AVlocale@2@XZ	"?getloc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEBA?AVlocale@2@XZ"	ds
+1400c7b58	?sbumpc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHXZ	"?sbumpc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHXZ"	ds
+1400c7b9a	?sgetc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHXZ	"?sgetc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHXZ"	ds
+1400c7bda	?snextc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHXZ	"?snextc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHXZ"	ds
+1400c7c1c	?sputc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHD@Z	"?sputc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHD@Z"	ds
+1400c7c5e	?sputn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAA_JPEBD_J@Z	"?sputn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAA_JPEBD_J@Z"	ds
+1400c7ca6	?eback@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ	"?eback@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ"	ds
+1400c7cea	?gptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ	"?gptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ"	ds
+1400c7d2c	?pbase@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ	"?pbase@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ"	ds
+1400c7d70	?pptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ	"?pptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ"	ds
+1400c7db2	?egptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ	"?egptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ"	ds
+1400c7df6	?gbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXH@Z	"?gbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXH@Z"	ds
+1400c7e38	?setg@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXPEAD00@Z	"?setg@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXPEAD00@Z"	ds
+1400c7e7e	?epptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ	"?epptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ"	ds
+1400c7ec2	?_Gndec@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAPEADXZ	"?_Gndec@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAPEADXZ"	ds
+1400c7f06	?_Gninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAPEADXZ	"?_Gninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAPEADXZ"	ds
+1400c7f4a	?_Gnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBA_JXZ	"?_Gnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBA_JXZ"	ds
+1400c7f8e	?pbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXH@Z	"?pbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXH@Z"	ds
+1400c7fd0	?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXPEAD0@Z	"?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXPEAD0@Z"	ds
+1400c8014	?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXPEAD00@Z	"?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXPEAD00@Z"	ds
+1400c805a	?_Pninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAPEADXZ	"?_Pninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAPEADXZ"	ds
+1400c809e	?_Pnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBA_JXZ	"?_Pnavail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBA_JXZ"	ds
+1400c80e2	?_Init@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXXZ	"?_Init@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXXZ"	ds
+1400c8122	?_Init@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXPEAPEAD0PEAH001@Z	"?_Init@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXPEAPEAD0PEAH001@Z"	ds
+1400c8172	?xsgetn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JPEAD_J@Z	"?xsgetn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JPEAD_J@Z"	ds
+1400c81ba	?xsputn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JPEBD_J@Z	"?xsputn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JPEBD_J@Z"	ds
+1400c8202	??0?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEAA@XZ	"??0?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEAA@XZ"	ds
+1400c8240	??1?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@UEAA@XZ	"??1?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@UEAA@XZ"	ds
+1400c827e	?sgetc@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@QEAAGXZ	"?sgetc@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@QEAAGXZ"	ds
+1400c82c0	?snextc@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@QEAAGXZ	"?snextc@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@QEAAGXZ"	ds
+1400c8304	?eback@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEBAPEA_WXZ	"?eback@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEBAPEA_WXZ"	ds
+1400c834a	?gptr@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEBAPEA_WXZ	"?gptr@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEBAPEA_WXZ"	ds
+1400c8390	?pptr@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEBAPEA_WXZ	"?pptr@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEBAPEA_WXZ"	ds
+1400c83d6	?egptr@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEBAPEA_WXZ	"?egptr@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEBAPEA_WXZ"	ds
+1400c841c	?gbump@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEAAXH@Z	"?gbump@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEAAXH@Z"	ds
+1400c8460	?setg@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEAAXPEA_W00@Z	"?setg@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEAAXPEA_W00@Z"	ds
+1400c84a8	?epptr@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEBAPEA_WXZ	"?epptr@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEBAPEA_WXZ"	ds
+1400c84ee	?setp@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEAAXPEA_W0@Z	"?setp@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEAAXPEA_W0@Z"	ds
+1400c8536	?setp@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEAAXPEA_W00@Z	"?setp@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEAAXPEA_W00@Z"	ds
+1400c857e	?_Pninc@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEAAPEA_WXZ	"?_Pninc@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEAAPEA_WXZ"	ds
+1400c85c6	??1?$basic_ios@DU?$char_traits@D@std@@@std@@UEAA@XZ	"??1?$basic_ios@DU?$char_traits@D@std@@@std@@UEAA@XZ"	ds
+1400c85fc	?clear@?$basic_ios@DU?$char_traits@D@std@@@std@@QEAAXH_N@Z	"?clear@?$basic_ios@DU?$char_traits@D@std@@@std@@QEAAXH_N@Z"	ds
+1400c863a	?setstate@?$basic_ios@DU?$char_traits@D@std@@@std@@QEAAXH_N@Z	"?setstate@?$basic_ios@DU?$char_traits@D@std@@@std@@QEAAXH_N@Z"	ds
+1400c867a	?tie@?$basic_ios@DU?$char_traits@D@std@@@std@@QEBAPEAV?$basic_ostream@DU?$char_traits@D@std@@@2@XZ	"?tie@?$basic_ios@DU?$char_traits@D@std@@@std@@QEBAPEAV?$basic_ostream@DU?$char_traits@D@std@@@2@XZ"	ds
+1400c86e0	?rdbuf@?$basic_ios@DU?$char_traits@D@std@@@std@@QEBAPEAV?$basic_streambuf@DU?$char_traits@D@std@@@2@XZ	"?rdbuf@?$basic_ios@DU?$char_traits@D@std@@@std@@QEBAPEAV?$basic_streambuf@DU?$char_traits@D@std@@@2@XZ"	ds
+1400c874a	?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QEBADXZ	"?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QEBADXZ"	ds
+1400c8784	?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QEAADD@Z	"?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QEAADD@Z"	ds
+1400c87be	??0?$basic_ios@DU?$char_traits@D@std@@@std@@IEAA@XZ	"??0?$basic_ios@DU?$char_traits@D@std@@@std@@IEAA@XZ"	ds
+1400c87f4	??1?$basic_ios@_WU?$char_traits@_W@std@@@std@@UEAA@XZ	"??1?$basic_ios@_WU?$char_traits@_W@std@@@std@@UEAA@XZ"	ds
+1400c882c	?setstate@?$basic_ios@_WU?$char_traits@_W@std@@@std@@QEAAXH_N@Z	"?setstate@?$basic_ios@_WU?$char_traits@_W@std@@@std@@QEAAXH_N@Z"	ds
+1400c886e	?rdbuf@?$basic_ios@_WU?$char_traits@_W@std@@@std@@QEBAPEAV?$basic_streambuf@_WU?$char_traits@_W@std@@@2@XZ	"?rdbuf@?$basic_ios@_WU?$char_traits@_W@std@@@std@@QEBAPEAV?$basic_streambuf@_WU?$char_traits@_W@std@@@2@XZ"	ds
+1400c88dc	??0?$basic_ios@_WU?$char_traits@_W@std@@@std@@IEAA@XZ	"??0?$basic_ios@_WU?$char_traits@_W@std@@@std@@IEAA@XZ"	ds
+1400c8914	??0?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAA@PEAV?$basic_streambuf@DU?$char_traits@D@std@@@1@_N@Z	"??0?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAA@PEAV?$basic_streambuf@DU?$char_traits@D@std@@@1@_N@Z"	ds
+1400c8980	??1?$basic_ostream@DU?$char_traits@D@std@@@std@@UEAA@XZ	"??1?$basic_ostream@DU?$char_traits@D@std@@@std@@UEAA@XZ"	ds
+1400c89ba	?_Osfx@?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAXXZ	"?_Osfx@?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAXXZ"	ds
+1400c89f8	??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@P6AAEAVios_base@1@AEAV21@@Z@Z	"??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@P6AAEAVios_base@1@AEAV21@@Z@Z"	ds
+1400c8a54	??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@H@Z	"??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@H@Z"	ds
+1400c8a96	?write@?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV12@PEBD_J@Z	"?write@?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV12@PEBD_J@Z"	ds
+1400c8ae0	?flush@?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV12@XZ	"?flush@?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV12@XZ"	ds
+1400c8b24	??0?$basic_istream@DU?$char_traits@D@std@@@std@@QEAA@PEAV?$basic_streambuf@DU?$char_traits@D@std@@@1@_N@Z	"??0?$basic_istream@DU?$char_traits@D@std@@@std@@QEAA@PEAV?$basic_streambuf@DU?$char_traits@D@std@@@1@_N@Z"	ds
+1400c8b90	??1?$basic_istream@DU?$char_traits@D@std@@@std@@UEAA@XZ	"??1?$basic_istream@DU?$char_traits@D@std@@@std@@UEAA@XZ"	ds
+1400c8bca	?_Ipfx@?$basic_istream@DU?$char_traits@D@std@@@std@@QEAA_N_N@Z	"?_Ipfx@?$basic_istream@DU?$char_traits@D@std@@@std@@QEAA_N_N@Z"	ds
+1400c8c0c	?_Ipfx@?$basic_istream@_WU?$char_traits@_W@std@@@std@@QEAA_N_N@Z	"?_Ipfx@?$basic_istream@_WU?$char_traits@_W@std@@@std@@QEAA_N_N@Z"	ds
+1400c8c50	??0?$basic_iostream@DU?$char_traits@D@std@@@std@@QEAA@PEAV?$basic_streambuf@DU?$char_traits@D@std@@@1@@Z	"??0?$basic_iostream@DU?$char_traits@D@std@@@std@@QEAA@PEAV?$basic_streambuf@DU?$char_traits@D@std@@@1@@Z"	ds
+1400c8cbc	??1?$basic_iostream@DU?$char_traits@D@std@@@std@@UEAA@XZ	"??1?$basic_iostream@DU?$char_traits@D@std@@@std@@UEAA@XZ"	ds
+1400c8cf8	??0?$basic_iostream@_WU?$char_traits@_W@std@@@std@@QEAA@PEAV?$basic_streambuf@_WU?$char_traits@_W@std@@@1@@Z	"??0?$basic_iostream@_WU?$char_traits@_W@std@@@std@@QEAA@PEAV?$basic_streambuf@_WU?$char_traits@_W@std@@@1@@Z"	ds
+1400c8d68	??1?$basic_iostream@_WU?$char_traits@_W@std@@@std@@UEAA@XZ	"??1?$basic_iostream@_WU?$char_traits@_W@std@@@std@@UEAA@XZ"	ds
+1400c8da6	?setw@std@@YA?AU?$_Smanip@_J@1@_J@Z	"?setw@std@@YA?AU?$_Smanip@_J@1@_J@Z"	ds
+1400c8dcc	?_Fiopen@std@@YAPEAU_iobuf@@PEBDHH@Z	"?_Fiopen@std@@YAPEAU_iobuf@@PEBDHH@Z"	ds
+1400c8df4	?_Fiopen@std@@YAPEAU_iobuf@@PEB_WHH@Z	"?_Fiopen@std@@YAPEAU_iobuf@@PEB_WHH@Z"	ds
+1400c8e1c	?_Random_device@std@@YAIXZ	"?_Random_device@std@@YAIXZ"	ds
+1400c8e3a	?_Xbad_function_call@std@@YAXXZ	"?_Xbad_function_call@std@@YAXXZ"	ds
+1400c8e5c	?imbue@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MEAAXAEBVlocale@2@@Z	"?imbue@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MEAAXAEBVlocale@2@@Z"	ds
+1400c8eac	?sync@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MEAAHXZ	"?sync@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MEAAHXZ"	ds
+1400c8eee	?setbuf@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MEAAPEAV12@PEA_W_J@Z	"?setbuf@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MEAAPEAV12@PEA_W_J@Z"	ds
+1400c8f3e	?xsputn@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MEAA_JPEB_W_J@Z	"?xsputn@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MEAA_JPEB_W_J@Z"	ds
+1400c8f8a	?xsgetn@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MEAA_JPEA_W_J@Z	"?xsgetn@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MEAA_JPEA_W_J@Z"	ds
+1400c8fd6	?uflow@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MEAAGXZ	"?uflow@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MEAAGXZ"	ds
+1400c9018	?showmanyc@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MEAA_JXZ	"?showmanyc@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MEAA_JXZ"	ds
+1400c9060	?_Unlock@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@UEAAXXZ	"?_Unlock@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@UEAAXXZ"	ds
+1400c90a4	?_Lock@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@UEAAXXZ	"?_Lock@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@UEAAXXZ"	ds
+1400c90e6	?imbue@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAXAEBVlocale@2@@Z	"?imbue@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAXAEBVlocale@2@@Z"	ds
+1400c9134	?sync@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAHXZ	"?sync@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAHXZ"	ds
+1400c9174	?setbuf@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAPEAV12@PEAD_J@Z	"?setbuf@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAPEAV12@PEAD_J@Z"	ds
+1400c91c2	?uflow@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAHXZ	"?uflow@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAHXZ"	ds
+1400c9202	?showmanyc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JXZ	"?showmanyc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JXZ"	ds
+1400c9248	?_Unlock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAAXXZ	"?_Unlock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAAXXZ"	ds
+1400c928a	?_Lock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAAXXZ	"?_Lock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAAXXZ"	ds
+1400c92ca	?_Id_cnt@id@locale@std@@0HA	"?_Id_cnt@id@locale@std@@0HA"	ds
+1400c92e8	?id@?$ctype@D@std@@2V0locale@2@A	"?id@?$ctype@D@std@@2V0locale@2@A"	ds
+1400c930c	?id@?$ctype@_W@std@@2V0locale@2@A	"?id@?$ctype@_W@std@@2V0locale@2@A"	ds
+1400c9330	?id@?$codecvt@DDU_Mbstatet@@@std@@2V0locale@2@A	"?id@?$codecvt@DDU_Mbstatet@@@std@@2V0locale@2@A"	ds
+1400c9360	MSVCP140.dll	"MSVCP140.dll"	ds
+1400c9370	GdipAlloc	"GdipAlloc"	ds
+1400c937c	GdipFree	"GdipFree"	ds
+1400c9388	GdiplusStartup	"GdiplusStartup"	ds
+1400c939a	GdiplusShutdown	"GdiplusShutdown"	ds
+1400c93ac	GdipCreatePath	"GdipCreatePath"	ds
+1400c93be	GdipDeletePath	"GdipDeletePath"	ds
+1400c93d0	GdipClosePathFigure	"GdipClosePathFigure"	ds
+1400c93e6	GdipAddPathArc	"GdipAddPathArc"	ds
+1400c93f8	GdipCreateRegion	"GdipCreateRegion"	ds
+1400c940c	GdipDeleteRegion	"GdipDeleteRegion"	ds
+1400c9420	GdipCloneBrush	"GdipCloneBrush"	ds
+1400c9432	GdipDeleteBrush	"GdipDeleteBrush"	ds
+1400c9444	GdipCreateSolidFill	"GdipCreateSolidFill"	ds
+1400c945a	GdipCreateLineBrushFromRect	"GdipCreateLineBrushFromRect"	ds
+1400c9478	GdipCreatePen1	"GdipCreatePen1"	ds
+1400c948a	GdipDeletePen	"GdipDeletePen"	ds
+1400c949a	GdipSetPenStartCap	"GdipSetPenStartCap"	ds
+1400c94b0	GdipSetPenEndCap	"GdipSetPenEndCap"	ds
+1400c94c4	GdipCloneImage	"GdipCloneImage"	ds
+1400c94d6	GdipDisposeImage	"GdipDisposeImage"	ds
+1400c94ea	GdipGetImageGraphicsContext	"GdipGetImageGraphicsContext"	ds
+1400c9508	GdipGetImageWidth	"GdipGetImageWidth"	ds
+1400c951c	GdipGetImageHeight	"GdipGetImageHeight"	ds
+1400c9532	GdipCreateBitmapFromStream	"GdipCreateBitmapFromStream"	ds
+1400c9550	GdipCreateBitmapFromScan0	"GdipCreateBitmapFromScan0"	ds
+1400c956c	GdipCreateBitmapFromHICON	"GdipCreateBitmapFromHICON"	ds
+1400c9588	GdipCreateImageAttributes	"GdipCreateImageAttributes"	ds
+1400c95a4	GdipDisposeImageAttributes	"GdipDisposeImageAttributes"	ds
+1400c95c2	GdipSetImageAttributesColorMatrix	"GdipSetImageAttributesColorMatrix"	ds
+1400c95e6	GdipCreateFromHDC	"GdipCreateFromHDC"	ds
+1400c95fa	GdipDeleteGraphics	"GdipDeleteGraphics"	ds
+1400c9610	GdipSetCompositingMode	"GdipSetCompositingMode"	ds
+1400c962a	GdipSetCompositingQuality	"GdipSetCompositingQuality"	ds
+1400c9646	GdipSetSmoothingMode	"GdipSetSmoothingMode"	ds
+1400c965e	GdipGetSmoothingMode	"GdipGetSmoothingMode"	ds
+1400c9676	GdipSetPixelOffsetMode	"GdipSetPixelOffsetMode"	ds
+1400c9690	GdipSetTextRenderingHint	"GdipSetTextRenderingHint"	ds
+1400c96ac	GdipSetInterpolationMode	"GdipSetInterpolationMode"	ds
+1400c96c8	GdipDrawLine	"GdipDrawLine"	ds
+1400c96d8	GdipDrawLineI	"GdipDrawLineI"	ds
+1400c96e8	GdipDrawArc	"GdipDrawArc"	ds
+1400c96f6	GdipDrawRectangle	"GdipDrawRectangle"	ds
+1400c970a	GdipDrawEllipse	"GdipDrawEllipse"	ds
+1400c971c	GdipDrawPath	"GdipDrawPath"	ds
+1400c972c	GdipGraphicsClear	"GdipGraphicsClear"	ds
+1400c9740	GdipFillRectangle	"GdipFillRectangle"	ds
+1400c9754	GdipFillEllipse	"GdipFillEllipse"	ds
+1400c9766	GdipFillPath	"GdipFillPath"	ds
+1400c9776	GdipDrawImageRect	"GdipDrawImageRect"	ds
+1400c978a	GdipDrawImageRectRect	"GdipDrawImageRectRect"	ds
+1400c97a2	GdipSetClipRect	"GdipSetClipRect"	ds
+1400c97b4	GdipSetClipRegion	"GdipSetClipRegion"	ds
+1400c97c8	GdipGetClip	"GdipGetClip"	ds
+1400c97d6	GdipCreateFontFamilyFromName	"GdipCreateFontFamilyFromName"	ds
+1400c97f6	GdipDeleteFontFamily	"GdipDeleteFontFamily"	ds
+1400c980e	GdipCreateFont	"GdipCreateFont"	ds
+1400c9820	GdipDeleteFont	"GdipDeleteFont"	ds
+1400c9832	GdipDrawString	"GdipDrawString"	ds
+1400c9844	GdipMeasureString	"GdipMeasureString"	ds
+1400c9858	GdipCreateStringFormat	"GdipCreateStringFormat"	ds
+1400c9872	GdipDeleteStringFormat	"GdipDeleteStringFormat"	ds
+1400c988c	GdipSetStringFormatAlign	"GdipSetStringFormatAlign"	ds
+1400c98a8	GdipSetStringFormatLineAlign	"GdipSetStringFormatLineAlign"	ds
+1400c98c6	gdiplus.dll	"gdiplus.dll"	ds
+1400c98d4	__std_terminate	"__std_terminate"	ds
+1400c98e6	__std_exception_copy	"__std_exception_copy"	ds
+1400c98fe	__std_exception_destroy	"__std_exception_destroy"	ds
+1400c9918	_CxxThrowException	"_CxxThrowException"	ds
+1400c992e	__CxxFrameHandler4	"__CxxFrameHandler4"	ds
+1400c9944	memchr	"memchr"	ds
+1400c994e	memcmp	"memcmp"	ds
+1400c9958	memcpy	"memcpy"	ds
+1400c9962	memmove	"memmove"	ds
+1400c996c	memset	"memset"	ds
+1400c9976	strchr	"strchr"	ds
+1400c9980	strrchr	"strrchr"	ds
+1400c998a	strstr	"strstr"	ds
+1400c9994	__current_exception	"__current_exception"	ds
+1400c99aa	__current_exception_context	"__current_exception_context"	ds
+1400c99c8	__C_specific_handler	"__C_specific_handler"	ds
+1400c99de	VCRUNTIME140.dll	"VCRUNTIME140.dll"	ds
+1400c99f0	VCRUNTIME140_1.dll	"VCRUNTIME140_1.dll"	ds
+1400c9a06	tolower	"tolower"	ds
+1400c9a10	_errno	"_errno"	ds
+1400c9a1a	_stricmp	"_stricmp"	ds
+1400c9a26	strnlen	"strnlen"	ds
+1400c9a30	calloc	"calloc"	ds
+1400c9a3a	srand	"srand"	ds
+1400c9a42	rand	"rand"	ds
+1400c9a4a	strtod	"strtod"	ds
+1400c9a54	strtoll	"strtoll"	ds
+1400c9a5e	strtoull	"strtoull"	ds
+1400c9a6a	_get_stream_buffer_pointers	"_get_stream_buffer_pointers"	ds
+1400c9a88	fopen_s	"fopen_s"	ds
+1400c9a92	fclose	"fclose"	ds
+1400c9a9c	fflush	"fflush"	ds
+1400c9aa6	fgetc	"fgetc"	ds
+1400c9aae	fgetpos	"fgetpos"	ds
+1400c9ab8	fputc	"fputc"	ds
+1400c9ac0	fread	"fread"	ds
+1400c9ac8	fsetpos	"fsetpos"	ds
+1400c9ad2	_fseeki64	"_fseeki64"	ds
+1400c9ade	fwrite	"fwrite"	ds
+1400c9ae8	setvbuf	"setvbuf"	ds
+1400c9af2	ungetc	"ungetc"	ds
+1400c9afc	_lock_file	"_lock_file"	ds
+1400c9b0a	_unlock_file	"_unlock_file"	ds
+1400c9b1a	__stdio_common_vsprintf	"__stdio_common_vsprintf"	ds
+1400c9b34	__stdio_common_vsprintf_s	"__stdio_common_vsprintf_s"	ds
+1400c9b50	_dsign	"_dsign"	ds
+1400c9b5a	lroundf	"lroundf"	ds
+1400c9b64	terminate	"terminate"	ds
+1400c9b70	_time64	"_time64"	ds
+1400c9b7a	_beginthreadex	"_beginthreadex"	ds
+1400c9b8c	localeconv	"localeconv"	ds
+1400c9b9a	floorf	"floorf"	ds
+1400c9ba4	sinf	"sinf"	ds
+1400c9bac	sqrtf	"sqrtf"	ds
+1400c9bb4	strcmp	"strcmp"	ds
+1400c9bbe	strlen	"strlen"	ds
+1400c9bc8	wcslen	"wcslen"	ds
+1400c9bd2	malloc	"malloc"	ds
+1400c9bdc	free	"free"	ds
+1400c9be4	realloc	"realloc"	ds
+1400c9bee	__acrt_iob_func	"__acrt_iob_func"	ds
+1400c9c00	fseek	"fseek"	ds
+1400c9c08	strcspn	"strcspn"	ds
+1400c9c12	fputs	"fputs"	ds
+1400c9c1a	qsort	"qsort"	ds
+1400c9c22	strncmp	"strncmp"	ds
+1400c9c2c	__stdio_common_vswprintf	"__stdio_common_vswprintf"	ds
+1400c9c48	feof	"feof"	ds
+1400c9c50	ftell	"ftell"	ds
+1400c9c58	strcpy	"strcpy"	ds
+1400c9c62	strtol	"strtol"	ds
+1400c9c6c	strtoul	"strtoul"	ds
+1400c9c76	strpbrk	"strpbrk"	ds
+1400c9c80	strspn	"strspn"	ds
+1400c9c8a	__stdio_common_vsscanf	"__stdio_common_vsscanf"	ds
+1400c9ca4	atoi	"atoi"	ds
+1400c9cac	fopen	"fopen"	ds
+1400c9cb4	_access	"_access"	ds
+1400c9cbe	_open	"_open"	ds
+1400c9cc6	_stat64	"_stat64"	ds
+1400c9cd0	__sys_errlist	"__sys_errlist"	ds
+1400c9ce0	__sys_nerr	"__sys_nerr"	ds
+1400c9cee	wcstombs	"wcstombs"	ds
+1400c9cfa	fgets	"fgets"	ds
+1400c9d02	_gmtime64	"_gmtime64"	ds
+1400c9d0e	_fstat64	"_fstat64"	ds
+1400c9d1a	_lseeki64	"_lseeki64"	ds
+1400c9d26	strncpy	"strncpy"	ds
+1400c9d30	strftime	"strftime"	ds
+1400c9d3c	___lc_codepage_func	"___lc_codepage_func"	ds
+1400c9d52	abort	"abort"	ds
+1400c9d5a	_callnewh	"_callnewh"	ds
+1400c9d66	_configure_narrow_argv	"_configure_narrow_argv"	ds
+1400c9d80	_initialize_narrow_environment	"_initialize_narrow_environment"	ds
+1400c9da2	_initialize_onexit_table	"_initialize_onexit_table"	ds
+1400c9dbe	_register_onexit_function	"_register_onexit_function"	ds
+1400c9dda	_crt_atexit	"_crt_atexit"	ds
+1400c9de8	_cexit	"_cexit"	ds
+1400c9df2	_seh_filter_exe	"_seh_filter_exe"	ds
+1400c9e04	_set_app_type	"_set_app_type"	ds
+1400c9e14	__setusermatherr	"__setusermatherr"	ds
+1400c9e28	_get_narrow_winmain_command_line	"_get_narrow_winmain_command_line"	ds
+1400c9e4c	_initterm	"_initterm"	ds
+1400c9e58	_initterm_e	"_initterm_e"	ds
+1400c9e66	exit	"exit"	ds
+1400c9e6e	_exit	"_exit"	ds
+1400c9e76	_set_fmode	"_set_fmode"	ds
+1400c9e84	_c_exit	"_c_exit"	ds
+1400c9e8e	_register_thread_local_exe_atexit_callback	"_register_thread_local_exe_atexit_callback"	ds
+1400c9ebc	_configthreadlocale	"_configthreadlocale"	ds
+1400c9ed2	_set_new_mode	"_set_new_mode"	ds
+1400c9ee2	__p__commode	"__p__commode"	ds
+1400c9ef2	_strdup	"_strdup"	ds
+1400c9efc	_unlink	"_unlink"	ds
+1400c9f06	_read	"_read"	ds
+1400c9f0e	_write	"_write"	ds
+1400c9f18	_fdopen	"_fdopen"	ds
+1400c9f22	_fileno	"_fileno"	ds
+1400c9f2c	_close	"_close"	ds
+1400c9f34	api-ms-win-crt-string-l1-1-0.dll	"api-ms-win-crt-string-l1-1-0.dll"	ds
+1400c9f56	api-ms-win-crt-runtime-l1-1-0.dll	"api-ms-win-crt-runtime-l1-1-0.dll"	ds
+1400c9f78	api-ms-win-crt-heap-l1-1-0.dll	"api-ms-win-crt-heap-l1-1-0.dll"	ds
+1400c9f98	api-ms-win-crt-utility-l1-1-0.dll	"api-ms-win-crt-utility-l1-1-0.dll"	ds
+1400c9fba	api-ms-win-crt-convert-l1-1-0.dll	"api-ms-win-crt-convert-l1-1-0.dll"	ds
+1400c9fdc	api-ms-win-crt-stdio-l1-1-0.dll	"api-ms-win-crt-stdio-l1-1-0.dll"	ds
+1400c9ffc	api-ms-win-crt-filesystem-l1-1-0.dll	"api-ms-win-crt-filesystem-l1-1-0.dll"	ds
+1400ca022	api-ms-win-crt-math-l1-1-0.dll	"api-ms-win-crt-math-l1-1-0.dll"	ds
+1400ca042	api-ms-win-crt-time-l1-1-0.dll	"api-ms-win-crt-time-l1-1-0.dll"	ds
+1400ca062	api-ms-win-crt-locale-l1-1-0.dll	"api-ms-win-crt-locale-l1-1-0.dll"	ds
+1400ca086	ReleaseSRWLockExclusive	"ReleaseSRWLockExclusive"	ds
+1400ca0a0	AcquireSRWLockExclusive	"AcquireSRWLockExclusive"	ds
+1400ca0ba	GetTickCount	"GetTickCount"	ds
+1400ca0ca	EnterCriticalSection	"EnterCriticalSection"	ds
+1400ca0e2	LeaveCriticalSection	"LeaveCriticalSection"	ds
+1400ca0fa	InitializeCriticalSectionEx	"InitializeCriticalSectionEx"	ds
+1400ca118	DeleteCriticalSection	"DeleteCriticalSection"	ds
+1400ca130	SetEvent	"SetEvent"	ds
+1400ca13c	CreateEventA	"CreateEventA"	ds
+1400ca14c	GetSystemDirectoryA	"GetSystemDirectoryA"	ds
+1400ca162	FreeLibrary	"FreeLibrary"	ds
+1400ca170	GetModuleHandleA	"GetModuleHandleA"	ds
+1400ca184	GetProcAddress	"GetProcAddress"	ds
+1400ca196	SetLastError	"SetLastError"	ds
+1400ca1a6	FormatMessageW	"FormatMessageW"	ds
+1400ca1b8	MoveFileExA	"MoveFileExA"	ds
+1400ca1c6	WaitForSingleObjectEx	"WaitForSingleObjectEx"	ds
+1400ca1de	GetStdHandle	"GetStdHandle"	ds
+1400ca1ee	GetFileType	"GetFileType"	ds
+1400ca1fc	PeekNamedPipe	"PeekNamedPipe"	ds
+1400ca20c	WaitForMultipleObjects	"WaitForMultipleObjects"	ds
+1400ca226	GetCurrentProcessId	"GetCurrentProcessId"	ds
+1400ca23c	SleepEx	"SleepEx"	ds
+1400ca246	VerSetConditionMask	"VerSetConditionMask"	ds
+1400ca25c	VerifyVersionInfoW	"VerifyVersionInfoW"	ds
+1400ca272	GetFileSizeEx	"GetFileSizeEx"	ds
+1400ca282	SleepConditionVariableSRW	"SleepConditionVariableSRW"	ds
+1400ca29e	GetCurrentThreadId	"GetCurrentThreadId"	ds
+1400ca2b4	LocalFree	"LocalFree"	ds
+1400ca2c0	FormatMessageA	"FormatMessageA"	ds
+1400ca2d2	GetLocaleInfoEx	"GetLocaleInfoEx"	ds
+1400ca2e4	GetCurrentDirectoryW	"GetCurrentDirectoryW"	ds
+1400ca2fc	CreateDirectoryW	"CreateDirectoryW"	ds
+1400ca310	FindClose	"FindClose"	ds
+1400ca31c	FindFirstFileW	"FindFirstFileW"	ds
+1400ca32e	FindFirstFileExW	"FindFirstFileExW"	ds
+1400ca342	FindNextFileW	"FindNextFileW"	ds
+1400ca352	GetFileAttributesExW	"GetFileAttributesExW"	ds
+1400ca36a	CreateFile2	"CreateFile2"	ds
+1400ca378	AreFileApisANSI	"AreFileApisANSI"	ds
+1400ca38a	GetModuleHandleW	"GetModuleHandleW"	ds
+1400ca39e	GetFileInformationByHandleEx	"GetFileInformationByHandleEx"	ds
+1400ca3be	WakeAllConditionVariable	"WakeAllConditionVariable"	ds
+1400ca3da	SetUnhandledExceptionFilter	"SetUnhandledExceptionFilter"	ds
+1400ca3f8	GetStartupInfoW	"GetStartupInfoW"	ds
+1400ca40a	GetSystemTimeAsFileTime	"GetSystemTimeAsFileTime"	ds
+1400ca424	InitializeSListHead	"InitializeSListHead"	ds
+1400ca43a	CryptDestroyKey	"CryptDestroyKey"	ds
+1400ca44c	CryptImportKey	"CryptImportKey"	ds
+1400ca45e	CryptEncrypt	"CryptEncrypt"	ds
+1400ca46e	CertOpenStore	"CertOpenStore"	ds
+1400ca47e	CertCloseStore	"CertCloseStore"	ds
+1400ca490	CertEnumCertificatesInStore	"CertEnumCertificatesInStore"	ds
+1400ca4ae	CertFindCertificateInStore	"CertFindCertificateInStore"	ds
+1400ca4cc	CertFreeCertificateContext	"CertFreeCertificateContext"	ds
+1400ca4ea	CryptStringToBinaryA	"CryptStringToBinaryA"	ds
+1400ca502	PFXImportCertStore	"PFXImportCertStore"	ds
+1400ca518	CryptDecodeObjectEx	"CryptDecodeObjectEx"	ds
+1400ca52e	CertAddCertificateContextToStore	"CertAddCertificateContextToStore"	ds
+1400ca552	CertFindExtension	"CertFindExtension"	ds
+1400ca566	CertGetNameStringA	"CertGetNameStringA"	ds
+1400ca57c	CryptQueryObject	"CryptQueryObject"	ds
+1400ca590	CertCreateCertificateChainEngine	"CertCreateCertificateChainEngine"	ds
+1400ca5b4	CertFreeCertificateChainEngine	"CertFreeCertificateChainEngine"	ds
+1400ca5d6	CertGetCertificateChain	"CertGetCertificateChain"	ds
+1400ca5f0	CertFreeCertificateChain	"CertFreeCertificateChain"	ds
+1400ca60a	CRYPT32.dll	"CRYPT32.dll"	ds
+1400cb970	.?AVexception@std@@	".?AVexception@std@@"	char[24]
+1400cb998	.?AVbad_array_new_length@std@@	".?AVbad_array_new_length@std@@"	char[32]
+1400cb9c8	.?AVbad_alloc@std@@	".?AVbad_alloc@std@@"	char[24]
+1400cb9f0	.?AVbad_cast@std@@	".?AVbad_cast@std@@"	char[24]
+1400cba18	.?AVruntime_error@std@@	".?AVruntime_error@std@@"	char[24]
+1400cba40	.?AVsystem_error@std@@	".?AVsystem_error@std@@"	char[24]
+1400cba68	.?AV_System_error@std@@	".?AV_System_error@std@@"	char[24]
+1400cba90	.?AVfilesystem_error@filesystem@std@@	".?AVfilesystem_error@filesystem@std@@"	char[40]
+1400cbad0	.?AVparse_error@detail@json_abi_v3_12_0@nlohmann@@	".?AVparse_error@detail@json_abi_v3_12_0@nlohmann@@"	char[56]
+1400cbb20	.?AVexception@detail@json_abi_v3_12_0@nlohmann@@	".?AVexception@detail@json_abi_v3_12_0@nlohmann@@"	char[56]
+1400cbb70	.?AVtype_error@detail@json_abi_v3_12_0@nlohmann@@	".?AVtype_error@detail@json_abi_v3_12_0@nlohmann@@"	char[56]
+1400cbbc0	.?AVinvalid_iterator@detail@json_abi_v3_12_0@nlohmann@@	".?AVinvalid_iterator@detail@json_abi_v3_12_0@nlohmann@@"	char[56]
+1400cbc10	.?AVout_of_range@detail@json_abi_v3_12_0@nlohmann@@	".?AVout_of_range@detail@json_abi_v3_12_0@nlohmann@@"	char[56]
+1400cbc60	.?AVother_error@detail@json_abi_v3_12_0@nlohmann@@	".?AVother_error@detail@json_abi_v3_12_0@nlohmann@@"	char[56]
+1400cbcb0	.?AVBrush@Gdiplus@@	".?AVBrush@Gdiplus@@"	char[24]
+1400cbcd8	.?AVGdiplusBase@Gdiplus@@	".?AVGdiplusBase@Gdiplus@@"	char[32]
+1400cbd08	.?AVBitmap@Gdiplus@@	".?AVBitmap@Gdiplus@@"	char[24]
+1400cbd30	.?AVImage@Gdiplus@@	".?AVImage@Gdiplus@@"	char[24]
+1400cbd58	.?AVSolidBrush@Gdiplus@@	".?AVSolidBrush@Gdiplus@@"	char[32]
+1400cbd88	.?AVLinearGradientBrush@Gdiplus@@	".?AVLinearGradientBrush@Gdiplus@@"	char[40]
+1400cbdc0	.?AV?$basic_stringbuf@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@	".?AV?$basic_stringbuf@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@"	char[72]
+1400cbe20	.?AV?$basic_streambuf@DU?$char_traits@D@std@@@std@@	".?AV?$basic_streambuf@DU?$char_traits@D@std@@@std@@"	char[56]
+1400cbe70	.?AV?$basic_ostream@DU?$char_traits@D@std@@@std@@	".?AV?$basic_ostream@DU?$char_traits@D@std@@@std@@"	char[56]
+1400cbeb8	.?AV?$basic_ios@DU?$char_traits@D@std@@@std@@	".?AV?$basic_ios@DU?$char_traits@D@std@@@std@@"	char[48]
+1400cbef8	.?AVios_base@std@@	".?AVios_base@std@@"	char[24]
+1400cbf20	.?AV?$_Iosb@H@std@@	".?AV?$_Iosb@H@std@@"	char[24]
+1400cbf50	.?AV?$basic_stringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@	".?AV?$basic_stringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@"	char[72]
+1400cbfb0	.?AV?$basic_iostream@DU?$char_traits@D@std@@@std@@	".?AV?$basic_iostream@DU?$char_traits@D@std@@@std@@"	char[56]
+1400cc000	.?AV?$basic_istream@DU?$char_traits@D@std@@@std@@	".?AV?$basic_istream@DU?$char_traits@D@std@@@std@@"	char[56]
+1400cc050	.?AV?$basic_filebuf@DU?$char_traits@D@std@@@std@@	".?AV?$basic_filebuf@DU?$char_traits@D@std@@@std@@"	char[56]
+1400cc0a0	.?AV?$basic_ifstream@DU?$char_traits@D@std@@@std@@	".?AV?$basic_ifstream@DU?$char_traits@D@std@@@std@@"	char[56]
+1400cc0f0	.?AV?$basic_ofstream@DU?$char_traits@D@std@@@std@@	".?AV?$basic_ofstream@DU?$char_traits@D@std@@@std@@"	char[56]
+1400cc140	.?AV?$basic_stringbuf@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@	".?AV?$basic_stringbuf@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@"	char[72]
+1400cc1a0	.?AV?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@	".?AV?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@"	char[56]
+1400cc1f0	.?AV?$basic_stringstream@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@	".?AV?$basic_stringstream@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@"	char[80]
+1400cc250	.?AV?$basic_iostream@_WU?$char_traits@_W@std@@@std@@	".?AV?$basic_iostream@_WU?$char_traits@_W@std@@@std@@"	char[56]
+1400cc2a0	.?AV?$basic_istream@_WU?$char_traits@_W@std@@@std@@	".?AV?$basic_istream@_WU?$char_traits@_W@std@@@std@@"	char[56]
+1400cc2f0	.?AV?$basic_ios@_WU?$char_traits@_W@std@@@std@@	".?AV?$basic_ios@_WU?$char_traits@_W@std@@@std@@"	char[48]
+1400cc330	.?AV?$basic_ostream@_WU?$char_traits@_W@std@@@std@@	".?AV?$basic_ostream@_WU?$char_traits@_W@std@@@std@@"	char[56]
+1400cc378	.?AV_Ref_count_base@std@@	".?AV_Ref_count_base@std@@"	char[32]
+1400cc3a8	.?AVerror_category@std@@	".?AVerror_category@std@@"	char[32]
+1400cc3d8	.?AV_Generic_error_category@std@@	".?AV_Generic_error_category@std@@"	char[40]
+1400cc410	.?AV_System_error_category@std@@	".?AV_System_error_category@std@@"	char[40]
+1400cc450	.?AU?$output_adapter_protocol@D@detail@json_abi_v3_12_0@nlohmann@@	".?AU?$output_adapter_protocol@D@detail@json_abi_v3_12_0@nlohmann@@"	char[72]
+1400cc4b0	.?AV?$_Ref_count_obj2@U_Dir_enum_impl@filesystem@std@@@std@@	".?AV?$_Ref_count_obj2@U_Dir_enum_impl@filesystem@std@@@std@@"	char[64]
+1400cc500	.?AV?$output_string_adapter@DV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@detail@json_abi_v3_12_0@nlohmann@@	".?AV?$output_string_adapter@DV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@detail@json_abi_v3_12_0@nlohmann@@"	char[128]
+1400cc590	.?AV?$_Ref_count_obj2@V?$output_string_adapter@DV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@detail@json_abi_v3_12_0@nlohmann@@@std@@	".?AV?$_Ref_count_obj2@V?$output_string_adapter@DV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@detail@json_abi_v3_12_0@nlohmann@@@std@@"	char[152]
+1400cc638	.?AVtype_info@@	".?AVtype_info@@"	char[16]
+1400d52b2	DANZA_PAYLOAD	u"DANZA_PAYLOAD"	unicode
+14137dc20	<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>
+	"<?xml version='1.0' encoding='UTF-8' standalone='yes'?>\r\n<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>\r\n  <trustInfo xmlns=\"urn:schemas-microsoft-com:asm.v3\">\r\n    <security>\r\n      <requestedPrivileges>\r\n        <requestedExecutionLevel level='asInvoker' uiAccess='false' />\r\n      </requestedPrivileges>\r\n    </security>\r\n  </trustInfo>\r\n</assembly>\r\n"	ds
+ff000002d0		""	uchar[24]
+ff000002ee		""	uchar[2]
+ff00001268		u""	wchar16[261]
